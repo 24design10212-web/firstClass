@@ -9,7 +9,7 @@
     <link rel="stylesheet" href="../font/css/pretendardvariable.css">
     <link rel="stylesheet" href="css/main.css">
     <link rel="stylesheet" href="css/franchise.css?v=20261127">
-    <link rel="stylesheet" href="css/startup.css?v=20261128-top-arrow-feedback">
+    <link rel="stylesheet" href="css/startup.css?v=20261129-family-site">
 </head>
 <body>
 <div id="wrap" class="franchise-page">
@@ -209,7 +209,12 @@
                 <div class="footer-actions">
                     <a class="footer-icon-link" href="https://smartstore.naver.com/dalkommcoffee" target="_blank" rel="noopener noreferrer" aria-label="달콤 온라인 스토어"><img src="./img/Shopping%20bag.png" alt=""></a>
                     <a class="footer-icon-link" href="tel:1661-1399" aria-label="고객 상담 전화 1661-1399"><img src="./img/Call.png" alt=""></a>
-                    <button class="footer-family" type="button">FAMILY SITE <img class="family-arrow" src="./img/Keyboard%20arrow%20down.png" alt=""></button>
+                    <div class="footer-family-wrap">
+                        <button class="footer-family" type="button" aria-expanded="false" aria-controls="franchise-family-menu">FAMILY SITE <img class="family-arrow" src="./img/Keyboard%20arrow%20down.png" alt=""></button>
+                        <div class="footer-family-menu" id="franchise-family-menu" hidden>
+                            <a href="https://www.dalkomm.com/" target="_blank" rel="noopener noreferrer">달콤 브랜드 사이트</a>
+                        </div>
+                    </div>
                 </div>
             </div>
             <div class="footer-bottom">
@@ -225,6 +230,24 @@
     <img src="./img/Arrow%20prev%20ios.png" alt="" aria-hidden="true">
 </button>
 <script>
+    const familyButton = document.querySelector('.footer-family');
+    const familyMenu = document.querySelector('#franchise-family-menu');
+
+    familyButton.addEventListener('click', function () {
+        const isExpanded = familyButton.getAttribute('aria-expanded') === 'true';
+        familyButton.setAttribute('aria-expanded', String(!isExpanded));
+        familyMenu.hidden = isExpanded;
+        familyButton.classList.toggle('is-open', !isExpanded);
+    });
+
+    document.addEventListener('click', function (event) {
+        if (!event.target.closest('.footer-family-wrap')) {
+            familyButton.setAttribute('aria-expanded', 'false');
+            familyMenu.hidden = true;
+            familyButton.classList.remove('is-open');
+        }
+    });
+
     const menuToggle = document.querySelector('.franchise-menu-toggle');
     const franchiseNav = document.querySelector('.franchise-nav');
     menuToggle.addEventListener('click', function () {
