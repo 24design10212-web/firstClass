@@ -1890,3 +1890,38 @@
         grid-template-columns: 1fr;
     }
 }
+
+
+/* 가맹절차 아이콘: 원형 컴포넌트 안에서 비율을 유지하고 잘리지 않도록 정렬 */
+.franchise-page .process-icon {
+    box-sizing: border-box;
+    flex: 0 0 100px;
+    width: 100px;
+    height: 100px;
+    aspect-ratio: 1 / 1;
+    overflow: hidden;
+}
+.franchise-page .process-icon img {
+    display: block;
+    flex: 0 1 auto;
+    width: 56px;
+    height: 56px;
+    max-width: 64%;
+    max-height: 64%;
+    margin: 0;
+    object-fit: contain;
+    object-position: center;
+}
+@media (max-width: 760px) {
+    .franchise-page .process-icon {
+        flex-basis: 82px;
+        width: 82px;
+        height: 82px;
+    }
+    .franchise-page .process-icon img {
+        width: 46px;
+        height: 46px;
+        max-width: 64%;
+        max-height: 64%;
+    }
+}
