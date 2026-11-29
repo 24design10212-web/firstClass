@@ -1769,3 +1769,56 @@
     background: #f5f5f5;
     color: #e86b2d;
 }
+
+
+/* 창업문의: 왼쪽 이미지 영역은 비워두고 오른쪽에 문의 폼 배치 */
+.franchise-page .franchise-inquiry-layout {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+    align-items: start;
+    gap: 48px;
+    width: min(1480px, 100%);
+    margin: 0 auto;
+}
+.franchise-page .franchise-inquiry-image-space {
+    min-width: 0;
+    min-height: 620px;
+}
+.franchise-page .franchise-inquiry-layout .franchise-inquiry-form {
+    width: 100%;
+    min-width: 0;
+    margin: 0;
+    padding: 20px 0 0;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 24px 28px;
+}
+@media (max-width: 900px) {
+    .franchise-page .franchise-inquiry-layout {
+        grid-template-columns: minmax(0, .8fr) minmax(0, 1.2fr);
+        gap: 28px;
+    }
+    .franchise-page .franchise-inquiry-image-space {
+        min-height: 560px;
+    }
+    .franchise-page .franchise-inquiry-layout .franchise-inquiry-form {
+        grid-template-columns: 1fr;
+    }
+    .franchise-page .franchise-inquiry-layout .franchise-inquiry-form .form-field--message,
+    .franchise-page .franchise-inquiry-layout .franchise-inquiry-form .privacy-consent,
+    .franchise-page .franchise-inquiry-layout .franchise-inquiry-form .inquiry-submit,
+    .franchise-page .franchise-inquiry-layout .franchise-inquiry-form .form-notice {
+        grid-column: 1;
+    }
+}
+@media (max-width: 760px) {
+    .franchise-page .franchise-inquiry-layout {
+        display: block;
+    }
+    .franchise-page .franchise-inquiry-image-space {
+        display: none;
+    }
+    .franchise-page .franchise-inquiry-layout .franchise-inquiry-form {
+        grid-template-columns: 1fr;
+        padding: 0;
+    }
+}
