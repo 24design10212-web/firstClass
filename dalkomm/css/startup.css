@@ -1925,3 +1925,61 @@
         max-height: 64%;
     }
 }
+
+/* 피그마 가맹절차(6:237) 기준: 원형은 100px, 아이콘은 디자인별 원본 크기 유지 */
+.franchise-page .process-icon {
+    display: flex;
+    flex: 0 0 100px;
+    width: 100px;
+    height: 100px;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+}
+.franchise-page .process-icon img {
+    display: block;
+    flex: none;
+    width: 50px;
+    height: 50px;
+    max-width: none;
+    max-height: none;
+    margin: 0;
+    object-fit: contain;
+    object-position: center;
+}
+/* 피그마에서 별도 크기로 지정된 아이콘 */
+.franchise-page .process-grid li:nth-child(3) .process-icon img {
+    width: 44px;
+    height: 44px;
+}
+.franchise-page .process-grid li:nth-child(7) .process-icon img {
+    width: 41px;
+    height: 41px;
+}
+.franchise-page .process-grid li:nth-child(9) .process-icon img {
+    width: 40px;
+    height: 40px;
+}
+@media (max-width: 760px) {
+    .franchise-page .process-icon {
+        flex-basis: 82px;
+        width: 82px;
+        height: 82px;
+    }
+    .franchise-page .process-icon img {
+        width: 41px;
+        height: 41px;
+    }
+    .franchise-page .process-grid li:nth-child(3) .process-icon img {
+        width: 36px;
+        height: 36px;
+    }
+    .franchise-page .process-grid li:nth-child(7) .process-icon img {
+        width: 34px;
+        height: 34px;
+    }
+    .franchise-page .process-grid li:nth-child(9) .process-icon img {
+        width: 33px;
+        height: 33px;
+    }
+}
