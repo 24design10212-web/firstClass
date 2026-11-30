@@ -307,7 +307,7 @@
                 const imagePath = 'img/' + encodeURIComponent(menu.file);
                 // 달콤 시그니처 이미지는 달콤 메뉴 페이지로 이동하고, 달콤N은 기존 동작을 유지합니다.
                 const cardTag = brand === 'dalkomm' ? 'a' : 'div';
-                const cardLink = brand === 'dalkomm' ? ' href="menu.html#menu-categories"' : '';
+                const cardLink = brand === 'dalkomm' ? ' href="menu.html"' : '';
                 const cardLabel = brand === 'dalkomm' ? ' aria-label="' + menu.name + ' 메뉴 상세 페이지로 이동"' : '';
                 return '<' + cardTag + ' class="swiper-slide signature-card"' + cardLink + cardLabel + '>' +
                     '<img src="' + imagePath + '" alt="' + menu.alt + '">' +
