@@ -1872,3 +1872,37 @@
         font-size: 14px;
     }
 }
+
+
+/* Font-weight alignment: match the main page hierarchy (hero excluded) */
+.brand-page .brand-story .story-copy h2,
+.brand-page .brand-section-heading h2,
+.brand-page .identity-card h3,
+.brand-page .compare-card h3,
+.brand-page .contents-card h3 {
+    font-weight: 600;
+}
+.brand-page .brand-story .story-copy > p:not(.brand-kicker),
+.brand-page .brand-section-heading > p:last-child,
+.brand-page .identity-card > p:last-child,
+.brand-page .compare-card li,
+.brand-page .contents-card > p:last-of-type {
+    font-weight: 400;
+}
+.brand-page .brand-text-link,
+.brand-page .brand-store-link {
+    font-weight: 500;
+}
+.brand-page .story-note p {
+    font-weight: 500;
+}
+.brand-page .story-note-caption,
+.brand-page .logo-card figcaption,
+.brand-page .character-card figcaption,
+.brand-page .contents-label {
+    font-weight: 500;
+}
+.brand-page .identity-index,
+.brand-page .compare-label {
+    font-weight: 700;
+}
