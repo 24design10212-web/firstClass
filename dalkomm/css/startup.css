@@ -1989,3 +1989,24 @@
 .franchise-page .franchise-inquiry-visual .franchise-section-heading h2 {
     text-align: right;
 }
+
+
+/* 창업문의 제목: 왼쪽 이미지가 아닌 오른쪽 상담 폼의 상단에 배치 */
+.franchise-page .franchise-inquiry-visual .franchise-section-heading {
+    display: none;
+}
+.franchise-page .franchise-inquiry-layout .franchise-inquiry-form .franchise-inquiry-form-heading {
+    grid-column: 1 / -1;
+    width: 100%;
+    margin: 0 0 4px;
+    text-align: right;
+}
+.franchise-page .franchise-inquiry-layout .franchise-inquiry-form .franchise-inquiry-form-heading h2 {
+    margin: 0;
+    text-align: right;
+}
+@media (max-width: 900px) {
+    .franchise-page .franchise-inquiry-layout .franchise-inquiry-form .franchise-inquiry-form-heading {
+        grid-column: 1;
+    }
+}
