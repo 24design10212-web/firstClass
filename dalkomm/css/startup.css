@@ -1974,3 +1974,22 @@
         font-size: 28px;
     }
 }
+
+
+/* 창업문의 제목: 다른 주요 섹션 제목과 동일한 타이포그래피 위계 적용 */
+.franchise-page .franchise-inquiry-layout > .franchise-inquiry-content > .franchise-inquiry-form-heading h2 {
+    font-size: 48px;
+    font-weight: 700;
+    line-height: 1.25;
+    letter-spacing: -.04em;
+}
+@media (max-width: 760px) {
+    .franchise-page .franchise-inquiry-layout > .franchise-inquiry-content > .franchise-inquiry-form-heading h2 {
+        font-size: 32px;
+    }
+}
+@media (max-width: 420px) {
+    .franchise-page .franchise-inquiry-layout > .franchise-inquiry-content > .franchise-inquiry-form-heading h2 {
+        font-size: 28px;
+    }
+}
