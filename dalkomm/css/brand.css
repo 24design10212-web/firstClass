@@ -1906,3 +1906,12 @@
 .brand-page .compare-label {
     font-weight: 700;
 }
+
+
+/* 메뉴 살펴보기 버튼 hover: 메인페이지 변수 컬러의 주황색 적용 */
+.brand-page .brand-store-link:hover,
+.brand-page .brand-store-link:focus-visible {
+    background: var(--color-orange-500);
+    border-color: var(--color-orange-500);
+    color: var(--color-neutral-900);
+}
