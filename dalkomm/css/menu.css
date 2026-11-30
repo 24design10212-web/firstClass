@@ -389,3 +389,13 @@
 .menu-hero-copy {
     max-width: 760px;
 }
+
+/* Signature 메뉴 음료 이미지: 카드 안에서 제품 이미지의 세로 크기를 통일 */
+.menu-group[data-menu-group="signature"] .menu-card-image img {
+    display: block;
+    width: auto;
+    height: 100%;
+    max-width: 100%;
+    margin: 0 auto;
+    object-fit: contain;
+}
