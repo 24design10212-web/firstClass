@@ -1993,3 +1993,199 @@
         font-size: 28px;
     }
 }
+
+
+/* 브랜드 메인페이지 기준 타이포그래피 정리
+   글자 관련 속성만 조정하며 색상·배치·간격·크기 등 레이아웃은 변경하지 않음 */
+.franchise-page .franchise-section-heading h2 {
+    font-size: 40px !important;
+    font-weight: 600 !important;
+    line-height: 1.2;
+    letter-spacing: -.03em;
+}
+.franchise-page .franchise-section-heading > p:not(.brand-choice-lead) {
+    font-size: 16px !important;
+    font-weight: 400 !important;
+    line-height: 1.6;
+    letter-spacing: -.02em;
+}
+.franchise-page .brand-choice-lead {
+    font-size: 26px !important;
+    font-weight: 600 !important;
+    line-height: 1.45;
+    letter-spacing: -.03em;
+}
+.franchise-page .brand-choice-card .brand-model {
+    font-size: 24px !important;
+    font-weight: 600 !important;
+    line-height: 1.4;
+}
+.franchise-page .brand-choice-card h3 {
+    font-size: 48px !important;
+    font-weight: 800 !important;
+    line-height: 1.1;
+    letter-spacing: -.035em;
+}
+.franchise-page .brand-choice-card dt {
+    font-size: 16px !important;
+    font-weight: 600 !important;
+    line-height: 1.5;
+}
+.franchise-page .brand-choice-card dd {
+    font-size: 16px !important;
+    font-weight: 400 !important;
+    line-height: 1.5;
+}
+.franchise-page .benefit-card h3 {
+    font-size: 22px !important;
+    font-weight: 600 !important;
+    line-height: 1.4;
+    letter-spacing: -.03em;
+}
+.franchise-page .benefit-card p {
+    font-size: 16px !important;
+    font-weight: 400 !important;
+    line-height: 1.6;
+}
+.franchise-page .cost-table-title h3 {
+    font-size: 20px !important;
+    font-weight: 600 !important;
+    line-height: 1.4;
+}
+.franchise-page .cost-table-title p,
+.franchise-page .cost-note {
+    font-size: 12px !important;
+    font-weight: 400 !important;
+    line-height: 1.5;
+}
+.franchise-page .cost-table {
+    font-size: 13px !important;
+    font-weight: 400 !important;
+    line-height: 1.5;
+}
+.franchise-page .cost-table thead th,
+.franchise-page .cost-table tbody th {
+    font-weight: 600 !important;
+}
+.franchise-page .cost-table tbody td {
+    font-weight: 400 !important;
+}
+.franchise-page .cost-table tfoot .cost-total-label {
+    font-size: 16px !important;
+    font-weight: 600 !important;
+}
+.franchise-page .cost-table tfoot .cost-total-amount {
+    font-size: 24px !important;
+    font-weight: 700 !important;
+}
+.franchise-page .process-grid h3 {
+    font-size: 16px !important;
+    font-weight: 600 !important;
+    line-height: 1.4;
+}
+.franchise-page .process-grid p {
+    font-size: 13px !important;
+    font-weight: 400 !important;
+    line-height: 1.5;
+}
+.franchise-page .choice-field legend,
+.franchise-page .form-field > span {
+    font-size: 15px !important;
+    font-weight: 600 !important;
+    line-height: 1.4;
+}
+.franchise-page .choice-field label span,
+.franchise-page .form-field input,
+.franchise-page .form-field textarea {
+    font-size: 15px !important;
+    font-weight: 400 !important;
+    line-height: 1.5;
+}
+.franchise-page .privacy-consent,
+.franchise-page .form-notice {
+    font-size: 12px !important;
+    font-weight: 400 !important;
+    line-height: 1.5;
+}
+.franchise-page .franchise-nav a,
+.franchise-page .franchise-quick-nav a {
+    font-size: 14px !important;
+    font-weight: 500 !important;
+}
+.franchise-page .site-footer .footer-company,
+.franchise-page .site-footer .footer-company p {
+    font-size: 12px !important;
+    font-weight: 400 !important;
+}
+.franchise-page .site-footer .footer-family {
+    font-size: 11px !important;
+    font-weight: 500 !important;
+}
+.franchise-page .site-footer .footer-legal a {
+    font-size: 11px !important;
+    font-weight: 400 !important;
+}
+
+/* 창업문의 제목은 별도 요청한 48px 위계를 유지 */
+.franchise-page .franchise-inquiry-layout > .franchise-inquiry-content > .franchise-inquiry-form-heading h2 {
+    font-size: 48px !important;
+    font-weight: 700 !important;
+    line-height: 1.25;
+    letter-spacing: -.04em;
+}
+
+@media (max-width: 1024px) {
+    .franchise-page .franchise-section-heading h2 {
+        font-size: 34px !important;
+    }
+}
+@media (max-width: 760px) {
+    .franchise-page .franchise-section-heading h2 {
+        font-size: 32px !important;
+    }
+    .franchise-page .brand-choice-lead {
+        font-size: 20px !important;
+    }
+    .franchise-page .brand-choice-card .brand-model {
+        font-size: 18px !important;
+    }
+    .franchise-page .brand-choice-card h3 {
+        font-size: 38px !important;
+    }
+    .franchise-page .brand-choice-card dt,
+    .franchise-page .brand-choice-card dd {
+        font-size: 14px !important;
+    }
+    .franchise-page .benefit-card h3 {
+        font-size: 18px !important;
+    }
+    .franchise-page .benefit-card p,
+    .franchise-page .franchise-section-heading > p:not(.brand-choice-lead) {
+        font-size: 14px !important;
+    }
+    .franchise-page .cost-table-title h3 {
+        font-size: 18px !important;
+    }
+    .franchise-page .process-grid h3 {
+        font-size: 14px !important;
+    }
+    .franchise-page .process-grid p {
+        font-size: 12px !important;
+    }
+    .franchise-page .franchise-inquiry-layout > .franchise-inquiry-content > .franchise-inquiry-form-heading h2 {
+        font-size: 32px !important;
+    }
+}
+@media (max-width: 600px) {
+    .franchise-page .franchise-section-heading h2 {
+        font-size: 28px !important;
+    }
+}
+@media (max-width: 420px) {
+    .franchise-page .franchise-section-heading h2 {
+        font-size: 28px !important;
+    }
+    .franchise-page .franchise-inquiry-layout > .franchise-inquiry-content > .franchise-inquiry-form-heading h2 {
+        font-size: 28px !important;
+    }
+}
