@@ -2017,3 +2017,28 @@
 .franchise-page .franchise-inquiry-layout .franchise-inquiry-form .franchise-inquiry-form-heading h2 {
     text-align: center;
 }
+
+
+/* 창업문의 제목을 폼 전체 너비의 정중앙에 안정적으로 배치 */
+.franchise-page .franchise-inquiry-layout .franchise-inquiry-form > .franchise-inquiry-form-heading {
+    grid-column: 1 / -1;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    margin: 0 0 8px;
+    padding: 0;
+    text-align: center;
+}
+.franchise-page .franchise-inquiry-layout .franchise-inquiry-form > .franchise-inquiry-form-heading h2 {
+    display: block;
+    width: 100%;
+    margin: 0;
+    text-align: center;
+}
+@media (max-width: 900px) {
+    .franchise-page .franchise-inquiry-layout .franchise-inquiry-form > .franchise-inquiry-form-heading {
+        grid-column: 1;
+        margin-bottom: 4px;
+    }
+}
