@@ -1788,3 +1788,87 @@
 .story-note-caption {
     order: 0;
 }
+
+/* Typography alignment: follow the main page hierarchy outside the hero */
+.brand-page:not(.brand-hero) {
+    font-family: "Pretendard Variable", sans-serif;
+}
+.brand-page .brand-story .story-copy h2,
+.brand-page .brand-section-heading h2 {
+    font-size: 40px;
+    font-weight: 600;
+    line-height: 1.2;
+    letter-spacing: -.035em;
+}
+.brand-page .brand-story .story-copy > p:not(.brand-kicker),
+.brand-page .brand-section-heading > p:last-child,
+.brand-page .contents-card > p:last-of-type {
+    font-size: 16px;
+    font-weight: 400;
+    line-height: 1.6;
+}
+.brand-page .brand-kicker {
+    font-size: 12px;
+    font-weight: 700;
+    line-height: 1.2;
+    letter-spacing: .12em;
+}
+.brand-page .story-note p {
+    font-size: 32px;
+    font-weight: 500;
+    line-height: 1.35;
+}
+.brand-page .story-note-caption,
+.brand-page .logo-card figcaption,
+.brand-page .character-card figcaption,
+.brand-page .contents-label {
+    font-size: 12px;
+    font-weight: 600;
+    line-height: 1.4;
+}
+.brand-page .contents-card h3 {
+    font-size: 24px;
+    font-weight: 600;
+    line-height: 1.4;
+}
+.brand-page .brand-store-link {
+    font-size: 16px;
+    font-weight: 500;
+}
+@media (max-width: 1024px) {
+    .brand-page .brand-story .story-copy h2,
+    .brand-page .brand-section-heading h2 {
+        font-size: 36px;
+    }
+    .brand-page .story-note p {
+        font-size: 28px;
+    }
+}
+@media (max-width: 600px) {
+    .brand-page .brand-story .story-copy h2,
+    .brand-page .brand-section-heading h2 {
+        font-size: 28px;
+        line-height: 1.25;
+    }
+    .brand-page .brand-story .story-copy > p:not(.brand-kicker),
+    .brand-page .brand-section-heading > p:last-child,
+    .brand-page .contents-card > p:last-of-type {
+        font-size: 14px;
+        line-height: 1.6;
+    }
+    .brand-page .story-note p {
+        font-size: 24px;
+    }
+    .brand-page .contents-card h3 {
+        font-size: 20px;
+    }
+    .brand-page .story-note-caption,
+    .brand-page .logo-card figcaption,
+    .brand-page .character-card figcaption,
+    .brand-page .contents-label {
+        font-size: 11px;
+    }
+    .brand-page .brand-store-link {
+        font-size: 14px;
+    }
+}
