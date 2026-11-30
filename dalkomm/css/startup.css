@@ -2010,3 +2010,10 @@
         grid-column: 1;
     }
 }
+
+
+/* 창업문의 제목을 상담 폼 상단 중앙에 정렬 */
+.franchise-page .franchise-inquiry-layout .franchise-inquiry-form .franchise-inquiry-form-heading,
+.franchise-page .franchise-inquiry-layout .franchise-inquiry-form .franchise-inquiry-form-heading h2 {
+    text-align: center;
+}
