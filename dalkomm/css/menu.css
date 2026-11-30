@@ -399,3 +399,9 @@
     margin: 0 auto;
     object-fit: contain;
 }
+
+
+/* 베리큐브 제품 이미지만 다른 시그니처 음료와 시각적 크기 균형 조정 */
+.menu-group[data-menu-group="signature"] .menu-card--strawberry-cube .menu-card-image img {
+    transform: scale(.9);
+}
