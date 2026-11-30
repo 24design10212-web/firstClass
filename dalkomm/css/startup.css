@@ -2082,3 +2082,73 @@
         font-size: clamp(26px, 6vw, 32px);
     }
 }
+
+/* 창업문의 최종 배치 보정: 제목을 오른쪽 콘텐츠 영역 상단에 독립 배치 */
+.franchise-page .franchise-inquiry-layout > .franchise-inquiry-content {
+    display: flex;
+    grid-column: 2;
+    min-width: 0;
+    width: 100%;
+    flex-direction: column;
+    align-items: stretch;
+    justify-content: flex-start;
+    gap: 24px;
+}
+.franchise-page .franchise-inquiry-layout > .franchise-inquiry-content > .franchise-inquiry-form-heading {
+    display: block;
+    flex: 0 0 auto;
+    width: 100%;
+    margin: 0;
+    padding: 0;
+    text-align: center;
+}
+.franchise-page .franchise-inquiry-layout > .franchise-inquiry-content > .franchise-inquiry-form-heading h2 {
+    display: block;
+    width: 100%;
+    margin: 0;
+    color: var(--startup-black);
+    font-size: clamp(28px, 2.2vw, 40px);
+    font-weight: 700;
+    line-height: 1.25;
+    letter-spacing: -.04em;
+    text-align: center;
+}
+.franchise-page .franchise-inquiry-layout > .franchise-inquiry-content > .franchise-inquiry-form {
+    display: grid;
+    width: 100%;
+    min-width: 0;
+    margin: 0;
+}
+@media (max-width: 900px) {
+    .franchise-page .franchise-inquiry-layout > .franchise-inquiry-content {
+        grid-column: 2;
+        gap: 20px;
+    }
+}
+@media (max-width: 760px) {
+    .franchise-page .franchise-inquiry-layout > .franchise-inquiry-content {
+        display: flex;
+        grid-column: auto;
+        width: 100%;
+        gap: 20px;
+    }
+    .franchise-page .franchise-inquiry-layout > .franchise-inquiry-content > .franchise-inquiry-form-heading h2 {
+        font-size: clamp(26px, 6vw, 32px);
+    }
+}
+
+/* 가맹 절차 08번 숫자를 주황색 원의 정중앙에 고정 */
+.franchise-page .process-grid > li:nth-child(8) > .process-number {
+    display: flex;
+    box-sizing: border-box;
+    flex: 0 0 30px;
+    width: 30px;
+    height: 30px;
+    align-items: center;
+    justify-content: center;
+    margin: 0 0 12px;
+    padding: 0;
+    line-height: 1;
+    text-align: center;
+    transform: none;
+}
