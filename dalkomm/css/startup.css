@@ -1984,106 +1984,28 @@
     }
 }
 
-/* 창업문의 제목을 이미지 영역의 오른쪽으로 정렬 */
-.franchise-page .franchise-inquiry-visual .franchise-section-heading,
-.franchise-page .franchise-inquiry-visual .franchise-section-heading h2 {
-    text-align: right;
-}
-
-
-/* 창업문의 제목: 왼쪽 이미지가 아닌 오른쪽 상담 폼의 상단에 배치 */
-.franchise-page .franchise-inquiry-visual .franchise-section-heading {
-    display: none;
-}
-.franchise-page .franchise-inquiry-layout .franchise-inquiry-form .franchise-inquiry-form-heading {
-    grid-column: 1 / -1;
-    width: 100%;
-    margin: 0 0 4px;
-    text-align: right;
-}
-.franchise-page .franchise-inquiry-layout .franchise-inquiry-form .franchise-inquiry-form-heading h2 {
-    margin: 0;
-    text-align: right;
-}
-@media (max-width: 900px) {
-    .franchise-page .franchise-inquiry-layout .franchise-inquiry-form .franchise-inquiry-form-heading {
-        grid-column: 1;
-    }
-}
-
-
-/* 창업문의 제목을 상담 폼 상단 중앙에 정렬 */
-.franchise-page .franchise-inquiry-layout .franchise-inquiry-form .franchise-inquiry-form-heading,
-.franchise-page .franchise-inquiry-layout .franchise-inquiry-form .franchise-inquiry-form-heading h2 {
-    text-align: center;
-}
-
-
-/* 창업문의 제목을 폼 전체 너비의 정중앙에 안정적으로 배치 */
-.franchise-page .franchise-inquiry-layout .franchise-inquiry-form > .franchise-inquiry-form-heading {
-    grid-column: 1 / -1;
-    display: flex;
-    justify-content: center;
+/* 창업문의 최종 레이아웃: 이미지 왼쪽, 제목과 폼은 오른쪽 한 열로 정렬 */
+.franchise-page .franchise-inquiry-layout {
+    display: grid;
+    grid-template-columns: minmax(0, .95fr) minmax(0, 1.05fr);
     align-items: center;
-    width: 100%;
-    margin: 0 0 8px;
-    padding: 0;
-    text-align: center;
+    gap: clamp(32px, 4vw, 64px);
+    width: min(1480px, 100%);
+    margin: 0 auto;
 }
-.franchise-page .franchise-inquiry-layout .franchise-inquiry-form > .franchise-inquiry-form-heading h2 {
-    display: block;
-    width: 100%;
-    margin: 0;
-    text-align: center;
-}
-@media (max-width: 900px) {
-    .franchise-page .franchise-inquiry-layout .franchise-inquiry-form > .franchise-inquiry-form-heading {
-        grid-column: 1;
-        margin-bottom: 4px;
-    }
-}
-
-
-/* 창업문의 제목은 폼과 분리하고 오른쪽 콘텐츠 영역의 상단에 독립 배치 */
-.franchise-page .franchise-inquiry-content {
-    display: flex;
+.franchise-page .franchise-inquiry-visual {
     min-width: 0;
-    flex-direction: column;
-    align-items: stretch;
-    justify-content: center;
-    gap: 28px;
+    width: 100%;
 }
-.franchise-page .franchise-inquiry-content > .franchise-inquiry-form-heading {
+.franchise-page .franchise-inquiry-image {
     display: block;
     width: 100%;
-    margin: 0;
-    padding: 0;
-    text-align: center;
+    max-width: 100%;
+    height: auto;
+    object-fit: contain;
+    object-position: center;
+    border-radius: 20px;
 }
-.franchise-page .franchise-inquiry-content > .franchise-inquiry-form-heading h2 {
-    margin: 0;
-    color: var(--startup-black);
-    font-size: clamp(28px, 2.2vw, 40px);
-    font-weight: 700;
-    line-height: 1.25;
-    letter-spacing: -.04em;
-    text-align: center;
-}
-.franchise-page .franchise-inquiry-content > .franchise-inquiry-form {
-    width: 100%;
-    margin: 0;
-}
-@media (max-width: 760px) {
-    .franchise-page .franchise-inquiry-content {
-        width: 100%;
-        gap: 20px;
-    }
-    .franchise-page .franchise-inquiry-content > .franchise-inquiry-form-heading h2 {
-        font-size: clamp(26px, 6vw, 32px);
-    }
-}
-
-/* 창업문의 최종 배치 보정: 제목을 오른쪽 콘텐츠 영역 상단에 독립 배치 */
 .franchise-page .franchise-inquiry-layout > .franchise-inquiry-content {
     display: flex;
     grid-column: 2;
@@ -2091,7 +2013,7 @@
     width: 100%;
     flex-direction: column;
     align-items: stretch;
-    justify-content: flex-start;
+    justify-content: center;
     gap: 24px;
 }
 .franchise-page .franchise-inquiry-layout > .franchise-inquiry-content > .franchise-inquiry-form-heading {
@@ -2107,7 +2029,7 @@
     width: 100%;
     margin: 0;
     color: var(--startup-black);
-    font-size: clamp(28px, 2.2vw, 40px);
+    font-size: clamp(32px, 2.6vw, 40px);
     font-weight: 700;
     line-height: 1.25;
     letter-spacing: -.04em;
@@ -2115,40 +2037,61 @@
 }
 .franchise-page .franchise-inquiry-layout > .franchise-inquiry-content > .franchise-inquiry-form {
     display: grid;
+    box-sizing: border-box;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 24px 28px;
     width: 100%;
     min-width: 0;
     margin: 0;
+    padding: 0;
+    background: transparent;
 }
 @media (max-width: 900px) {
+    .franchise-page .franchise-inquiry-layout {
+        grid-template-columns: minmax(0, .85fr) minmax(0, 1.15fr);
+        gap: 28px;
+    }
     .franchise-page .franchise-inquiry-layout > .franchise-inquiry-content {
-        grid-column: 2;
         gap: 20px;
+    }
+    .franchise-page .franchise-inquiry-layout > .franchise-inquiry-content > .franchise-inquiry-form {
+        grid-template-columns: 1fr;
+    }
+    .franchise-page .franchise-inquiry-layout > .franchise-inquiry-content > .franchise-inquiry-form .form-field--message,
+    .franchise-page .franchise-inquiry-layout > .franchise-inquiry-content > .franchise-inquiry-form .privacy-consent,
+    .franchise-page .franchise-inquiry-layout > .franchise-inquiry-content > .franchise-inquiry-form .inquiry-submit,
+    .franchise-page .franchise-inquiry-layout > .franchise-inquiry-content > .franchise-inquiry-form .form-notice {
+        grid-column: 1;
     }
 }
 @media (max-width: 760px) {
-    .franchise-page .franchise-inquiry-layout > .franchise-inquiry-content {
+    .franchise-page .franchise-inquiry-layout {
         display: flex;
-        grid-column: auto;
+        flex-direction: column;
+        align-items: stretch;
+        gap: 28px;
+    }
+    .franchise-page .franchise-inquiry-visual,
+    .franchise-page .franchise-inquiry-layout > .franchise-inquiry-content {
         width: 100%;
+    }
+    .franchise-page .franchise-inquiry-image {
+        max-height: 420px;
+        object-fit: contain;
+    }
+    .franchise-page .franchise-inquiry-layout > .franchise-inquiry-content {
         gap: 20px;
     }
     .franchise-page .franchise-inquiry-layout > .franchise-inquiry-content > .franchise-inquiry-form-heading h2 {
-        font-size: clamp(26px, 6vw, 32px);
+        font-size: 32px;
+    }
+    .franchise-page .franchise-inquiry-layout > .franchise-inquiry-content > .franchise-inquiry-form {
+        grid-template-columns: 1fr;
+        padding: 0;
     }
 }
-
-/* 가맹 절차 08번 숫자를 주황색 원의 정중앙에 고정 */
-.franchise-page .process-grid > li:nth-child(8) > .process-number {
-    display: flex;
-    box-sizing: border-box;
-    flex: 0 0 30px;
-    width: 30px;
-    height: 30px;
-    align-items: center;
-    justify-content: center;
-    margin: 0 0 12px;
-    padding: 0;
-    line-height: 1;
-    text-align: center;
-    transform: none;
+@media (max-width: 420px) {
+    .franchise-page .franchise-inquiry-layout > .franchise-inquiry-content > .franchise-inquiry-form-heading h2 {
+        font-size: 28px;
+    }
 }
