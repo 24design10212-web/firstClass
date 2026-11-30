@@ -1862,7 +1862,7 @@
     display: grid;
     grid-template-columns: minmax(0, .95fr) minmax(0, 1.05fr);
     align-items: center;
-    gap: clamp(32px, 4vw, 64px);
+    gap: clamp(56px, 6vw, 88px);
     width: min(1480px, 100%);
     margin: 0 auto;
 }
@@ -1894,14 +1894,14 @@
     width: 100%;
     margin: 0 0 28px;
     padding: 0;
-    text-align: center;
+    text-align: left;
 }
 .franchise-page .franchise-inquiry-layout > .franchise-inquiry-content > .franchise-inquiry-form-heading h2 {
     display: block;
-    width: 100%;
+    width: auto;
     margin: 0;
     padding: 0;
-    text-align: center;
+    text-align: left;
 }
 .franchise-page .franchise-inquiry-layout > .franchise-inquiry-content > .franchise-inquiry-form {
     display: grid;
@@ -1926,7 +1926,7 @@
 @media (max-width: 900px) {
     .franchise-page .franchise-inquiry-layout {
         grid-template-columns: minmax(0, .85fr) minmax(0, 1.15fr);
-        gap: 28px;
+        gap: 36px;
     }
     .franchise-page .franchise-inquiry-layout > .franchise-inquiry-content > .franchise-inquiry-form {
         grid-template-columns: 1fr;
