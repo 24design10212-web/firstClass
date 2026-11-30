@@ -1883,7 +1883,7 @@
 .franchise-page .franchise-inquiry-layout > .franchise-inquiry-content {
     display: flex;
     flex-direction: column;
-    justify-content: space-between;
+    justify-content: flex-start;
     grid-column: 2;
     min-width: 0;
     width: 100%;
@@ -1908,6 +1908,8 @@
 }
 .franchise-page .franchise-inquiry-layout > .franchise-inquiry-content > .franchise-inquiry-form {
     display: grid;
+    flex: 1 1 auto;
+    align-content: space-between;
     box-sizing: border-box;
     grid-template-columns: repeat(2, minmax(0, 1fr));
     gap: 24px 28px;
