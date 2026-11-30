@@ -157,8 +157,7 @@
 /* 창업 안내 주요 섹션 제목 크기 통일 */
 .brand-choice-section .franchise-section-heading h2,
 .franchise-cost-section .franchise-section-heading h2,
-.franchise-process-section .franchise-section-heading h2,
-.franchise-inquiry-section .franchise-section-heading h2 {
+.franchise-process-section .franchise-section-heading h2 {
     font-size: 48px;
 }
 .franchise-benefits .franchise-section-heading > p:not(.eyebrow) {
@@ -549,8 +548,7 @@
     .franchise-benefits .franchise-section-heading h2 { font-size: 32px; }
     .brand-choice-section .franchise-section-heading h2,
     .franchise-cost-section .franchise-section-heading h2,
-    .franchise-process-section .franchise-section-heading h2,
-    .franchise-inquiry-section .franchise-section-heading h2 { font-size: 32px; }
+    .franchise-process-section .franchise-section-heading h2 { font-size: 32px; }
     .franchise-benefits .franchise-section-heading > p:not(.eyebrow) { font-size: 14px; }
     .benefit-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 38px 20px; }
     .benefit-card img { border-radius: 18px; }
@@ -1150,15 +1148,12 @@
     padding: 120px 20px;
     background: #f7f5f0;
 }
-.franchise-page .franchise-inquiry-section .franchise-section-heading {
-    margin-bottom: 80px;
-}
 .franchise-page .franchise-inquiry-form {
     grid-template-columns: repeat(2, minmax(0, 1fr));
-    gap: 24px 40px;
-    width: min(1880px, 100%);
-    padding: 20px 80px 64px;
-    background: #f7f5f0;
+    gap: 24px 28px;
+    width: 100%;
+    padding: 0;
+    background: transparent;
     font-size: 15px;
 }
 .franchise-page .franchise-inquiry-form .choice-field:first-child { width: 224px; }
@@ -1208,7 +1203,7 @@
     .franchise-page .process-grid { gap: 60px 18px; }
     .franchise-page .process-grid h3 { font-size: 18px; }
     .franchise-page .process-grid li:not(:nth-child(5n))::after { right: -28px; width: 32px; height: 32px; }
-    .franchise-page .franchise-inquiry-form { padding-right: 40px; padding-left: 40px; }
+
 }
 @media (max-width: 760px) {
     .franchise-page .brand-choice-section { padding-top: 64px; padding-bottom: 64px; }
@@ -1252,7 +1247,6 @@
     .franchise-page .process-grid h3 { font-size: 16px; }
     .franchise-page .process-grid p { font-size: 14px !important; }
     .franchise-page main .franchise-inquiry-section { padding: 64px 20px; }
-    .franchise-page .franchise-inquiry-section .franchise-section-heading { margin-bottom: 40px; }
     .franchise-page .franchise-inquiry-form { grid-template-columns: 1fr; gap: 20px; width: 100%; padding: 0; }
     .franchise-page .franchise-inquiry-form .choice-field:first-child,
     .franchise-page .franchise-inquiry-form .choice-field:nth-child(2) { width: 100%; }
@@ -1768,127 +1762,6 @@
 .franchise-page .footer-family-menu a:focus-visible {
     background: #f5f5f5;
     color: #e86b2d;
-}
-
-
-/* 창업문의: 왼쪽 이미지 영역은 비워두고 오른쪽에 문의 폼 배치 */
-.franchise-page .franchise-inquiry-layout {
-    display: grid;
-    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
-    align-items: start;
-    gap: 48px;
-    width: min(1480px, 100%);
-    margin: 0 auto;
-}
-.franchise-page .franchise-inquiry-image-space {
-    min-width: 0;
-    min-height: 620px;
-}
-.franchise-page .franchise-inquiry-layout .franchise-inquiry-form {
-    width: 100%;
-    min-width: 0;
-    margin: 0;
-    padding: 20px 0 0;
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-    gap: 24px 28px;
-}
-@media (max-width: 900px) {
-    .franchise-page .franchise-inquiry-layout {
-        grid-template-columns: minmax(0, .8fr) minmax(0, 1.2fr);
-        gap: 28px;
-    }
-    .franchise-page .franchise-inquiry-image-space {
-        min-height: 560px;
-    }
-    .franchise-page .franchise-inquiry-layout .franchise-inquiry-form {
-        grid-template-columns: 1fr;
-    }
-    .franchise-page .franchise-inquiry-layout .franchise-inquiry-form .form-field--message,
-    .franchise-page .franchise-inquiry-layout .franchise-inquiry-form .privacy-consent,
-    .franchise-page .franchise-inquiry-layout .franchise-inquiry-form .inquiry-submit,
-    .franchise-page .franchise-inquiry-layout .franchise-inquiry-form .form-notice {
-        grid-column: 1;
-    }
-}
-@media (max-width: 760px) {
-    .franchise-page .franchise-inquiry-layout {
-        display: block;
-    }
-    .franchise-page .franchise-inquiry-image-space {
-        display: none;
-    }
-    .franchise-page .franchise-inquiry-layout .franchise-inquiry-form {
-        grid-template-columns: 1fr;
-        padding: 0;
-    }
-}
-
-
-/* 창업문의: 왼쪽 제목과 이미지, 오른쪽 상담 폼 */
-.franchise-page .franchise-inquiry-layout {
-    grid-template-columns: minmax(0, .95fr) minmax(0, 1.05fr);
-    align-items: center;
-    gap: clamp(32px, 4vw, 64px);
-}
-.franchise-page .franchise-inquiry-visual {
-    display: flex;
-    min-width: 0;
-    flex-direction: column;
-    align-items: flex-start;
-    justify-content: center;
-}
-.franchise-page .franchise-inquiry-visual .franchise-section-heading {
-    width: 100%;
-    margin: 0 0 28px;
-    text-align: left;
-}
-.franchise-page .franchise-inquiry-visual .franchise-section-heading h2 {
-    text-align: left;
-}
-.franchise-page .franchise-inquiry-image {
-    display: block;
-    width: 100%;
-    max-width: 100%;
-    height: auto;
-    object-fit: contain;
-    object-position: center;
-    border-radius: 20px;
-}
-.franchise-page .franchise-inquiry-layout .franchise-inquiry-form {
-    align-self: center;
-}
-@media (max-width: 900px) {
-    .franchise-page .franchise-inquiry-layout {
-        grid-template-columns: minmax(0, .85fr) minmax(0, 1.15fr);
-        gap: 28px;
-    }
-    .franchise-page .franchise-inquiry-visual .franchise-section-heading {
-        margin-bottom: 20px;
-    }
-}
-@media (max-width: 760px) {
-    .franchise-page .franchise-inquiry-layout {
-        display: flex;
-        flex-direction: column;
-        align-items: stretch;
-        gap: 28px;
-    }
-    .franchise-page .franchise-inquiry-visual {
-        width: 100%;
-    }
-    .franchise-page .franchise-inquiry-visual .franchise-section-heading {
-        margin-bottom: 16px;
-    }
-    .franchise-page .franchise-inquiry-image {
-        width: 100%;
-        max-height: 420px;
-        object-fit: contain;
-    }
-    .franchise-page .franchise-inquiry-layout .franchise-inquiry-form {
-        width: 100%;
-        padding: 0;
-        grid-template-columns: 1fr;
-    }
 }
 
 
