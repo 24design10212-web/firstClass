@@ -1983,3 +1983,9 @@
         height: 33px;
     }
 }
+
+/* 창업문의 제목을 이미지 영역의 오른쪽으로 정렬 */
+.franchise-page .franchise-inquiry-visual .franchise-section-heading,
+.franchise-page .franchise-inquiry-visual .franchise-section-heading h2 {
+    text-align: right;
+}
