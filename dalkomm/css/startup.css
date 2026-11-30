@@ -1857,17 +1857,17 @@
     }
 }
 
-/* 창업문의: 이미지 왼쪽, 제목과 폼은 오른쪽 영역 안에서 같은 기준으로 중앙 정렬 */
+/* 창업문의: 이미지와 오른쪽 제목·폼의 위아래 기준선을 맞춤 */
 .franchise-page .franchise-inquiry-layout {
     display: grid;
     grid-template-columns: minmax(0, .95fr) minmax(0, 1.05fr);
-    align-items: center;
+    align-items: stretch;
     gap: clamp(56px, 6vw, 88px);
     width: min(1480px, 100%);
     margin: 0 auto;
 }
 .franchise-page .franchise-inquiry-visual {
-    display: block;
+    display: flex;
     min-width: 0;
     width: 100%;
 }
@@ -1875,13 +1875,15 @@
     display: block;
     width: 100%;
     max-width: 100%;
-    height: auto;
+    height: 100%;
     object-fit: contain;
     object-position: center;
     border-radius: 20px;
 }
 .franchise-page .franchise-inquiry-layout > .franchise-inquiry-content {
-    display: block;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
     grid-column: 2;
     min-width: 0;
     width: 100%;
