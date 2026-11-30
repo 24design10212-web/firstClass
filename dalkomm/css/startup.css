@@ -2042,3 +2042,43 @@
         margin-bottom: 4px;
     }
 }
+
+
+/* 창업문의 제목은 폼과 분리하고 오른쪽 콘텐츠 영역의 상단에 독립 배치 */
+.franchise-page .franchise-inquiry-content {
+    display: flex;
+    min-width: 0;
+    flex-direction: column;
+    align-items: stretch;
+    justify-content: center;
+    gap: 28px;
+}
+.franchise-page .franchise-inquiry-content > .franchise-inquiry-form-heading {
+    display: block;
+    width: 100%;
+    margin: 0;
+    padding: 0;
+    text-align: center;
+}
+.franchise-page .franchise-inquiry-content > .franchise-inquiry-form-heading h2 {
+    margin: 0;
+    color: var(--startup-black);
+    font-size: clamp(28px, 2.2vw, 40px);
+    font-weight: 700;
+    line-height: 1.25;
+    letter-spacing: -.04em;
+    text-align: center;
+}
+.franchise-page .franchise-inquiry-content > .franchise-inquiry-form {
+    width: 100%;
+    margin: 0;
+}
+@media (max-width: 760px) {
+    .franchise-page .franchise-inquiry-content {
+        width: 100%;
+        gap: 20px;
+    }
+    .franchise-page .franchise-inquiry-content > .franchise-inquiry-form-heading h2 {
+        font-size: clamp(26px, 6vw, 32px);
+    }
+}
