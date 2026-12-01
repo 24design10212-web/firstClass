@@ -407,16 +407,18 @@
 }
 
 
-/* ICE 허니몽 상세 카드: 베이지 정보 영역을 넓히고 하단 흰색 메뉴명 영역은 콘텐츠 높이만 유지 */
+/* ICE 허니몽 상세 카드: 흰색 메뉴명 영역을 큐브라떼 카드와 같은 높이로 맞춤 */
 .menu-card--ice-honey-grapefruit {
     display: flex;
     flex-direction: column;
 }
 .menu-card--ice-honey-grapefruit .cube-latte-details {
     flex: 1 1 auto;
-    min-height: 340px;
+    min-height: 0;
 }
 .menu-card--ice-honey-grapefruit .menu-card-copy {
-    flex: 0 0 auto;
-    padding: 14px 22px 18px;
+    box-sizing: border-box;
+    flex: 0 0 194px;
+    min-height: 194px;
+    padding: 20px 22px 24px;
 }
