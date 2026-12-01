@@ -24,7 +24,7 @@
     .about-screen{display:flex;align-items:center;padding:5.5rem max(5.2vw,24px)}.about-wrap{width:min(100%,1600px);margin:auto}
     .eyebrow{margin:0 0 28px;color:#1D3C64;font:700 13px/1.2 "Raleway",sans-serif;letter-spacing:.03em}.top-rule{height:1px;background:var(--line);margin-bottom:54px}
     .about-grid{display:grid;grid-template-columns:minmax(260px,.78fr) minmax(0,1.35fr);column-gap:clamp(55px,9vw,150px);row-gap:56px}
-    .profile-column{display:flex;flex-direction:column;min-height:570px}.profile-photo{width:190px;aspect-ratio:1;border-radius:50%;margin:0 0 38px;display:grid;place-items:center;background:linear-gradient(145deg,#dce9f5,#f4f7fa);border:1px solid #e5edf4;color:var(--blue);font:500 38px "Raleway",sans-serif;letter-spacing:.12em}
+    .profile-column{display:flex;flex-direction:column;min-height:570px}.profile-photo{display:block;width:190px;aspect-ratio:1;object-fit:cover;object-position:center 30%;border-radius:50%;margin:0 0 38px;border:1px solid #e5edf4;box-shadow:0 8px 24px rgba(25,56,95,.10)}
     .section-heading{margin:0 0 22px;color:var(--blue);font-size:20px;font-weight:700}.profile-copy{margin:0 0 18px;font-size:15px;line-height:1.8}
     .accent{width:48px;height:4px;margin-top:18px;background:#55BDEB;border-radius:10px}.contact{margin-top:auto;padding-top:55px}.contact .section-heading{margin-bottom:18px}.contact p{margin:0;font:16px "Raleway",sans-serif}
     .right-column{display:flex;flex-direction:column;gap:28px}.experience{padding-bottom:30px;border-bottom:1px solid var(--line)}
@@ -74,7 +74,7 @@
   <section class="screen about-screen" aria-label="About me">
     <div class="about-wrap"><p class="eyebrow">PORTFOLIO&nbsp; / &nbsp;ABOUT ME</p><div class="top-rule"></div>
       <div class="about-grid">
-        <div class="profile-column"><div class="profile-photo" aria-label="Profile photo placeholder">JOYUNA</div>
+        <div class="profile-column"><img class="profile-photo" src="./img/1.png" alt="조유나 프로필 사진">
           <h2 class="section-heading">ABOUT ME</h2><p class="profile-copy">서울인공지능고등학교 하이텍디자인과</p><p class="profile-copy">조유나&nbsp; JOYUNA</p><div class="accent"></div>
           <div class="contact"><h2 class="section-heading">CONTACT</h2><p>24design10212@gmail.com</p></div>
         </div>
