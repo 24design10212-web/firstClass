@@ -11,8 +11,8 @@
     *{box-sizing:border-box}html{scroll-behavior:smooth;scroll-snap-type:y proximity}
     body{margin:0;background:var(--paper);color:var(--navy);font-family:"Noto Sans KR",sans-serif}
     .screen{position:relative;width:100%;min-height:100svh;scroll-snap-align:start;overflow:hidden}
-    .cover-screen{display:grid;place-items:center;background:#F5F5F5}
-    .cover{position:relative;isolation:isolate;width:min(100vw,141.45svh);aspect-ratio:3508/2480;overflow:hidden;background:#F5F5F5;color:var(--blue);font-family:"Raleway",sans-serif}
+    .cover-screen{display:grid;place-items:center;min-height:100svh;height:100svh;background:#F5F5F5}
+    .cover{position:relative;isolation:isolate;flex:none;width:max(100vw,141.45svh);height:max(100svh,70.697vw);aspect-ratio:auto;overflow:hidden;background:#F5F5F5;color:var(--blue);font-family:"Raleway",sans-serif}
     .cover__art,.cover__wordmark,.cover__divider{position:absolute;display:block;height:auto;pointer-events:none;user-select:none}
     .cover__art--soft{z-index:1;left:45%;top:1.47%;width:60.5%;height:58.75%}.cover__art--light{z-index:2;left:47.9%;top:26.27%;width:54.2%;height:40.93%}
     .cover__art--prism{z-index:3;left:35.62%;top:29.03%;width:29.36%;height:36.29%}.cover__art--diagonal{z-index:4;left:41.8%;top:15.8%;width:50.9%;height:59.1%}
@@ -33,24 +33,25 @@
     .cert-skills{display:grid;grid-template-columns:1fr 1.15fr;gap:35px}.certificate-list{list-style:none;padding:0;margin:0}
     .certificate-list li{display:grid;grid-template-columns:1fr auto;gap:18px;margin:0 0 13px;font-size:14px}.certificate-list time{color:#888;font-family:"Raleway",sans-serif;white-space:nowrap}
     .skill-list{display:flex;flex-wrap:wrap;gap:12px;margin-top:25px}.skill{width:62px;height:62px;border:4px solid #9BDCF8;border-right-color:transparent;border-radius:50%;display:grid;place-items:center;color:var(--blue);font:600 13px "Raleway",sans-serif;background:rgba(255,255,255,.35)}
-    .work-screen{display:flex;align-items:center;padding:6rem max(6.2vw,24px)}.work-wrap{width:min(100%,1600px);margin:auto}
-    .work-title{margin:0 0 62px;color:var(--blue);font:300 clamp(36px,4.1vw,66px)/1 "Raleway",sans-serif;letter-spacing:-.035em}
-    .project-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:34px}
-    .project-card{min-height:270px;padding:34px;position:relative;display:flex;flex-direction:column;border:1px solid rgba(255,255,255,.95);border-radius:24px;background:rgba(255,255,255,.58);box-shadow:0 8px 18px rgba(33,73,116,.07)}
-    .project-card h3{margin:0;color:#19385F;font-size:clamp(18px,1.7vw,26px);font-weight:500}
-    .project-button{align-self:flex-end;margin-top:auto;padding:11px 21px;border-radius:30px;background:#3475D8;color:#fff;font:600 10px "Raleway",sans-serif;letter-spacing:.01em;text-decoration:none}
-    .project-button span{margin-left:6px;font-size:13px}.project-button--static{cursor:default}
+    .work-screen{position:relative;display:block;min-height:100svh;padding:0;background:#f2f3f5}
+    .work-wrap{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);width:max(100vw,141.45svh);height:max(100svh,70.697vw);overflow:hidden}
+    .work-title{position:absolute;left:6.215%;top:7.097%;margin:0;color:#2f66c5;font:400 3.65vw/1 "Raleway",sans-serif;letter-spacing:0;white-space:nowrap}
+    .project-grid{position:absolute;inset:0}
+    .project-card{position:absolute;display:block;padding:0;border:3px solid rgba(255,255,255,.95);border-radius:52px;background:rgba(255,255,255,.58);backdrop-filter:blur(26px);-webkit-backdrop-filter:blur(26px);box-shadow:0 14px 30px rgba(107,145,195,.10),inset 0 1px 8px rgba(255,255,255,.27);overflow:hidden}
+    .project-card:nth-child(1){left:6.215%;top:20.927%;width:43.729%;height:35.484%}
+    .project-card:nth-child(2){left:52.223%;top:20.927%;width:43.729%;height:35.484%}
+    .project-card:nth-child(3){left:6.215%;top:60.161%;width:34.208%;height:27.742%}
+    .project-card:nth-child(4){left:42.588%;top:60.161%;width:34.208%;height:27.742%}
+    .project-card h3{position:absolute;left:5.4%;top:9%;margin:0;color:#17365c;font:400 1.77vw/1.25 "Noto Sans KR",sans-serif}
+    .project-button{position:absolute;right:5.2%;bottom:6.8%;display:flex;align-items:center;justify-content:center;width:18.25%;height:8.64%;padding:0;border:2px solid #fff;border-radius:999px;background:#356fd0;color:#fff;font:600 .685vw/1 "Noto Sans KR",sans-serif;text-decoration:none;white-space:nowrap}
+    .project-button--static{cursor:default}
     .thanks-screen{display:grid;place-items:center;background:var(--paper)}.thanks-title{margin:0;color:var(--blue);font:300 clamp(48px,7vw,104px)/1 "Raleway",sans-serif;letter-spacing:.015em}
     @media(max-width:760px){
-      html{scroll-snap-type:none}.cover{width:100vw;height:100svh;aspect-ratio:auto}
-      .cover__art--soft{left:28%;top:3%;width:105%;height:36%;object-fit:contain}.cover__art--light{left:38%;top:34%;width:105%;height:28%;object-fit:contain}
-      .cover__art--prism{left:12%;top:24%;width:76%;height:34%;object-fit:contain}.cover__art--diagonal{left:20%;top:18%;width:100%;height:43%;object-fit:contain}
-      .cover__label{top:5%;font-size:clamp(9px,2.8vw,14px);letter-spacing:.22em}.cover__wordmark{left:7%;top:47%;width:86%}
-      .cover__divider{top:61%;width:22%}.cover__divider--left{left:7%}.cover__divider--right{left:71%}
-      .cover__tagline{top:59.8%;left:30%;width:40%;font-size:clamp(8px,2.45vw,12px);letter-spacing:.16em}
-      .about-screen,.work-screen{padding:58px 22px}.about-grid{grid-template-columns:1fr;gap:42px}.profile-column{min-height:0}.profile-photo{width:140px;margin-bottom:28px}
+      html{scroll-snap-type:none}.cover{width:max(100vw,141.45svh);height:max(100svh,70.697vw);aspect-ratio:auto}
+      .cover__label{font-size:clamp(11px,1.368vw,48px)}.cover__tagline{font-size:clamp(10px,1.368vw,48px)}
+      .about-screen{padding:58px 22px}.work-screen{padding:0}.about-grid{grid-template-columns:1fr;gap:42px}.profile-column{min-height:0}.profile-photo{width:140px;margin-bottom:28px}
       .contact{margin-top:42px;padding-top:0}.cert-skills{grid-template-columns:1fr;gap:34px}.right-column{gap:32px}
-      .work-title{margin-bottom:34px}.project-grid{grid-template-columns:1fr;gap:18px}.project-card{min-height:210px;padding:25px;border-radius:19px}
+      .work-title{font-size:3.65vw}.project-card h3{font-size:1.77vw}.project-button{font-size:.685vw}
       .thanks-title{font-size:clamp(42px,12vw,70px)}
     }
     @media(prefers-reduced-motion:no-preference){.cover__wordmark{animation:title-in .9s ease-out both}.cover__tagline{animation:tagline-in .9s .2s ease-out both}
@@ -95,10 +96,10 @@
     </div>
   </section>
   <section class="screen work-screen" aria-label="Work product"><div class="work-wrap"><h2 class="work-title">WORK PRODUCT</h2><div class="project-grid">
-    <article class="project-card"><h3>DAL.KOMM 리뉴얼 사이트</h3><a class="project-button" href="https://24design10212-web.github.io/firstClass/dalkomm/">VIEW PROJECT <span>↗</span></a></article>
-    <article class="project-card"><h3>상세페이지 리뉴얼</h3><a class="project-button" href="../page/">VIEW PROJECT <span>↗</span></a></article>
-    <article class="project-card"><h3>얼빗 브랜드 디자인</h3><span class="project-button project-button--static">VIEW PROJECT <span>↗</span></span></article>
-    <article class="project-card"><h3>휠체어 길 안내 앱 UI 디자인</h3><span class="project-button project-button--static">VIEW PROJECT <span>↗</span></span></article>
+    <article class="project-card"><h3>DAL.KOMM 리뉴얼 사이트</h3><a class="project-button" href="https://24design10212-web.github.io/firstClass/dalkomm/">VIEW PROJECT&nbsp; ↗</a></article>
+    <article class="project-card"><h3>상세페이지 리뉴얼</h3><a class="project-button" href="../page/">VIEW PROJECT&nbsp; ↗</a></article>
+    <article class="project-card"><h3>얼빛 브랜드 디자인</h3><span class="project-button project-button--static">VIEW PROJECT&nbsp; ↗</span></article>
+    <article class="project-card"><h3>휠체어 길 안내 앱 UI 디자인</h3><span class="project-button project-button--static">VIEW PROJECT&nbsp; ↗</span></article>
   </div></div></section>
   <section class="screen thanks-screen" aria-label="Thank you"><h2 class="thanks-title">THANK YOU</h2></section>
 </main>
