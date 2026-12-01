@@ -19,7 +19,8 @@
     .cover__beam{position:absolute;display:flex;align-items:center;justify-content:center;pointer-events:none}
     .cover__beam-inner{position:relative;flex:none}
     .cover__beam-inner img{display:block;width:100%;height:100%;object-fit:fill}
-    .cover__beam--diagonal .cover__beam-inner img{position:absolute;left:-.2%;top:-.27%;width:100.3%;height:100.59%}
+    .cover__beam--diagonal .cover__beam-image-wrap{position:absolute;inset:-.27% -.1% -.32% -.2%}
+    .cover__beam--diagonal .cover__beam-image-wrap img{display:block;width:100%;height:100%;max-width:none;object-fit:fill}
     /* Figma 원본의 바깥 프레임과 중앙 정렬된 회전 벡터 치수 재현 */
     .cover__beam--soft{z-index:1;left:47.90%;top:17.6266%;width:56.42%;height:40.9168%}
     .cover__beam--soft .cover__beam-inner{width:96.022%;height:79.382%;transform:rotate(-6.48deg)}
@@ -126,7 +127,7 @@
         <div class="cover__beam cover__beam--soft"><div class="cover__beam-inner"><img src="./img/cover-prism-soft.svg" alt=""></div></div>
         <div class="cover__beam cover__beam--light"><div class="cover__beam-inner"><img src="./img/cover-prism-light.svg" alt=""></div></div>
         <img class="cover__art cover__art--prism" src="./img/cover-prism-line.svg" alt="">
-        <div class="cover__beam cover__beam--diagonal"><div class="cover__beam-inner"><img src="./img/cover-diagonal.svg" alt=""></div></div>
+        <div class="cover__beam cover__beam--diagonal"><div class="cover__beam-inner"><div class="cover__beam-image-wrap"><img src="./img/cover-diagonal.svg" alt=""></div></div></div>
       </div>
       <p class="cover__label cover__label--name">JOYUNA</p><p class="cover__label cover__label--year">2026</p>
       <img class="cover__wordmark" src="./img/cover-title.svg" alt="PORTFOLIO">
