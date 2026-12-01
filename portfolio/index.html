@@ -3,208 +3,185 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="theme-color" content="#F5F5F5">
+  <meta name="theme-color" content="#F5F6F8">
   <meta name="description" content="JOYUNA Portfolio 2026 — Design with purpose.">
   <title>JOYUNA | Portfolio 2026</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Raleway:wght@400;500&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Raleway:wght@300;400;500;600;700&family=Noto+Sans+KR:wght@400;500;600;700&display=swap" rel="stylesheet">
   <style>
-    * { box-sizing: border-box; }
-    html, body { width: 100%; min-height: 100%; margin: 0; }
-    body {
-      min-height: 100svh;
-      display: grid;
-      place-items: center;
-      overflow: hidden;
-      background: #F5F5F5;
-      color: #2F66C5;
-      font-family: "Raleway", sans-serif;
+    :root { --blue:#2F66C5; --navy:#19385F; --sky:#70C9F2; --paper:#F5F6F8; --line:#DCE8F2; }
+    * { box-sizing:border-box; }
+    html { scroll-behavior:smooth; scroll-snap-type:y proximity; }
+    body { margin:0; background:var(--paper); color:var(--navy); font-family:"Noto Sans KR",sans-serif; }
+    .screen { position:relative; width:100%; min-height:100svh; scroll-snap-align:start; overflow:hidden; }
+    .cover-screen { display:grid; place-items:center; background:#F5F5F5; }
+    .cover { position:relative; isolation:isolate; width:min(100vw,141.45svh); aspect-ratio:3508/2480; overflow:hidden; background:#F5F5F5; color:var(--blue); font-family:"Raleway",sans-serif; }
+    .cover__art,.cover__wordmark,.cover__divider { position:absolute; display:block; height:auto; pointer-events:none; user-select:none; }
+    .cover__art--soft { z-index:1; left:45%; top:1.47%; width:60.5%; height:58.75%; }
+    .cover__art--light { z-index:2; left:47.9%; top:26.27%; width:54.2%; height:40.93%; }
+    .cover__art--prism { z-index:3; left:35.62%; top:29.03%; width:29.36%; height:36.29%; }
+    .cover__art--diagonal { z-index:4; left:41.8%; top:15.8%; width:50.9%; height:59.1%; }
+    .cover__label { position:absolute; z-index:5; top:5.56%; margin:0; color:var(--blue); font-size:clamp(11px,1.368vw,48px); font-weight:400; line-height:1.25; letter-spacing:.35em; white-space:nowrap; }
+    .cover__label--name { left:3.94%; } .cover__label--year { right:3.94%; }
+    .cover__wordmark { z-index:6; left:16.72%; top:47.58%; width:64.74%; }
+    .cover__divider { z-index:6; top:70.08%; width:15.99%; }
+    .cover__divider--left { left:17.67%; } .cover__divider--right { left:66.36%; }
+    .cover__tagline { position:absolute; z-index:7; top:68.95%; left:31.92%; width:36.16%; margin:0; color:var(--blue); text-align:center; font-size:clamp(10px,1.368vw,48px); font-weight:400; line-height:1.4; letter-spacing:.3em; white-space:nowrap; }
+    .sr-only { position:absolute; width:1px; height:1px; padding:0; margin:-1px; overflow:hidden; clip:rect(0,0,0,0); white-space:nowrap; border:0; }
+
+    .about-screen { display:flex; align-items:center; padding:5.5rem max(5.2vw,24px); }
+    .about-wrap { width:min(100%,1600px); margin:auto; }
+    .eyebrow { margin:0 0 28px; color:#1D3C64; font:700 13px/1.2 "Raleway",sans-serif; letter-spacing:.03em; }
+    .top-rule { height:1px; background:var(--line); margin-bottom:54px; }
+    .about-grid { display:grid; grid-template-columns:minmax(260px,.78fr) minmax(0,1.35fr); column-gap:clamp(55px,9vw,150px); row-gap:56px; }
+    .profile-column { display:flex; flex-direction:column; min-height:570px; }
+    .profile-photo { width:190px; aspect-ratio:1; border-radius:50%; margin:0 0 38px; display:grid; place-items:center; background:linear-gradient(145deg,#dce9f5,#f4f7fa); border:1px solid #e5edf4; color:var(--blue); font:500 38px "Raleway",sans-serif; letter-spacing:.12em; }
+    .section-heading { margin:0 0 22px; color:var(--blue); font-size:20px; font-weight:700; }
+    .profile-copy { margin:0 0 18px; font-size:15px; line-height:1.8; }
+    .accent { width:48px; height:4px; margin-top:18px; background:#55BDEB; border-radius:10px; }
+    .contact { margin-top:auto; padding-top:55px; }
+    .contact .section-heading { margin-bottom:18px; }
+    .contact p { margin:0; font:16px "Raleway",sans-serif; }
+    .right-column { display:flex; flex-direction:column; gap:28px; }
+    .experience { padding-bottom:30px; border-bottom:1px solid var(--line); }
+    .timeline { list-style:none; margin:0; padding:8px 0 0 4px; border-left:1px solid #AFCBE4; }
+    .timeline li { position:relative; padding:0 0 0 27px; margin:0 0 29px; font-size:15px; }
+    .timeline li:last-child { margin-bottom:0; }
+    .timeline li::before { content:""; position:absolute; width:9px; height:9px; border-radius:50%; left:-5px; top:6px; background:var(--blue); }
+    .cert-skills { display:grid; grid-template-columns:1fr 1.15fr; gap:35px; }
+    .certificate-list { list-style:none; padding:0; margin:0; }
+    .certificate-list li { display:grid; grid-template-columns:1fr auto; gap:18px; margin:0 0 13px; font-size:14px; }
+    .certificate-list time { color:#888; font-family:"Raleway",sans-serif; white-space:nowrap; }
+    .skill-list { display:flex; flex-wrap:wrap; gap:12px; margin-top:25px; }
+    .skill { width:62px; height:62px; border:4px solid #9BDCF8; border-right-color:transparent; border-radius:50%; display:grid; place-items:center; color:var(--blue); font:600 13px "Raleway",sans-serif; background:rgba(255,255,255,.35); }
+
+    .work-screen { display:flex; align-items:center; padding:6rem max(6.2vw,24px); }
+    .work-wrap { width:min(100%,1600px); margin:auto; }
+    .work-title { margin:0 0 62px; color:var(--blue); font:300 clamp(36px,4.1vw,66px)/1 "Raleway",sans-serif; letter-spacing:-.035em; }
+    .project-grid { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:34px; }
+    .project-card { min-height:270px; padding:34px; position:relative; display:flex; flex-direction:column; border:1px solid rgba(255,255,255,.95); border-radius:24px; background:rgba(255,255,255,.58); box-shadow:0 8px 18px rgba(33,73,116,.07); }
+    .project-card h3 { margin:0; color:#19385F; font-size:clamp(18px,1.7vw,26px); font-weight:500; }
+    .project-button { align-self:flex-end; margin-top:auto; padding:11px 21px; border-radius:30px; background:#3475D8; color:#fff; font:600 10px "Raleway",sans-serif; letter-spacing:.01em; text-decoration:none; }
+    .project-button span { margin-left:6px; font-size:13px; }
+
+    .thanks-screen { display:grid; place-items:center; background:var(--paper); }
+    .thanks-title { margin:0; color:var(--blue); font:300 clamp(48px,7vw,104px)/1 "Raleway",sans-serif; letter-spacing:.015em; }
+    @media(max-width:760px) {
+      html { scroll-snap-type:none; }
+      .cover { width:100vw; height:100svh; aspect-ratio:auto; }
+      .cover__art--soft { left:28%; top:3%; width:105%; height:36%; object-fit:contain; }
+      .cover__art--light { left:38%; top:34%; width:105%; height:28%; object-fit:contain; }
+      .cover__art--prism { left:12%; top:24%; width:76%; height:34%; object-fit:contain; }
+      .cover__art--diagonal { left:20%; top:18%; width:100%; height:43%; object-fit:contain; }
+      .cover__label { top:5%; font-size:clamp(9px,2.8vw,14px); letter-spacing:.22em; }
+      .cover__wordmark { left:7%; top:47%; width:86%; }
+      .cover__divider { top:61%; width:22%; }
+      .cover__divider--left { left:7%; } .cover__divider--right { left:71%; }
+      .cover__tagline { top:59.8%; left:30%; width:40%; font-size:clamp(8px,2.45vw,12px); letter-spacing:.16em; }
+      .about-screen,.work-screen { padding:58px 22px; }
+      .about-grid { grid-template-columns:1fr; gap:42px; }
+      .profile-column { min-height:0; }
+      .profile-photo { width:140px; margin-bottom:28px; }
+      .contact { margin-top:42px; padding-top:0; }
+      .cert-skills { grid-template-columns:1fr; gap:34px; }
+      .right-column { gap:32px; }
+      .work-title { margin-bottom:34px; }
+      .project-grid { grid-template-columns:1fr; gap:18px; }
+      .project-card { min-height:210px; padding:25px; border-radius:19px; }
+      .thanks-title { font-size:clamp(42px,12vw,70px); }
     }
-    .cover {
-      position: relative;
-      isolation: isolate;
-      width: min(100vw, 141.45svh);
-      aspect-ratio: 3508 / 2480;
-      overflow: hidden;
-      background: #F5F5F5;
-    }
-    .cover__art,
-    .cover__wordmark,
-    .cover__divider {
-      position: absolute;
-      display: block;
-      height: auto;
-      pointer-events: none;
-      user-select: none;
-    }
-    .cover__art--soft {
-      z-index: 1;
-      left: 45%;
-      top: 1.47%;
-      width: 60.5%;
-      height: 58.75%;
-    }
-    .cover__art--light {
-      z-index: 2;
-      left: 47.9%;
-      top: 26.27%;
-      width: 54.2%;
-      height: 40.93%;
-    }
-    .cover__art--prism {
-      z-index: 3;
-      left: 35.62%;
-      top: 29.03%;
-      width: 29.36%;
-      height: 36.29%;
-    }
-    .cover__art--diagonal {
-      z-index: 4;
-      left: 41.8%;
-      top: 15.8%;
-      width: 50.9%;
-      height: 59.1%;
-    }
-    .cover__label {
-      position: absolute;
-      z-index: 5;
-      top: 5.56%;
-      margin: 0;
-      color: #2F66C5;
-      font-size: clamp(11px, 1.368vw, 48px);
-      font-weight: 400;
-      line-height: 1.25;
-      letter-spacing: .35em;
-      white-space: nowrap;
-    }
-    .cover__label--name { left: 3.94%; }
-    .cover__label--year { right: 3.94%; }
-    .cover__wordmark {
-      z-index: 6;
-      left: 16.72%;
-      top: 47.58%;
-      width: 64.74%;
-    }
-    .cover__divider {
-      z-index: 6;
-      top: 70.08%;
-      width: 15.99%;
-    }
-    .cover__divider--left { left: 17.67%; }
-    .cover__divider--right { left: 66.36%; }
-    .cover__tagline {
-      position: absolute;
-      z-index: 7;
-      top: 68.95%;
-      left: 31.92%;
-      width: 36.16%;
-      margin: 0;
-      color: #2F66C5;
-      text-align: center;
-      font-size: clamp(10px, 1.368vw, 48px);
-      font-weight: 400;
-      line-height: 1.4;
-      letter-spacing: .3em;
-      white-space: nowrap;
-    }
-    .sr-only {
-      position: absolute;
-      width: 1px;
-      height: 1px;
-      padding: 0;
-      margin: -1px;
-      overflow: hidden;
-      clip: rect(0, 0, 0, 0);
-      white-space: nowrap;
-      border: 0;
-    }
-    @media (max-width: 600px) {
-      body { overflow: hidden; }
-      .cover {
-        width: 100vw;
-        height: 100svh;
-        aspect-ratio: auto;
-      }
-      .cover__art--soft {
-        left: 28%;
-        top: 3%;
-        width: 105%;
-        height: 36%;
-        object-fit: contain;
-      }
-      .cover__art--light {
-        left: 38%;
-        top: 34%;
-        width: 105%;
-        height: 28%;
-        object-fit: contain;
-      }
-      .cover__art--prism {
-        left: 12%;
-        top: 24%;
-        width: 76%;
-        height: 34%;
-        object-fit: contain;
-      }
-      .cover__art--diagonal {
-        left: 20%;
-        top: 18%;
-        width: 100%;
-        height: 43%;
-        object-fit: contain;
-      }
-      .cover__label {
-        top: 5%;
-        font-size: clamp(9px, 2.8vw, 14px);
-        letter-spacing: .22em;
-      }
-      .cover__wordmark {
-        left: 7%;
-        top: 47%;
-        width: 86%;
-      }
-      .cover__divider {
-        top: 61%;
-        width: 22%;
-      }
-      .cover__divider--left { left: 7%; }
-      .cover__divider--right { left: 71%; }
-      .cover__tagline {
-        top: 59.8%;
-        left: 30%;
-        width: 40%;
-        font-size: clamp(8px, 2.45vw, 12px);
-        letter-spacing: .16em;
-      }
-    }
-    @media (prefers-reduced-motion: no-preference) {
-      .cover__wordmark { animation: title-in .9s ease-out both; }
-      .cover__tagline { animation: tagline-in .9s .2s ease-out both; }
-      @keyframes title-in {
-        from { opacity: 0; transform: translateY(8px); }
-        to { opacity: 1; transform: translateY(0); }
-      }
-      @keyframes tagline-in {
-        from { opacity: 0; }
-        to { opacity: 1; }
-      }
+    @media(prefers-reduced-motion:no-preference) {
+      .cover__wordmark { animation:title-in .9s ease-out both; }
+      .cover__tagline { animation:tagline-in .9s .2s ease-out both; }
+      @keyframes title-in { from {opacity:0;transform:translateY(8px)} to {opacity:1;transform:translateY(0)} }
+      @keyframes tagline-in { from {opacity:0} to {opacity:1} }
     }
   </style>
 </head>
 <body>
-  <main class="cover" aria-label="JOYUNA 2026 포트폴리오 표지">
-    <h1 class="sr-only">JOYUNA Portfolio 2026</h1>
-    <img class="cover__art cover__art--soft" src="./img/cover-prism-soft.svg" alt="" aria-hidden="true">
-    <img class="cover__art cover__art--light" src="./img/cover-prism-light.svg" alt="" aria-hidden="true">
-    <img class="cover__art cover__art--prism" src="./img/cover-prism-line.svg" alt="" aria-hidden="true">
-    <img class="cover__art cover__art--diagonal" src="./img/cover-diagonal.svg" alt="" aria-hidden="true">
-    <p class="cover__label cover__label--name">JOYUNA</p>
-    <p class="cover__label cover__label--year">2026</p>
-    <img class="cover__wordmark" src="./img/cover-title.svg" alt="PORTFOLIO">
-    <img class="cover__divider cover__divider--left" src="./img/cover-divider.svg" alt="" aria-hidden="true">
-    <p class="cover__tagline">DESIGN WITH PURPOSE.</p>
-    <img class="cover__divider cover__divider--right" src="./img/cover-divider.svg" alt="" aria-hidden="true">
+  <main>
+    <section class="screen cover-screen" aria-label="Portfolio cover">
+      <div class="cover">
+        <h1 class="sr-only">JOYUNA Portfolio 2026</h1>
+        <img class="cover__art cover__art--soft" src="./img/cover-prism-soft.svg" alt="" aria-hidden="true">
+        <img class="cover__art cover__art--light" src="./img/cover-prism-light.svg" alt="" aria-hidden="true">
+        <img class="cover__art cover__art--prism" src="./img/cover-prism-line.svg" alt="" aria-hidden="true">
+        <img class="cover__art cover__art--diagonal" src="./img/cover-diagonal.svg" alt="" aria-hidden="true">
+        <p class="cover__label cover__label--name">JOYUNA</p>
+        <p class="cover__label cover__label--year">2026</p>
+        <img class="cover__wordmark" src="./img/cover-title.svg" alt="PORTFOLIO">
+        <img class="cover__divider cover__divider--left" src="./img/cover-divider.svg" alt="" aria-hidden="true">
+        <p class="cover__tagline">DESIGN WITH PURPOSE.</p>
+        <img class="cover__divider cover__divider--right" src="./img/cover-divider.svg" alt="" aria-hidden="true">
+      </div>
+    </section>
+
+    <section class="screen about-screen" aria-label="About me">
+      <div class="about-wrap">
+        <p class="eyebrow">PORTFOLIO&nbsp; / &nbsp;ABOUT ME</p>
+        <div class="top-rule"></div>
+        <div class="about-grid">
+          <div class="profile-column">
+            <div class="profile-photo" aria-label="Profile photo placeholder">JOYUNA</div>
+            <h2 class="section-heading">ABOUT ME</h2>
+            <p class="profile-copy">서울인공지능고등학교 하이텍디자인과</p>
+            <p class="profile-copy">조유나&nbsp; JOYUNA</p>
+            <div class="accent"></div>
+            <div class="contact">
+              <h2 class="section-heading">CONTACT</h2>
+              <p>24design10212@gmail.com</p>
+            </div>
+          </div>
+          <div class="right-column">
+            <section class="experience">
+              <h2 class="section-heading">EXPERIENCE</h2>
+              <ul class="timeline">
+                <li>서울인공지능고등학교 입학</li>
+                <li>청소년 디자인 전람회</li>
+                <li>AI활용 웹 콘텐츠실무 양성과정</li>
+              </ul>
+            </section>
+            <div class="cert-skills">
+              <section>
+                <h2 class="section-heading">CERTIFICATE</h2>
+                <div class="accent"></div>
+                <ul class="certificate-list">
+                  <li><span>컴퓨터그래픽기능사</span><time>2025. 09. 30</time></li>
+                  <li><span>전자출판기능사</span><time>2026. 07. 10</time></li>
+                  <li><span>GTQ 일러스트 1급</span><time>2024. 07. 12</time></li>
+                  <li><span>GTQi 포토샵 1급</span><time>2024. 11. 15</time></li>
+                  <li><span>정보기술자격ITQ</span><time>2026. 11. 12</time></li>
+                </ul>
+              </section>
+              <section>
+                <h2 class="section-heading">SKILLS</h2>
+                <div class="accent"></div>
+                <div class="skill-list" aria-label="Design and development skills">
+                  <span class="skill">Ai</span><span class="skill">Ps</span><span class="skill">Id</span><span class="skill">Figma</span><span class="skill">Rhino</span><span class="skill">HTML</span><span class="skill">CSS</span><span class="skill">Git</span>
+                </div>
+              </section>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="screen work-screen" aria-label="Work product">
+      <div class="work-wrap">
+        <h2 class="work-title">WORK PRODUCT</h2>
+        <div class="project-grid">
+          <article class="project-card"><h3>DAL.KOMM 리뉴얼 사이트</h3><a class="project-button" href="https://24design10212-web.github.io/firstClass/dalkomm/">VIEW PROJECT <span>↗</span></a></article>
+          <article class="project-card"><h3>상세페이지 리뉴얼</h3><a class="project-button" href="../page/">VIEW PROJECT <span>↗</span></a></article>
+          <article class="project-card"><h3>얼빗 브랜드 디자인</h3><a class="project-button" href="#work-product">VIEW PROJECT <span>↗</span></a></article>
+          <article class="project-card"><h3>휠체어 길 안내 앱 UI 디자인</h3><a class="project-button" href="#work-product">VIEW PROJECT <span>↗</span></a></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="screen thanks-screen" aria-label="Thank you">
+      <h2 class="thanks-title">THANK YOU</h2>
+    </section>
   </main>
 </body>
 </html>
