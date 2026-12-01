@@ -407,18 +407,41 @@
 }
 
 
-/* ICE 허니몽 상세 카드: 흰색 메뉴명 영역을 큐브라떼 카드와 같은 높이로 맞춤 */
-.menu-card--ice-honey-grapefruit {
+/* 메뉴 카드 공통 높이: 이미지/상세정보 전환 전후와 하단 메뉴명 영역을 동일하게 유지 */
+.menu-card {
     display: flex;
     flex-direction: column;
+    height: 100%;
 }
-.menu-card--ice-honey-grapefruit .cube-latte-details {
-    flex: 1 1 auto;
+.menu-card-image-toggle,
+.cube-latte-details {
+    box-sizing: border-box;
+    flex: 0 0 auto;
+    width: 100%;
+    aspect-ratio: 1.18 / 1;
     min-height: 0;
 }
-.menu-card--ice-honey-grapefruit .menu-card-copy {
+.menu-card-image-toggle {
+    overflow: hidden;
+}
+.cube-latte-details {
+    overflow-y: auto;
+    scrollbar-gutter: stable;
+}
+.menu-card-copy {
     box-sizing: border-box;
     flex: 0 0 194px;
     min-height: 194px;
     padding: 20px 22px 24px;
+}
+@media (max-width: 600px) {
+    .menu-card-image-toggle,
+    .cube-latte-details {
+        aspect-ratio: 1 / 1;
+    }
+    .menu-card-copy {
+        flex-basis: 120px;
+        min-height: 120px;
+        padding: 14px 12px 16px;
+    }
 }
