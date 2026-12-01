@@ -1,0 +1,93 @@
+/* Brand story quote panel: keep the full oval visible and rebalance the quotation stack. */
+.brand-page .brand-story .story-layout {
+    align-items: center;
+}
+
+.brand-page .brand-story .story-note {
+    display: grid;
+    grid-template-rows: 58px auto 18px 72px;
+    justify-items: center;
+    align-content: center;
+    row-gap: 12px;
+    box-sizing: border-box;
+    width: min(100%, 540px);
+    max-width: 100%;
+    min-width: 0;
+    min-height: 0;
+    aspect-ratio: 3 / 2;
+    height: auto;
+    margin-inline: auto;
+    padding: 34px 38px;
+    overflow: visible;
+    border-radius: 50%;
+    transform: none;
+}
+
+.brand-page .brand-story .story-note > .story-note-mark:first-child {
+    order: 0;
+    align-self: center;
+    margin: 0;
+    font-size: 76px;
+    line-height: .78;
+}
+
+.brand-page .brand-story .story-note p {
+    order: 1;
+    align-self: center;
+    margin: 0;
+    line-height: 1.38;
+}
+
+.brand-page .brand-story .story-note-caption {
+    order: 2;
+    align-self: center;
+    margin: 0;
+    line-height: 1.4;
+    white-space: nowrap;
+}
+
+.brand-page .brand-story .story-note-mark--closing {
+    order: 3;
+    align-self: center;
+    justify-self: center;
+    margin: 18px 0 0;
+    font-size: 76px;
+    line-height: .78;
+}
+
+@media (max-width: 900px) {
+    .brand-page .brand-story .story-note {
+        width: min(100%, 500px);
+        padding: 30px 32px;
+    }
+}
+
+@media (max-width: 600px) {
+    .brand-page .brand-story .story-note {
+        width: min(100%, 420px);
+        min-height: 0;
+        aspect-ratio: 1.18 / 1;
+        padding: 30px 24px;
+        border-radius: 50%;
+        grid-template-rows: 50px auto 16px 60px;
+        row-gap: 10px;
+    }
+
+    .brand-page .brand-story .story-note > .story-note-mark:first-child,
+    .brand-page .brand-story .story-note-mark--closing {
+        font-size: 64px;
+    }
+
+    .brand-page .brand-story .story-note p {
+        font-size: 24px;
+    }
+
+    .brand-page .brand-story .story-note-caption {
+        font-size: 9px;
+        letter-spacing: .1em;
+    }
+
+    .brand-page .brand-story .story-note-mark--closing {
+        margin-top: 16px;
+    }
+}
