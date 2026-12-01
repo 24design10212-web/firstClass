@@ -14,6 +14,7 @@
     .screen{position:relative;width:100%;min-height:980px;scroll-snap-align:start;overflow:visible}
     .cover-screen{display:block;min-height:0;height:auto;overflow:hidden;background:#F5F5F5}
     .cover{position:relative;isolation:isolate;display:block;width:100%;height:auto;aspect-ratio:3508/2480;overflow:hidden;background:#F5F5F5;color:var(--blue);font-family:"Raleway",sans-serif}
+    .cover__visual{position:absolute;inset:0;z-index:0;pointer-events:none}
     .cover__art,.cover__wordmark,.cover__divider{position:absolute;display:block;height:auto;pointer-events:none;user-select:none}
     .cover__beam{position:absolute;display:flex;align-items:center;justify-content:center;pointer-events:none}
     .cover__beam-inner{position:relative;flex:none}
@@ -101,7 +102,7 @@
     .project-card:nth-child(3){left:6.215%;top:56.5%;width:43.729%;height:30.5%}
     .project-card:nth-child(4){left:52.223%;top:56.5%;width:43.729%;height:30.5%}
     .project-card h3{position:absolute;left:6.2%;top:22%;max-width:82%;margin:0;color:#17365c;font:500 1.82vw/1.35 "Pretendard Variable",Pretendard,sans-serif;letter-spacing:-.04em}
-    .project-button{position:absolute;right:5.2%;bottom:6.3%;display:flex;align-items:center;justify-content:center;width:23.5%;height:14%;padding:0 .7em;border: max(1px,.057vw) solid rgba(255,255,255,.95);border-radius:999px;background:#356fd0;color:#fff;font:600 .78vw/1 "Pretendard Variable",Pretendard,sans-serif;letter-spacing:.015em;text-decoration:none;white-space:nowrap;box-shadow:0 4px 12px rgba(47,102,197,.14)}
+    .project-button{position:absolute;right:5.2%;bottom:6.3%;display:flex;align-items:center;justify-content:center;width:23.5%;height:15.5%;padding:0 .7em;border: max(1px,.057vw) solid rgba(255,255,255,.95);border-radius:999px;background:#356fd0;color:#fff;font:600 .78vw/1 "Pretendard Variable",Pretendard,sans-serif;letter-spacing:.015em;text-align:center;text-decoration:none;white-space:nowrap;box-shadow:0 4px 12px rgba(47,102,197,.14)}
     .project-button--static{cursor:default}
     .thanks-screen{display:grid;place-items:center;min-height:980px;height:980px;background:var(--paper)}.thanks-title{margin:0;color:var(--blue);font:300 clamp(48px,7vw,104px)/1 "Raleway",sans-serif;letter-spacing:.015em}
     @media(max-width:760px){
@@ -120,10 +121,12 @@
 <main>
   <section class="screen cover-screen" aria-label="Portfolio cover">
     <div class="cover"><h1 class="sr-only">JOYUNA Portfolio 2026</h1>
-      <div class="cover__beam cover__beam--soft" aria-hidden="true"><div class="cover__beam-inner"><img src="./img/cover-prism-soft.svg" alt=""></div></div>
-      <div class="cover__beam cover__beam--light" aria-hidden="true"><div class="cover__beam-inner"><img src="./img/cover-prism-light.svg" alt=""></div></div>
-      <img class="cover__art cover__art--prism" src="./img/cover-prism-line.svg" alt="" aria-hidden="true">
-      <div class="cover__beam cover__beam--diagonal" aria-hidden="true"><div class="cover__beam-inner"><img src="./img/cover-diagonal.svg" alt=""></div></div>
+      <div class="cover__visual" aria-hidden="true">
+        <div class="cover__beam cover__beam--soft"><div class="cover__beam-inner"><img src="./img/cover-prism-soft.svg" alt=""></div></div>
+        <div class="cover__beam cover__beam--light"><div class="cover__beam-inner"><img src="./img/cover-prism-light.svg" alt=""></div></div>
+        <img class="cover__art cover__art--prism" src="./img/cover-prism-line.svg" alt="">
+        <div class="cover__beam cover__beam--diagonal"><div class="cover__beam-inner"><img src="./img/cover-diagonal.svg" alt=""></div></div>
+      </div>
       <p class="cover__label cover__label--name">JOYUNA</p><p class="cover__label cover__label--year">2026</p>
       <img class="cover__wordmark" src="./img/cover-title.svg" alt="PORTFOLIO">
       <img class="cover__divider cover__divider--left" src="./img/cover-divider.svg" alt="" aria-hidden="true">
