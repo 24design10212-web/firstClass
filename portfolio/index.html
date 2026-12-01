@@ -14,15 +14,16 @@
     .cover-screen{display:block;min-height:0;height:auto;overflow:hidden;background:#F5F5F5}
     .cover{position:relative;isolation:isolate;display:block;width:100%;height:auto;aspect-ratio:3508/2480;overflow:hidden;background:#F5F5F5;color:var(--blue);font-family:"Raleway",sans-serif}
     .cover__art,.cover__wordmark,.cover__divider{position:absolute;display:block;height:auto;pointer-events:none;user-select:none}
-    .cover__beam{position:absolute;display:flex;align-items:center;justify-content:center;pointer-events:none}
-    .cover__beam-inner{position:relative;flex:none}
+    .cover__beam{position:absolute;display:block;pointer-events:none}
+    .cover__beam-inner{position:absolute;left:0;bottom:0;width:100%;height:100%;transform-origin:left bottom}
     .cover__beam-inner img{display:block;width:100%;height:100%;object-fit:fill}
-    .cover__beam--soft{z-index:1;left:47.90%;top:17.6266%;width:56.418%;height:40.917%}
-    .cover__beam--soft .cover__beam-inner{width:96.025%;height:79.38%;transform:rotate(-6.48deg)}
-    .cover__beam--light{z-index:2;left:45.01%;top:-9.677%;width:65.36%;height:68.394%}
-    .cover__beam--light .cover__beam-inner{width:92.65%;height:84.42%;transform:rotate(-7.48deg)}
+    /* 세 빛 요소의 기준점을 프리즘 하단 꼭짓점(1765px, 1461.176px)에 고정 */
+    .cover__beam--soft{z-index:1;left:50.3147%;bottom:41.0816%;width:54.179%;height:32.48%}
+    .cover__beam--soft .cover__beam-inner{transform:rotate(-6.48deg)}
+    .cover__beam--light{z-index:2;left:50.3147%;bottom:41.0816%;width:60.53%;height:57.742%}
+    .cover__beam--light .cover__beam-inner{transform:rotate(-7.48deg)}
     .cover__art--prism{z-index:3;left:35.63%;top:29.03%;width:29.36%;height:36.29%;object-fit:fill}
-    .cover__art--diagonal{z-index:4;left:41.80%;top:-3.508%;width:57.45%;height:62.419%;transform:none}
+    .cover__art--diagonal{z-index:4;left:50.3147%;bottom:41.0816%;width:50.78%;height:44.755%;object-fit:fill;transform-origin:left bottom;transform:rotate(-15.59deg)}
     .cover__label{position:absolute;z-index:5;top:5.56%;margin:0;color:var(--blue);font-size:1.368vw;font-weight:400;line-height:1.25;letter-spacing:.35em;white-space:nowrap}
     .cover__label--name{left:3.94%}.cover__label--year{right:2.28%}
     .cover__wordmark{z-index:6;left:16.70%;top:47.58%;width:64.77%;height:4.36%}
