@@ -589,8 +589,10 @@
 .official-app-copy h2 { margin:28px 0 0; font-size:26px; line-height:1.35; font-weight:650; letter-spacing:-.04em; }
 .official-app-copy > p:not(.app-kicker) { margin:18px 0 0; color:#666; font-size:16px; line-height:1.8; word-break:keep-all; }
 .official-app-actions { display:flex; flex-wrap:wrap; gap:12px; margin-top:32px; }
-.official-app-store { display:inline-flex; align-items:center; justify-content:space-between; gap:30px; min-width:160px; padding:14px 18px; border:1px solid #222; border-radius:14px; background:#fff; color:#222; font-size:14px; font-weight:600; }
+.official-app-store { display:inline-flex; align-items:center; justify-content:space-between; gap:30px; min-width:160px; min-height:52px; padding:14px 22px; border:1px solid #222; border-radius:999px; background:#fff; color:#222; font-size:14px; font-weight:600; transition:background .2s ease, color .2s ease, transform .2s ease; }
+.official-app-store:hover { transform:translateY(-2px); background:#222; color:#fff; }
 .official-app-store--dark { background:#222; color:#fff; }
+.official-app-store--dark:hover { background:#ff671f; border-color:#ff671f; color:#222; }
 .official-app-store span { font-size:18px; }
 .official-app-hero-image { position:relative; display:flex; align-items:center; justify-content:center; min-height:600px; }
 .official-app-hero-image img { position:relative; z-index:1; display:block; width:min(100%,520px); max-height:590px; object-fit:contain; }
