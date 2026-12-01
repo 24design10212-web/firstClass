@@ -32,18 +32,56 @@
     .cover__divider--left{left:17.67%}.cover__divider--right{left:66.36%}
     .cover__tagline{position:absolute;z-index:7;top:68.95%;left:31.92%;width:36.16%;margin:0;color:var(--blue);text-align:center;font-size:1.368vw;font-weight:400;line-height:1.4;letter-spacing:.3em;white-space:nowrap}
     .sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
-    .about-screen{display:flex;align-items:center;min-height:980px;padding:5.5rem max(5.2vw,24px)}.about-wrap{width:min(100%,1600px);margin:auto}
-    .eyebrow{margin:0 0 28px;color:#1D3C64;font:700 13px/1.2 "Raleway",sans-serif;letter-spacing:.03em}.top-rule{height:1px;background:var(--line);margin-bottom:54px}
-    .about-grid{display:grid;grid-template-columns:minmax(260px,.78fr) minmax(0,1.35fr);column-gap:clamp(55px,9vw,150px);row-gap:56px}
-    .profile-column{display:flex;flex-direction:column;min-height:570px}.profile-photo{display:block;width:190px;aspect-ratio:1;object-fit:cover;object-position:center 30%;border-radius:50%;margin:0 0 38px;border:1px solid #e5edf4;box-shadow:0 8px 24px rgba(25,56,95,.10)}
-    .section-heading{margin:0 0 22px;color:var(--blue);font-size:20px;font-weight:700}.profile-copy{margin:0 0 18px;font-size:15px;line-height:1.8}
-    .accent{width:48px;height:4px;margin-top:18px;background:#55BDEB;border-radius:10px}.contact{margin-top:auto;padding-top:55px}.contact .section-heading{margin-bottom:18px}.contact p{margin:0;font:16px "Raleway",sans-serif}
-    .right-column{display:flex;flex-direction:column;gap:28px}.experience{padding-bottom:30px;border-bottom:1px solid var(--line)}
-    .timeline{list-style:none;margin:0;padding:8px 0 0 4px;border-left:1px solid #AFCBE4}.timeline li{position:relative;padding:0 0 0 27px;margin:0 0 29px;font-size:15px}.timeline li:last-child{margin-bottom:0}
-    .timeline li:before{content:"";position:absolute;width:9px;height:9px;border-radius:50%;left:-5px;top:6px;background:var(--blue)}
-    .cert-skills{display:grid;grid-template-columns:1fr 1.15fr;gap:35px}.certificate-list{list-style:none;padding:0;margin:0}
-    .certificate-list li{display:grid;grid-template-columns:1fr auto;gap:18px;margin:0 0 13px;font-size:14px}.certificate-list time{color:#888;font-family:"Raleway",sans-serif;white-space:nowrap}
-    .skill-list{display:flex;flex-wrap:wrap;gap:12px;margin-top:25px}.skill{width:62px;height:62px;border:4px solid #9BDCF8;border-right-color:transparent;border-radius:50%;display:grid;place-items:center;color:var(--blue);font:600 13px "Raleway",sans-serif;background:rgba(255,255,255,.35)}
+    .about-screen{display:block;min-height:0;height:auto;padding:0;overflow:hidden;background:#f5f5f5}
+    .about-wrap{position:relative;width:100%;max-width:none;height:auto;aspect-ratio:3508/2480;margin:0 auto;overflow:hidden;color:#23364d}
+    .about-abs{position:absolute;margin:0}
+    .about-eyebrow{left:5.13%;top:4.23%;width:26%;font:600 .855vw/1.2 "Noto Sans KR",sans-serif;color:#17365d}
+    .about-top-rule{left:5.13%;top:7.863%;width:89.74%;height:.121%;background:#dce8f5}
+    .about-photo{left:5.13%;top:13.306%;width:14.82%;height:24.597%;object-fit:cover;object-position:center 30%;border-radius:50%}
+    .about-heading{font:700 1.368vw/1 "Noto Sans KR",sans-serif;color:#3769c8}
+    .about-main-heading{left:5.13%;top:41.935%;width:24.23%}
+    .about-school{left:5.27%;top:46.573%;width:21%;font:500 1.14vw/1 "Noto Sans KR",sans-serif;color:#23364d;white-space:nowrap}
+    .about-name{left:5.3%;top:50.806%;display:flex;gap:.57vw;align-items:center;font:400 1.197vw/1.2 "Noto Sans KR",sans-serif;white-space:nowrap}
+    .about-name strong{font-weight:500}
+    .about-underline{left:5.27%;top:56.048%;width:3.14%;height:.323%;background:#55bdeb;border-radius:999px}
+    .about-contact{left:5.13%;top:72.581%;width:31.36%}
+    .about-contact-email{left:5.27%;top:79.435%;font:400 1.14vw/1.2 "Noto Sans KR",sans-serif;color:#23364d}
+    .about-experience{left:41.33%;top:12.702%;width:24.23%}
+    .about-timeline-line{left:41.36%;top:17.702%;width:.057%;height:19.073%;background:#b8cfe7}
+    .about-timeline-dot{position:absolute;left:41.22%;width:.56vw;height:.56vw;border-radius:50%;background:#3769c8}
+    .about-timeline-dot.one{top:20.96%}.about-timeline-dot.two{top:26.05%}.about-timeline-dot.three{top:31.29%}
+    .about-timeline-copy{left:43.72%;top:19.96%;display:flex;flex-direction:column;gap:4.516%;height:15.4%;font:400 1.083vw/1.3 "Noto Sans KR",sans-serif;color:#111}
+    .about-right-rule{left:41.33%;top:38.71%;width:53.48%;height:.121%;background:#dce8f5}
+    .about-certificate{left:41.33%;top:41.73%;width:24%}
+    .about-cert-accent{left:41.33%;top:45.766%;width:2.57%;height:.282%;background:#55bdeb;border-radius:999px}
+    .about-cert-names{left:41.33%;top:48.79%;display:flex;flex-direction:column;gap:1.613%;font:400 1.083vw/1.94 "Noto Sans KR",sans-serif;color:#23364d}
+    .about-cert-dates{left:52.51%;top:48.63%;display:flex;flex-direction:column;gap:1.613%;font:400 1.14vw/1.94 "Raleway","Noto Sans KR",sans-serif;color:#818181;white-space:nowrap}
+    .about-skills{left:40.76%;top:72.34%;width:20%}
+    .about-skills-accent{left:40.76%;top:76.25%;width:2.57%;height:.282%;background:#55bdeb;border-radius:999px}
+    .skill-row{position:absolute;top:80.8%;height:5.95%;display:flex;align-items:center;justify-content:center}
+    .skill-ring{width:5.3vw;height:5.3vw;max-width:none;max-height:none;border:4px solid #9bdcf8;border-right-color:transparent;border-radius:50%;display:grid;place-items:center;background:transparent}
+    .skill-ring span{font:500 1.54vw/1 "Raleway",sans-serif}
+    .skill-ai{left:39.2%}.skill-ai span{color:#e88e17}.skill-ps{left:45.33%}.skill-ps span{color:#3e9ad5}.skill-id{left:51.46%}.skill-id span{color:#f04470}
+    .skill-figma{left:58.45%;width:4.9vw}.skill-figma .skill-ring{width:5.3vw;height:5.3vw}
+    .skill-rhino{left:66.2%;width:5.5vw}.skill-rhino .skill-ring{width:5.3vw;height:5.3vw}
+    .skill-html{left:71.8%;width:5.3vw}.skill-html span,.skill-css span{font:400 1.14vw/1 "Noto Sans KR",sans-serif;color:#111}
+    .skill-css{left:81.0%;width:5.3vw}.skill-git{left:87.3%;width:5.3vw}
+    .skill-git .skill-ring{border-right-color:#9bdcf8}
+    @media(max-width:760px){
+      .about-screen{padding:0;overflow:visible}
+      .about-wrap{aspect-ratio:auto;min-height:0;padding:34px 22px 48px;display:flex;flex-direction:column;gap:28px}
+      .about-abs,.about-timeline-dot,.skill-row{position:static;width:auto;height:auto;left:auto;top:auto}
+      .about-eyebrow{font-size:12px}.about-top-rule{height:1px;width:100%}
+      .about-photo{width:140px;height:164px;align-self:flex-start}
+      .about-heading{font-size:20px}.about-school,.about-name,.about-contact-email{font-size:15px}
+      .about-underline,.about-cert-accent,.about-skills-accent{width:48px;height:4px}
+      .about-contact{margin-top:8px}.about-experience,.about-certificate,.about-skills{width:100%}
+      .about-timeline-line{display:none}.about-timeline-copy,.about-cert-names,.about-cert-dates{font-size:14px;gap:12px}
+      .about-right-rule{height:1px;width:100%}
+      .skill-row{display:flex;flex-wrap:wrap;justify-content:flex-start;gap:12px}
+      .skill-ring,.skill-figma .skill-ring,.skill-rhino .skill-ring{width:58px;height:58px}
+      .skill-ring span{font-size:14px}.skill-html span,.skill-css span{font-size:13px}
+    }
     .work-screen{position:relative;display:block;min-height:980px;height:980px;padding:0;background:#f2f3f5;overflow:hidden}
     .work-wrap{position:relative;left:auto;top:auto;transform:none;width:100%;height:100%;aspect-ratio:auto;overflow:hidden}
     .work-title{position:absolute;left:6.215%;top:7.097%;margin:0;color:#2f66c5;font:400 3.65vw/1 "Raleway",sans-serif;letter-spacing:0;white-space:nowrap}
@@ -85,26 +123,34 @@
     </div>
   </section>
   <section class="screen about-screen" aria-label="About me">
-    <div class="about-wrap"><p class="eyebrow">PORTFOLIO&nbsp; / &nbsp;ABOUT ME</p><div class="top-rule"></div>
-      <div class="about-grid">
-        <div class="profile-column"><img class="profile-photo" src="./img/1.png" alt="조유나 프로필 사진">
-          <h2 class="section-heading">ABOUT ME</h2><p class="profile-copy">서울인공지능고등학교 하이텍디자인과</p><p class="profile-copy">조유나&nbsp; JOYUNA</p><div class="accent"></div>
-          <div class="contact"><h2 class="section-heading">CONTACT</h2><p>24design10212@gmail.com</p></div>
-        </div>
-        <div class="right-column">
-          <section class="experience"><h2 class="section-heading">EXPERIENCE</h2><ul class="timeline"><li>서울인공지능고등학교 입학</li><li>청소년 디자인 전람회</li><li>AI활용 웹 콘텐츠실무 양성과정</li></ul></section>
-          <div class="cert-skills">
-            <section><h2 class="section-heading">CERTIFICATE</h2><div class="accent"></div><ul class="certificate-list">
-              <li><span>컴퓨터그래픽기능사</span><time>2025. 09. 30</time></li><li><span>전자출판기능사</span><time>2026. 07. 10</time></li>
-              <li><span>GTQ 일러스트 1급</span><time>2024. 07. 12</time></li><li><span>GTQi 포토샵 1급</span><time>2024. 11. 15</time></li>
-              <li><span>정보기술자격ITQ</span><time>2026. 11. 12</time></li>
-            </ul></section>
-            <section><h2 class="section-heading">SKILLS</h2><div class="accent"></div><div class="skill-list" aria-label="Design and development skills">
-              <span class="skill">Ai</span><span class="skill">Ps</span><span class="skill">Id</span><span class="skill">Figma</span><span class="skill">Rhino</span><span class="skill">HTML</span><span class="skill">CSS</span><span class="skill">Git</span>
-            </div></section>
-          </div>
-        </div>
-      </div>
+    <div class="about-wrap">
+      <p class="about-abs about-eyebrow">PORTFOLIO&nbsp; / &nbsp;ABOUT ME</p><div class="about-abs about-top-rule"></div>
+      <img class="about-abs about-photo" src="./img/1.png" alt="조유나 프로필 사진">
+      <h2 class="about-abs about-heading about-main-heading">ABOUT ME</h2>
+      <p class="about-abs about-school">서울인공지능고등학교 하이텍디자인과</p>
+      <p class="about-abs about-name"><strong>조유나</strong><span>JOYUNA</span></p>
+      <div class="about-abs about-underline"></div>
+      <div class="about-abs about-contact"><h2 class="about-heading">CONTACT</h2></div>
+      <p class="about-abs about-contact-email">24design10212@gmail.com</p>
+
+      <h2 class="about-abs about-heading about-experience">EXPERIENCE</h2>
+      <div class="about-abs about-timeline-line"></div>
+      <i class="about-timeline-dot one"></i><i class="about-timeline-dot two"></i><i class="about-timeline-dot three"></i>
+      <div class="about-abs about-timeline-copy"><span>서울인공지능고등학교 입학</span><span>청소년 디자인 전람회</span><span>AI활용 웹 콘텐츠실무 양성과정</span></div>
+      <div class="about-abs about-right-rule"></div>
+      <h2 class="about-abs about-heading about-certificate">CERTIFICATE</h2>
+      <div class="about-abs about-cert-accent"></div>
+      <div class="about-abs about-cert-names"><span>컴퓨터그래픽기능사</span><span>전자출판기능사</span><span>GTQ 일러스트 1급</span><span>GTQi 포토샵 1급</span><span>정보기술자격ITQ</span></div>
+      <div class="about-abs about-cert-dates"><span>2025. 09. 30</span><span>2026. 07. 10</span><span>2024. 07. 12</span><span>2024. 11. 15</span><span>2026. 11. 12</span></div>
+      <h2 class="about-abs about-heading about-skills">SKILLS</h2><div class="about-abs about-skills-accent"></div>
+      <div class="skill-row skill-ai"><div class="skill-ring"><span>Ai</span></div></div>
+      <div class="skill-row skill-ps"><div class="skill-ring"><span>Ps</span></div></div>
+      <div class="skill-row skill-id"><div class="skill-ring"><span>Id</span></div></div>
+      <div class="skill-row skill-figma"><div class="skill-ring"><span>F</span></div></div>
+      <div class="skill-row skill-rhino"><div class="skill-ring"><span>R</span></div></div>
+      <div class="skill-row skill-html"><div class="skill-ring"><span>HTML</span></div></div>
+      <div class="skill-row skill-css"><div class="skill-ring"><span>CSS</span></div></div>
+      <div class="skill-row skill-git"><div class="skill-ring"><span>●</span></div></div>
     </div>
   </section>
   <section class="screen work-screen" aria-label="Work product"><div class="work-wrap"><h2 class="work-title">WORK PRODUCT</h2><div class="project-grid">
