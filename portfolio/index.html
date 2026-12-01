@@ -59,14 +59,15 @@
     .about-skills{left:40.76%;top:72.34%;width:20%}
     .about-skills-accent{left:40.76%;top:76.25%;width:2.57%;height:.282%;background:#55bdeb;border-radius:999px}
     .skill-row{position:absolute;top:80.08%;width:4.2vw;height:4.2vw;display:flex;align-items:center;justify-content:center}
-    .skill-ring{width:4.2vw;height:4.2vw;max-width:none;max-height:none;border:4px solid #9bdcf8;border-right-color:transparent;border-radius:50%;display:grid;place-items:center;background:transparent}
-    .skill-ring span{font:500 1.54vw/1 "Raleway",sans-serif}
-    .skill-ai{left:40.76%}.skill-ai span{color:#e88e17}.skill-ps{left:47.4086%}.skill-ps span{color:#3e9ad5}.skill-id{left:54.0571%}.skill-id span{color:#f04470}
-    .skill-figma{left:60.7057%}.skill-figma .skill-ring{width:4.2vw;height:4.2vw}
-    .skill-rhino{left:67.3543%}.skill-rhino .skill-ring{width:4.2vw;height:4.2vw}
-    .skill-html{left:74.0029%}.skill-html span,.skill-css span{font:400 1.14vw/1 "Noto Sans KR",sans-serif;color:#111}
-    .skill-css{left:80.6514%}.skill-git{left:87.3%}
-    .skill-git .skill-ring{border-right-color:#9bdcf8}
+    .skill-ring{--ring-progress:270deg;--ring-start:0deg;width:4.2vw;height:4.2vw;max-width:none;max-height:none;border:0;border-radius:50%;display:block;background:conic-gradient(from var(--ring-start),#9bdcf8 0deg var(--ring-progress),transparent var(--ring-progress) 360deg);-webkit-mask:radial-gradient(farthest-side,transparent calc(100% - 4px),#000 calc(100% - 3px));mask:radial-gradient(farthest-side,transparent calc(100% - 4px),#000 calc(100% - 3px))}
+    .skill-ai{left:40.76%}.skill-ai .skill-ring{--ring-progress:292deg;--ring-start:-28deg}
+    .skill-ps{left:47.4086%}.skill-ps .skill-ring{--ring-progress:248deg;--ring-start:12deg}
+    .skill-id{left:54.0571%}.skill-id .skill-ring{--ring-progress:318deg;--ring-start:-54deg}
+    .skill-figma{left:60.7057%}.skill-figma .skill-ring{--ring-progress:265deg;--ring-start:34deg}
+    .skill-rhino{left:67.3543%}.skill-rhino .skill-ring{--ring-progress:230deg;--ring-start:-8deg}
+    .skill-html{left:74.0029%}.skill-html .skill-ring{--ring-progress:305deg;--ring-start:24deg}
+    .skill-css{left:80.6514%}.skill-css .skill-ring{--ring-progress:255deg;--ring-start:-42deg}
+    .skill-git{left:87.3%}.skill-git .skill-ring{--ring-progress:280deg;--ring-start:48deg}
     @media(max-width:760px){
       .about-screen{padding:0;overflow:visible}
       .about-wrap{aspect-ratio:auto;min-height:0;padding:34px 22px 48px;display:flex;flex-direction:column;gap:28px}
@@ -125,7 +126,7 @@
   <section class="screen about-screen" aria-label="About me">
     <div class="about-wrap">
       <p class="about-abs about-eyebrow">PORTFOLIO&nbsp; / &nbsp;ABOUT ME</p><div class="about-abs about-top-rule"></div>
-      <div class="about-abs about-photo" aria-hidden="true"></div>
+      <img class="about-abs about-photo" src="./img/1.png" alt="증명사진">
       <h2 class="about-abs about-heading about-main-heading">ABOUT ME</h2>
       <p class="about-abs about-school">서울인공지능고등학교 하이텍디자인과</p>
       <p class="about-abs about-name"><strong>조유나</strong><span>JOYUNA</span></p>
@@ -143,14 +144,14 @@
       <div class="about-abs about-cert-names"><span>컴퓨터그래픽기능사</span><span>전자출판기능사</span><span>GTQ 일러스트 1급</span><span>GTQi 포토샵 1급</span><span>정보기술자격ITQ</span></div>
       <div class="about-abs about-cert-dates"><span>2025. 09. 30</span><span>2026. 07. 10</span><span>2024. 07. 12</span><span>2024. 11. 15</span><span>2026. 11. 12</span></div>
       <h2 class="about-abs about-heading about-skills">SKILLS</h2><div class="about-abs about-skills-accent"></div>
-      <div class="skill-row skill-ai"><div class="skill-ring"><span>Ai</span></div></div>
-      <div class="skill-row skill-ps"><div class="skill-ring"><span>Ps</span></div></div>
-      <div class="skill-row skill-id"><div class="skill-ring"><span>Id</span></div></div>
-      <div class="skill-row skill-figma"><div class="skill-ring"><span>F</span></div></div>
-      <div class="skill-row skill-rhino"><div class="skill-ring"><span>R</span></div></div>
-      <div class="skill-row skill-html"><div class="skill-ring"><span>HTML</span></div></div>
-      <div class="skill-row skill-css"><div class="skill-ring"><span>CSS</span></div></div>
-      <div class="skill-row skill-git"><div class="skill-ring"><span>●</span></div></div>
+      <div class="skill-row skill-ai"><div class="skill-ring" aria-hidden="true"></div></div>
+      <div class="skill-row skill-ps"><div class="skill-ring" aria-hidden="true"></div></div>
+      <div class="skill-row skill-id"><div class="skill-ring" aria-hidden="true"></div></div>
+      <div class="skill-row skill-figma"><div class="skill-ring" aria-hidden="true"></div></div>
+      <div class="skill-row skill-rhino"><div class="skill-ring" aria-hidden="true"></div></div>
+      <div class="skill-row skill-html"><div class="skill-ring" aria-hidden="true"></div></div>
+      <div class="skill-row skill-css"><div class="skill-ring" aria-hidden="true"></div></div>
+      <div class="skill-row skill-git"><div class="skill-ring" aria-hidden="true"></div></div>
     </div>
   </section>
   <section class="screen work-screen" aria-label="Work product"><div class="work-wrap"><h2 class="work-title">WORK PRODUCT</h2><div class="project-grid">
