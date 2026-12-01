@@ -4,11 +4,11 @@
 }
 
 .brand-page .brand-story .story-note {
-    display: grid;
-    grid-template-rows: 58px auto 18px 72px;
-    justify-items: center;
-    align-content: center;
-    row-gap: 12px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 12px;
     box-sizing: border-box;
     width: min(100%, 540px);
     max-width: 100%;
@@ -69,8 +69,7 @@
         aspect-ratio: 1.18 / 1;
         padding: 30px 24px;
         border-radius: 50%;
-        grid-template-rows: 50px auto 16px 60px;
-        row-gap: 10px;
+        gap: 10px;
     }
 
     .brand-page .brand-story .story-note > .story-note-mark:first-child,
