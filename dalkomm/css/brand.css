@@ -1915,3 +1915,55 @@
     border-color: var(--color-orange-500);
     color: var(--color-neutral-900);
 }
+
+
+/* 2026.12 quote panel spacing: balanced quotation marks and copy */
+.brand-page .story-note {
+    min-height: 390px;
+    padding: 42px 36px;
+    gap: 0;
+    justify-content: space-evenly;
+    align-items: center;
+    border-radius: 50% / 43%;
+    background: #ffdfd2;
+    text-align: center;
+    transform: none;
+}
+.brand-page .story-note-mark {
+    flex: 0 0 auto;
+    color: #ef5b3a;
+    font-size: 82px;
+    line-height: .78;
+}
+.brand-page .story-note > .story-note-mark:first-child { order: 0; }
+.brand-page .story-note p {
+    order: 1;
+    margin: 0;
+    color: #25211f;
+    font-size: clamp(25px, 2.7vw, 34px);
+    line-height: 1.35;
+    font-weight: 500;
+}
+.brand-page .story-note p strong { color: #e95332; font-weight: 700; }
+.brand-page .story-note-caption {
+    order: 2;
+    color: #6d625b;
+    font-size: 11px;
+    line-height: 1.4;
+    letter-spacing: .15em;
+}
+.brand-page .story-note-mark--closing {
+    order: 3;
+    align-self: center;
+    margin: 0;
+}
+@media (max-width: 600px) {
+    .brand-page .story-note {
+        min-height: 320px;
+        padding: 34px 24px;
+        border-radius: 48% / 38%;
+    }
+    .brand-page .story-note-mark { font-size: 68px; }
+    .brand-page .story-note p { font-size: 24px; }
+    .brand-page .story-note-caption { font-size: 9px; letter-spacing: .12em; }
+}
