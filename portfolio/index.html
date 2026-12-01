@@ -6,6 +6,7 @@
   <title>JOYUNA | Portfolio 2026</title>
   <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Raleway:wght@300;400;500;600;700&family=Noto+Sans+KR:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" as="style" crossorigin href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable.min.css">
   <style>
     :root{--blue:#2F66C5;--navy:#19385F;--paper:#F5F6F8;--line:#DCE8F2}
     *{box-sizing:border-box}html{scroll-behavior:smooth;scroll-snap-type:y proximity}
@@ -55,12 +56,13 @@
     .about-certificate{left:41.33%;top:41.73%;width:24%}
     .about-cert-accent{left:41.33%;top:45.766%;width:2.57%;height:.282%;background:#55bdeb;border-radius:999px}
     .about-cert-names{left:41.33%;top:48.79%;display:flex;flex-direction:column;gap:1.14vw;font:400 1.083vw/1.26 "Noto Sans KR",sans-serif;color:#23364d}
-    .about-cert-dates{left:52.51%;top:48.63%;display:flex;flex-direction:column;gap:1.14vw;font:400 1.14vw/1.2 "Raleway","Noto Sans KR",sans-serif;color:#818181;white-space:nowrap}
+    .about-cert-dates{left:52.51%;top:48.63%;display:flex;flex-direction:column;gap:1.14vw;font:400 1.14vw/1.2 "Pretendard Variable",Pretendard,sans-serif;color:#818181;white-space:nowrap}
     .about-skills{left:40.76%;top:72.34%;width:20%}
     .about-skills-accent{left:40.76%;top:76.25%;width:2.57%;height:.282%;background:#55bdeb;border-radius:999px}
     .skill-row{position:absolute;top:80.08%;width:4.2vw;height:4.2vw;display:flex;align-items:center;justify-content:center}
-    .skill-ring{--ring-progress:270deg;--ring-start:0deg;width:4.2vw;height:4.2vw;max-width:none;max-height:none;border:0;border-radius:50%;display:grid;place-items:center;background:conic-gradient(from var(--ring-start),#9bdcf8 0deg var(--ring-progress),transparent var(--ring-progress) 360deg);-webkit-mask:radial-gradient(farthest-side,transparent calc(100% - 4px),#000 calc(100% - 3px));mask:radial-gradient(farthest-side,transparent calc(100% - 4px),#000 calc(100% - 3px))}
-    .skill-label{font:500 1.05vw/1 "Raleway","Noto Sans KR",sans-serif;color:#111;-webkit-mask:none;mask:none}.skill-label--html,.skill-label--css{font:400 .72vw/1 "Noto Sans KR",sans-serif}
+    .skill-ring{--ring-progress:270deg;--ring-start:0deg;position:relative;width:4.2vw;height:4.2vw;max-width:none;max-height:none;border:0;border-radius:50%;display:grid;place-items:center;background:transparent}
+    .skill-ring::before{content:"";position:absolute;inset:0;border-radius:50%;background:conic-gradient(from var(--ring-start),#9bdcf8 0deg var(--ring-progress),transparent var(--ring-progress) 360deg);-webkit-mask:radial-gradient(farthest-side,transparent calc(100% - 4px),#000 calc(100% - 3px));mask:radial-gradient(farthest-side,transparent calc(100% - 4px),#000 calc(100% - 3px))}
+    .skill-label{position:relative;z-index:1;font:500 1.05vw/1 "Raleway","Noto Sans KR",sans-serif;color:#111}.skill-label--html,.skill-label--css{font:400 .72vw/1 "Pretendard Variable",Pretendard,sans-serif}
     .skill-ai{left:40.76%}.skill-ai .skill-ring{--ring-progress:292deg;--ring-start:-28deg}
     .skill-ps{left:47.4086%}.skill-ps .skill-ring{--ring-progress:248deg;--ring-start:12deg}
     .skill-id{left:54.0571%}.skill-id .skill-ring{--ring-progress:318deg;--ring-start:-54deg}
