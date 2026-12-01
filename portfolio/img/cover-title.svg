@@ -1,0 +1,21 @@
+<svg width="2272" height="108" viewBox="0 0 2272 108" fill="none" xmlns="http://www.w3.org/2000/svg">
+<mask id="stroke0_54_98" fill="white"><path d="M2272 55C2272 84.2711 2246.03 108 2214 108C2181.97 108 2156 84.2711 2156 55C2156 25.7289 2181.97 2 2214 2C2246.03 2 2272 25.7289 2272 55Z"/></mask>
+<ellipse cx="2214" cy="55" rx="58" ry="53" stroke-width="20" stroke="#2F66C5" mask="url(#stroke0_54_98)"/>
+<mask id="stroke1_54_98" fill="white"><path d="M1509 55C1509 84.2711 1483.03 108 1451 108C1418.97 108 1393 84.2711 1393 55C1393 25.7289 1418.97 2 1451 2C1483.03 2 1509 25.7289 1509 55Z"/></mask>
+<ellipse cx="1451" cy="55" rx="58" ry="53" stroke-width="20" stroke="#2F66C5" mask="url(#stroke1_54_98)"/>
+<mask id="stroke2_54_98" fill="white"><path d="M404 55C404 84.2711 378.033 108 346 108C313.967 108 288 84.2711 288 55C288 25.7289 313.967 2 346 2C378.033 2 404 25.7289 404 55Z"/></mask>
+<ellipse cx="346" cy="55" rx="58" ry="53" stroke-width="20" stroke="#2F66C5" mask="url(#stroke2_54_98)"/>
+<path d="M665.5 7C677.374 7 687 16.6259 687 28.5C687 40.3741 677.374 50 665.5 50H613V7H665.5Z" stroke="#2F66C5" stroke-width="10"/>
+<path d="M57.5 7C69.3741 7 79 16.6259 79 28.5C79 40.3741 69.3741 50 57.5 50H5V7H57.5Z" stroke="#2F66C5" stroke-width="10"/>
+<rect width="10" height="53" transform="translate(2 52)" fill="#2F66C5"/>
+<rect width="10" height="53" transform="translate(608 52)" fill="#2F66C5"/>
+<rect width="12" height="104" transform="translate(910 1)" fill="#2F66C5"/>
+<rect width="12" height="104" transform="translate(1694)" fill="#2F66C5"/>
+<rect width="12" height="104" transform="translate(1954)" fill="#2F66C5"/>
+<rect width="12" height="104" transform="translate(1132 1)" fill="#2F66C5"/>
+<rect width="12" height="95" transform="translate(963 1) rotate(90)" fill="#2F66C5"/>
+<rect width="12" height="80" transform="translate(1774 92) rotate(90)" fill="#2F66C5"/>
+<rect width="12" height="83" transform="translate(1215 1) rotate(90)" fill="#2F66C5"/>
+<rect width="12" height="83" transform="translate(1215 47) rotate(90)" fill="#2F66C5"/>
+<path d="M648.5 54L659.5 52L696.5 105H682.5L648.5 54Z" fill="#2F66C5"/>
+</svg>
