@@ -91,6 +91,11 @@
     .work-title{position:absolute;left:6.215%;top:7.097%;margin:0;color:#2f66c5;font:400 3.65vw/1 "Raleway",sans-serif;letter-spacing:0;white-space:nowrap}
     .project-grid{position:absolute;inset:0}
     .project-card{position:absolute;display:block;padding:0;border: max(1px,.086vw) solid rgba(255,255,255,.95);border-radius:1.482vw;background:rgba(255,255,255,.58);backdrop-filter:blur(26px);-webkit-backdrop-filter:blur(26px);box-shadow:0 14px 30px rgba(107,145,195,.10),inset 0 1px 8px rgba(255,255,255,.27);overflow:hidden}
+    .project-card{transition:transform .28s ease,border-color .28s ease,background-color .28s ease,box-shadow .28s ease}
+    .project-card:hover{transform:translateY(-8px);border-color:rgba(88,157,226,.72);background:rgba(255,255,255,.82);box-shadow:0 22px 42px rgba(68,111,171,.18),inset 0 1px 10px rgba(255,255,255,.5)}
+    .project-card:hover .project-button{background:#2459b7;box-shadow:0 5px 14px rgba(47,102,197,.22);transform:translateY(-2px)}
+    .project-button{transition:background-color .22s ease,box-shadow .22s ease,transform .22s ease}
+    @media(hover:none){.project-card:hover{transform:none}.project-card:hover .project-button{transform:none;box-shadow:none}}
     .project-card:nth-child(1){left:6.215%;top:20.927%;width:43.729%;height:35.484%}
     .project-card:nth-child(2){left:52.223%;top:20.927%;width:43.729%;height:35.484%}
     .project-card:nth-child(3){left:6.215%;top:60.161%;width:34.208%;height:27.742%}
