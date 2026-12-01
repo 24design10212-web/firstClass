@@ -2189,3 +2189,67 @@
         font-size: 28px !important;
     }
 }
+
+
+/* Mobile inquiry section: rounded landscape image and balanced heading hierarchy */
+@media (max-width: 760px) {
+    .franchise-page .franchise-inquiry-layout {
+        gap: 30px;
+    }
+    .franchise-page .franchise-inquiry-visual {
+        display: block;
+        width: 100%;
+        overflow: hidden;
+        border-radius: 24px;
+        aspect-ratio: 1.48 / 1;
+        background: #eee9e3;
+    }
+    .franchise-page .franchise-inquiry-image {
+        display: block;
+        width: 100%;
+        height: 100%;
+        max-height: none;
+        border-radius: 0;
+        object-fit: cover;
+        object-position: center;
+    }
+    .franchise-page .franchise-inquiry-layout > .franchise-inquiry-content {
+        gap: 0;
+    }
+    .franchise-page .franchise-inquiry-layout > .franchise-inquiry-content > .franchise-inquiry-form-heading {
+        position: relative;
+        margin: 0 0 28px;
+        padding: 0 0 16px;
+        text-align: left;
+    }
+    .franchise-page .franchise-inquiry-layout > .franchise-inquiry-content > .franchise-inquiry-form-heading::after {
+        display: block;
+        width: 44px;
+        height: 4px;
+        margin-top: 14px;
+        border-radius: 99px;
+        background: var(--startup-orange);
+        content: "";
+    }
+    .franchise-page .franchise-inquiry-layout > .franchise-inquiry-content > .franchise-inquiry-form-heading h2 {
+        margin: 0;
+        color: var(--startup-black);
+        font-size: clamp(30px, 7vw, 36px) !important;
+        font-weight: 700 !important;
+        line-height: 1.2;
+        letter-spacing: -.045em;
+        text-align: left;
+    }
+}
+@media (max-width: 420px) {
+    .franchise-page .franchise-inquiry-visual {
+        border-radius: 20px;
+        aspect-ratio: 1.35 / 1;
+    }
+    .franchise-page .franchise-inquiry-layout > .franchise-inquiry-content > .franchise-inquiry-form-heading {
+        margin-bottom: 24px;
+    }
+    .franchise-page .franchise-inquiry-layout > .franchise-inquiry-content > .franchise-inquiry-form-heading h2 {
+        font-size: 30px !important;
+    }
+}
