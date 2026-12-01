@@ -15,21 +15,21 @@
     .cover-screen{display:block;min-height:0;height:auto;overflow:hidden;background:#F5F5F5}
     .cover{position:relative;isolation:isolate;display:block;width:100%;height:auto;aspect-ratio:3508/2480;overflow:hidden;background:#F5F5F5;color:var(--blue);font-family:"Raleway",sans-serif}
     .cover__visual{position:absolute;inset:0;z-index:0;pointer-events:none}
-    .cover__art,.cover__wordmark,.cover__divider{position:absolute;display:block;height:auto;pointer-events:none;user-select:none}
-    .cover__beam{position:absolute;display:flex;align-items:center;justify-content:center;pointer-events:none}
-    .cover__beam-inner{position:relative;flex:none}
-    .cover__beam-inner img{display:block;width:100%;height:100%;object-fit:fill}
-    /* Figma 원본의 바깥 프레임과 중앙 정렬된 회전 벡터 치수 재현 */
-    .cover__beam--soft{z-index:1;left:47.90%;top:17.6266%;width:56.42%;height:40.9168%}
-    .cover__beam--soft .cover__beam-inner{width:96.022%;height:79.382%;transform:rotate(-6.48deg)}
-    .cover__beam--light{z-index:2;left:45.0114%;top:-9.6774%;width:65.362%;height:68.3945%}
-    .cover__beam--light .cover__beam-inner{width:92.656%;height:84.423%;transform:rotate(-7.48deg)}
-    .cover__art--prism{z-index:3;left:35.63%;top:29.03%;width:29.36%;height:36.29%;object-fit:fill}
-    .cover__diagonal-ray{position:absolute;inset:0;z-index:4;background:rgba(111,190,230,.12);clip-path:polygon(50.31% 58.9%,88.5% 0,100% 31.8%);pointer-events:none}.cover__diagonal-ray::before{content:"";position:absolute;left:50.31%;top:58.9%;width:56.5%;height:2px;transform:rotate(-47.5deg);transform-origin:left center;background:linear-gradient(90deg,rgba(101,188,231,.95),rgba(101,188,231,.72) 82%,rgba(101,188,231,0))}
     .cover__label{position:absolute;z-index:5;top:5.56%;margin:0;color:var(--blue);font-size:1.368vw;font-weight:400;line-height:1.25;letter-spacing:.35em;white-space:nowrap}
     .cover__label--name{left:3.94%}.cover__label--year{right:2.28%}
-    .cover__wordmark{z-index:6;left:16.70%;top:47.58%;width:64.77%;height:4.36%}
-    .cover__divider{z-index:6;top:70.08%;width:15.96%;height:auto}
+    .cover__wordmark{position:absolute;z-index:6;left:16.7%;top:47.58%;width:64.77%;margin:0;color:var(--blue);font:300 5.2vw/1 "Raleway",sans-serif;letter-spacing:.47em;text-align:center;white-space:nowrap;transform:scaleX(.96);transform-origin:center}
+    .cover__prism{position:absolute;inset:0;z-index:3}
+    .cover__prism-line{position:absolute;height:1.5px;background:#376fd0;transform-origin:left center}
+    .cover__prism-line--top-left{left:50.31%;top:31.54%;width:23.5%;transform:rotate(129.7deg)}
+    .cover__prism-line--top-right{left:50.31%;top:31.54%;width:23.5%;transform:rotate(50.3deg)}
+    .cover__prism-line--left-bottom{left:39.39%;top:50.29%;width:25.3%;transform:rotate(28.5deg)}
+    .cover__prism-line--bottom-right{left:50.31%;top:58.89%;width:25.3%;transform:rotate(-28.5deg)}
+    .cover__prism-line--vertical{left:50.31%;top:31.54%;width:27.35%;transform:rotate(90deg)}
+    .cover__prism-line--horizontal{left:39.39%;top:50.29%;width:21.77%;transform:rotate(0deg);opacity:.42}
+    .cover__prism-line--inner-left{left:39.39%;top:50.29%;width:11.35%;transform:rotate(-17deg)}
+    .cover__beam-fill{position:absolute;inset:0;z-index:1;background:rgba(111,190,230,.12);clip-path:polygon(50.31% 58.89%,88.5% 0,100% 31.8%)}
+    .cover__beam-ray{position:absolute;z-index:2;left:50.31%;top:58.89%;width:62%;height:2px;transform:rotate(-47.5deg);transform-origin:left center;background:linear-gradient(90deg,rgba(101,188,231,.95),rgba(101,188,231,.72) 82%,rgba(101,188,231,0));pointer-events:none}
+    .cover__divider{position:absolute;z-index:6;top:70.08%;width:15.96%;height:1.5px;background:#70bfe8}
     .cover__divider--left{left:17.67%}.cover__divider--right{left:66.36%}
     .cover__tagline{position:absolute;z-index:7;top:68.95%;left:31.92%;width:36.16%;margin:0;color:var(--blue);text-align:center;font-size:1.368vw;font-weight:400;line-height:1.4;letter-spacing:.3em;white-space:nowrap}
     .sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
@@ -121,15 +121,17 @@
   <section class="screen cover-screen" aria-label="Portfolio cover">
     <div class="cover"><h1 class="sr-only">JOYUNA Portfolio 2026</h1>
       <div class="cover__visual" aria-hidden="true">
-        <div class="cover__beam cover__beam--soft"><div class="cover__beam-inner"><img src="./img/cover-prism-soft.svg" alt=""></div></div>
-        <div class="cover__beam cover__beam--light"><div class="cover__beam-inner"><img src="./img/cover-prism-light.svg" alt=""></div></div>
-        <img class="cover__art cover__art--prism" src="./img/cover-prism-line.svg" alt="">
-        <div class="cover__diagonal-ray"></div>
+        <div class="cover__beam-fill"></div><div class="cover__beam-ray"></div>
+        <div class="cover__prism">
+          <i class="cover__prism-line cover__prism-line--top-left"></i><i class="cover__prism-line cover__prism-line--top-right"></i>
+          <i class="cover__prism-line cover__prism-line--left-bottom"></i><i class="cover__prism-line cover__prism-line--bottom-right"></i>
+          <i class="cover__prism-line cover__prism-line--vertical"></i><i class="cover__prism-line cover__prism-line--horizontal"></i><i class="cover__prism-line cover__prism-line--inner-left"></i>
+        </div>
       </div>
       <p class="cover__label cover__label--name">JOYUNA</p><p class="cover__label cover__label--year">2026</p>
-      <img class="cover__wordmark" src="./img/cover-title.svg" alt="PORTFOLIO">
-      <img class="cover__divider cover__divider--left" src="./img/cover-divider.svg" alt="" aria-hidden="true">
-      <p class="cover__tagline">DESIGN WITH PURPOSE.</p><img class="cover__divider cover__divider--right" src="./img/cover-divider.svg" alt="" aria-hidden="true">
+      <h1 class="cover__wordmark">PORTFOLIO</h1>
+      <div class="cover__divider cover__divider--left" aria-hidden="true"></div>
+      <p class="cover__tagline">DESIGN WITH PURPOSE.</p><div class="cover__divider cover__divider--right" aria-hidden="true"></div>
     </div>
   </section>
   <section class="screen about-screen" aria-label="About me">
