@@ -2307,3 +2307,51 @@
         border-radius: 20px;
     }
 }
+
+
+/* 창업문의 제목 정렬: PC와 모바일 동일한 포인트 요소, PC 비율 최적화 */
+.franchise-page .franchise-inquiry-layout > .franchise-inquiry-content > .franchise-inquiry-form-heading {
+    display: block;
+    width: 100%;
+    margin: 0 0 32px;
+    padding: 0;
+    text-align: left;
+}
+.franchise-page .franchise-inquiry-layout > .franchise-inquiry-content > .franchise-inquiry-form-heading h2 {
+    margin: 0;
+    font-size: clamp(38px, 3.1vw, 44px) !important;
+    font-weight: 700 !important;
+    line-height: 1.2;
+    letter-spacing: -.045em;
+    text-align: left;
+}
+.franchise-page .franchise-inquiry-layout > .franchise-inquiry-content > .franchise-inquiry-form-heading::after {
+    display: block;
+    width: 42px;
+    height: 4px;
+    margin-top: 13px;
+    border-radius: 99px;
+    background: var(--startup-orange);
+    content: "";
+}
+@media (max-width: 1024px) and (min-width: 761px) {
+    .franchise-page .franchise-inquiry-layout > .franchise-inquiry-content > .franchise-inquiry-form-heading {
+        margin-bottom: 26px;
+    }
+    .franchise-page .franchise-inquiry-layout > .franchise-inquiry-content > .franchise-inquiry-form-heading h2 {
+        font-size: 36px !important;
+    }
+}
+@media (max-width: 760px) {
+    .franchise-page .franchise-inquiry-layout > .franchise-inquiry-content > .franchise-inquiry-form-heading {
+        margin-bottom: 28px;
+        padding: 0;
+    }
+    .franchise-page .franchise-inquiry-layout > .franchise-inquiry-content > .franchise-inquiry-form-heading h2 {
+        font-size: clamp(30px, 7vw, 36px) !important;
+    }
+    .franchise-page .franchise-inquiry-layout > .franchise-inquiry-content > .franchise-inquiry-form-heading::after {
+        width: 42px;
+        margin-top: 12px;
+    }
+}
