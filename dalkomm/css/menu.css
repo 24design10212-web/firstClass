@@ -430,9 +430,9 @@
 }
 .menu-card-copy {
     box-sizing: border-box;
-    flex: 0 0 194px;
-    min-height: 194px;
-    padding: 20px 22px 24px;
+    flex: 0 0 150px;
+    min-height: 150px;
+    padding: 18px 22px 18px;
 }
 @media (max-width: 600px) {
     .menu-card-image-toggle,
@@ -440,8 +440,8 @@
         aspect-ratio: 1 / 1;
     }
     .menu-card-copy {
-        flex-basis: 120px;
-        min-height: 120px;
-        padding: 14px 12px 16px;
+        flex-basis: 96px;
+        min-height: 96px;
+        padding: 12px 12px 12px;
     }
 }
