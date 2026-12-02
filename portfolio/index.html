@@ -62,15 +62,17 @@
     .skill-row{position:absolute;top:80.08%;width:4.2vw;height:4.2vw;display:flex;align-items:center;justify-content:center}
     .skill-ring{--ring-progress:270deg;--ring-start:0deg;position:relative;width:4.2vw;height:4.2vw;max-width:none;max-height:none;border:0;border-radius:50%;display:grid;place-items:center;background:transparent}
     .skill-ring::before{content:"";position:absolute;inset:0;border-radius:50%;background:conic-gradient(from var(--ring-start),#9bdcf8 0deg var(--ring-progress),transparent var(--ring-progress) 360deg);-webkit-mask:radial-gradient(farthest-side,transparent calc(100% - 5px),#000 calc(100% - 4px));mask:radial-gradient(farthest-side,transparent calc(100% - 4px),#000 calc(100% - 3px))}
-    .skill-label{position:relative;z-index:1;font:500 1.05vw/1 "Pretendard Variable",Pretendard,sans-serif;color:#111}.skill-label--ai{color:#e88e17}.skill-label--ps{color:#3e9ad5}.skill-label--id{color:#f04470}.skill-label--html,.skill-label--css{font:400 .72vw/1 "Pretendard Variable",Pretendard,sans-serif}
+    .skill-label{position:relative;z-index:1;font:500 1.05vw/1 "Pretendard Variable",Pretendard,sans-serif;color:#111}
+    .skill-logo{position:relative;z-index:1;display:block;width:48%;height:48%;object-fit:contain}
+    .skill-logo--figma{width:43%;height:58%}.skill-logo--rhino{width:58%;height:48%}.skill-logo--github{width:52%;height:52%}.skill-label--ai{color:#e88e17}.skill-label--ps{color:#3e9ad5}.skill-label--id{color:#f04470}.skill-label--html,.skill-label--css{font:400 .72vw/1 "Pretendard Variable",Pretendard,sans-serif}
     .skill-ai{left:40.76%}.skill-ai .skill-ring{--ring-progress:300deg;--ring-start:-42deg}
-    .skill-ps{left:47.4086%}.skill-ps .skill-ring{--ring-progress:300deg;--ring-start:-30deg}
-    .skill-id{left:54.0571%}.skill-id .skill-ring{--ring-progress:270deg;--ring-start:-6deg}
-    .skill-figma{left:60.7057%}.skill-figma .skill-ring{--ring-progress:300deg;--ring-start:-30deg}
-    .skill-rhino{left:67.3543%}.skill-rhino .skill-ring{--ring-progress:250deg;--ring-start:-42deg}
-    .skill-html{left:74.0029%}.skill-html .skill-ring{--ring-progress:178deg;--ring-start:-42deg}
-    .skill-css{left:80.6514%}.skill-css .skill-ring{--ring-progress:178deg;--ring-start:-42deg}
-    .skill-git{left:87.3%}.skill-git .skill-ring{--ring-progress:178deg;--ring-start:-42deg}
+    .skill-ps{left:46.89%}.skill-ps .skill-ring{--ring-progress:300deg;--ring-start:-30deg}
+    .skill-id{left:53.02%}.skill-id .skill-ring{--ring-progress:270deg;--ring-start:-6deg}
+    .skill-figma{left:59.15%}.skill-figma .skill-ring{--ring-progress:300deg;--ring-start:-30deg}
+    .skill-rhino{left:65.28%}.skill-rhino .skill-ring{--ring-progress:250deg;--ring-start:-42deg}
+    .skill-html{left:71.41%}.skill-html .skill-ring{--ring-progress:178deg;--ring-start:-42deg}
+    .skill-css{left:77.54%}.skill-css .skill-ring{--ring-progress:178deg;--ring-start:-42deg}
+    .skill-git{left:83.67%}.skill-git .skill-ring{--ring-progress:178deg;--ring-start:-42deg}
     @media(max-width:760px){
       .about-screen{padding:0;overflow:visible}
       .about-wrap{aspect-ratio:auto;min-height:0;padding:34px 22px 48px;display:flex;flex-direction:column;gap:28px}
@@ -158,11 +160,11 @@
       <div class="skill-row skill-ai"><div class="skill-ring"><span class="skill-label skill-label--ai">Ai</span></div></div>
       <div class="skill-row skill-ps"><div class="skill-ring"><span class="skill-label skill-label--ps">Ps</span></div></div>
       <div class="skill-row skill-id"><div class="skill-ring"><span class="skill-label skill-label--id">Id</span></div></div>
-      <div class="skill-row skill-figma"><div class="skill-ring" aria-label="Figma 이미지 자리"></div></div>
-      <div class="skill-row skill-rhino"><div class="skill-ring" aria-label="Rhino 이미지 자리"></div></div>
+      <div class="skill-row skill-figma"><div class="skill-ring"><img class="skill-logo skill-logo--figma" src="./img/image%202%20(2).png" alt="Figma"></div></div>
+      <div class="skill-row skill-rhino"><div class="skill-ring"><img class="skill-logo skill-logo--rhino" src="./img/image%203%20(1).png" alt="Rhino"></div></div>
       <div class="skill-row skill-html"><div class="skill-ring"><span class="skill-label skill-label--html">HTML</span></div></div>
       <div class="skill-row skill-css"><div class="skill-ring"><span class="skill-label skill-label--css">CSS</span></div></div>
-      <div class="skill-row skill-git"><div class="skill-ring" aria-label="Git 이미지 자리"></div></div>
+      <div class="skill-row skill-git"><div class="skill-ring"><img class="skill-logo skill-logo--github" src="./img/image%208.png" alt="GitHub"></div></div>
     </div>
   </section>
   <section class="screen work-screen" aria-label="Work product"><div class="work-wrap"><h2 class="work-title">WORK PRODUCT</h2><div class="project-grid">
