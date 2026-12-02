@@ -122,17 +122,17 @@
       /* Keep the prism at its original 3508:2480 proportions inside the full-screen cover. */
       .cover__prism{left:0;top:50%;right:auto;bottom:auto;width:100%;height:auto;aspect-ratio:3508/2480;transform:translateY(-50%)}
       .about-wrap{width:100%;height:100%;aspect-ratio:auto;margin:0}
-      /* Keep the portrait unchanged and build a clear text hierarchy directly beneath it. */
+      /* Portrait stays fixed; profile information is arranged in a compact, consistent hierarchy below it. */
       .about-photo{left:5.13vw;top:9.408vw;width:14.82vw;height:17.39vw;object-fit:cover;object-position:center 30%;border-radius:50%}
-      .about-wrap{--profile-info-top:calc(26.798vw + 2.2vh)}
-      .about-main-heading{left:5.13vw;top:var(--profile-info-top);width:31.36vw;font-size:1.42vw}
-      .about-school{left:5.13vw;top:calc(var(--profile-info-top) + 4.6vh);width:31.36vw;font-size:1vw;line-height:1.45;white-space:normal}
-      .about-name{left:5.13vw;top:calc(var(--profile-info-top) + 9.2vh);gap:.65vw;font-size:1.32vw;line-height:1.2}
-      .about-name strong{font-weight:600}
-      .about-underline{left:5.13vw;top:calc(var(--profile-info-top) + 14.1vh);width:3.14vw;height:.32vh}
-      .about-contact{left:5.13vw;top:calc(var(--profile-info-top) + 19.5vh);width:31.36vw}
-      .about-contact .about-heading{font-size:1.15vw}
-      .about-contact-email{left:5.13vw;top:calc(var(--profile-info-top) + 24.1vh);font-size:.98vw}
+      .about-main-heading{left:5.13vw;top:48.7%;width:31.36vw;font-size:1.55vw;line-height:1.1;letter-spacing:-.035em}
+      .about-school{left:5.13vw;top:53.1%;width:31.36vw;font-size:.86vw;font-weight:400;line-height:1.4;color:#718096;white-space:normal}
+      .about-name{left:5.13vw;top:57.1%;display:flex;gap:.72vw;align-items:baseline;font-size:1.12vw;line-height:1.2;color:#23364d}
+      .about-name strong{font-size:1.42vw;font-weight:600;letter-spacing:-.04em}
+      .about-name span{font-size:.78vw;font-weight:500;letter-spacing:.12em;color:#718096}
+      .about-underline{left:5.13vw;top:61.7%;width:2.65vw;height:.28vh;background:#55bdeb;border-radius:999px}
+      .about-contact{left:5.13vw;top:66.2%;width:31.36vw}
+      .about-contact .about-heading{font-size:.92vw;line-height:1.2;letter-spacing:.08em}
+      .about-contact-email{left:5.13vw;top:70.1%;font-size:.82vw;line-height:1.35;color:#718096;letter-spacing:.01em}
       .work-screen{display:block;padding:0}
       .work-wrap{width:100%;height:100%;aspect-ratio:auto}
       .thanks-screen{height:100svh;min-height:0}
