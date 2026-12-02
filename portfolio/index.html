@@ -114,6 +114,17 @@
       .work-title{font-size:3.65vw}.project-card h3{font-size:1.77vw}.project-button{font-size:.685vw}
       .thanks-screen{height:auto;min-height:70svh}.thanks-title{font-size:clamp(42px,12vw,70px)}
     }
+    /* Desktop: fit each original design canvas to one viewport without changing its proportions. */
+    @media(min-width:761px){
+      .cover-screen,.about-screen,.work-screen,.thanks-screen{height:100svh;min-height:0}
+      .cover-screen,.about-screen,.work-screen{display:grid;place-items:center}
+      .cover-screen,.about-screen{overflow:hidden}
+      .cover{width:100vw;height:auto;aspect-ratio:3508/2480;zoom:min(1,calc(141.45svh / 100vw))}
+      .about-wrap{width:100vw;height:auto;aspect-ratio:3508/2480;zoom:min(1,calc(141.45svh / 100vw))}
+      .work-screen{padding:0;overflow:hidden}
+      .work-wrap{width:100vw;height:auto;aspect-ratio:1920/980;zoom:min(1,calc(195.92svh / 100vw))}
+      .thanks-screen{height:100svh;min-height:0}
+    }
     @media(prefers-reduced-motion:no-preference){.cover__wordmark{animation:title-in .9s ease-out both}.cover__tagline{animation:tagline-in .9s .2s ease-out both}
       @keyframes title-in{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:translateY(0)}}@keyframes tagline-in{from{opacity:0}to{opacity:1}}}
   </style>
