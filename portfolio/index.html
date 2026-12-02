@@ -119,7 +119,11 @@
       .cover-screen,.about-screen,.work-screen,.thanks-screen{width:100%;height:100svh;min-height:0;overflow:hidden}
       .cover-screen,.about-screen{display:block;padding:0}
       .cover{width:100%;height:100%;aspect-ratio:auto}
+      /* Keep the prism at its original 3508:2480 proportions inside the full-screen cover. */
+      .cover__prism{left:0;top:50%;right:auto;bottom:auto;width:100%;height:auto;aspect-ratio:3508/2480;transform:translateY(-50%)}
       .about-wrap{width:100%;height:100%;aspect-ratio:auto;margin:0}
+      /* Restore the portrait's original placement and portrait ratio before viewport fitting. */
+      .about-photo{left:5.13vw;top:9.408vw;width:14.82vw;height:17.39vw;object-fit:cover;object-position:center 30%;border-radius:50%}
       .work-screen{display:block;padding:0}
       .work-wrap{width:100%;height:100%;aspect-ratio:auto}
       .thanks-screen{height:100svh;min-height:0}
