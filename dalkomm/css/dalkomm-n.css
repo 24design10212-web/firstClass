@@ -54,13 +54,39 @@
     font-weight: 600;
 }
 
+.dalkomm-n-hero-copy {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 0;
+}
+
+.dalkomm-n-hero-eyebrow {
+    margin: 0 0 20px;
+    color: #ff6427;
+    font-size: clamp(13px, 1.15vw, 16px);
+    font-weight: 700;
+    line-height: 1.4;
+    letter-spacing: .16em;
+    text-transform: uppercase;
+}
+
 .dalkomm-n-hero h1 {
     margin: 0;
     color: #542d1d;
-    font-size: clamp(34px, 4vw, 56px);
-    font-weight: 600;
-    line-height: 1.4;
-    letter-spacing: -.055em;
+    font-size: clamp(58px, 8vw, 104px);
+    font-weight: 750;
+    line-height: 1.05;
+    letter-spacing: -.075em;
+}
+
+.dalkomm-n-hero-description {
+    margin: 24px 0 0;
+    color: #765b4d;
+    font-size: clamp(19px, 2vw, 27px);
+    font-weight: 500;
+    line-height: 1.5;
+    letter-spacing: -.045em;
     word-break: keep-all;
 }
 
@@ -246,9 +272,21 @@
         font-size: 10px;
     }
 
+    .dalkomm-n-hero-eyebrow {
+        margin-bottom: 14px;
+        font-size: 11px;
+        letter-spacing: .12em;
+    }
+
     .dalkomm-n-hero h1 {
-        font-size: clamp(26px, 6.3vw, 36px);
-        line-height: 1.4;
+        font-size: clamp(48px, 13vw, 68px);
+        line-height: 1.08;
+    }
+
+    .dalkomm-n-hero-description {
+        margin-top: 16px;
+        font-size: clamp(16px, 4.5vw, 20px);
+        line-height: 1.55;
     }
 
     .dalkomm-n-core {
