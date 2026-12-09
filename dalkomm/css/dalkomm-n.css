@@ -358,3 +358,276 @@
         box-shadow: 0 20px 30px rgba(35, 29, 25, .17);
     }
 }
+
+
+/* ==================================================
+   2026.12 Brand page visual alignment
+   Image-free warm neutral hero and coordinated content
+================================================== */
+.dalkomm-n-page {
+    color: #222222;
+    background: #fffaf6;
+}
+
+.dalkomm-n-hero {
+    position: relative;
+    display: flex;
+    min-height: 570px;
+    align-items: center;
+    justify-content: flex-start;
+    overflow: hidden;
+    isolation: isolate;
+    padding: 76px clamp(28px, 8vw, 120px);
+    background: #faf7f2;
+    color: #191817;
+}
+
+.dalkomm-n-hero::before,
+.dalkomm-n-hero::after {
+    position: absolute;
+    z-index: -1;
+    display: block;
+    content: "";
+    pointer-events: none;
+}
+
+.dalkomm-n-hero::before {
+    top: 50%;
+    right: max(5vw, calc((100vw - 1440px) / 2));
+    width: clamp(260px, 34vw, 500px);
+    aspect-ratio: 1;
+    border-radius: 48% 52% 44% 56% / 55% 42% 58% 45%;
+    background: #ffdfd2;
+    opacity: .72;
+    transform: translateY(-50%) rotate(-8deg);
+}
+
+.dalkomm-n-hero::after {
+    top: 50%;
+    right: max(11vw, calc((100vw - 1320px) / 2));
+    width: clamp(180px, 23vw, 330px);
+    aspect-ratio: 1;
+    border: 1px solid rgba(255, 103, 31, .25);
+    border-radius: 50%;
+    transform: translateY(-50%);
+}
+
+.dalkomm-n-hero-inner {
+    position: relative;
+    z-index: 1;
+    width: 100%;
+    max-width: 1320px;
+    margin: 0 auto;
+    text-align: left;
+}
+
+.dalkomm-n-breadcrumb {
+    justify-content: flex-end;
+    margin-bottom: clamp(58px, 8vw, 104px);
+    color: #8b817a;
+}
+
+.dalkomm-n-breadcrumb [aria-current="page"] {
+    color: #292522;
+}
+
+.dalkomm-n-hero-copy {
+    align-items: flex-start;
+    max-width: 760px;
+}
+
+.dalkomm-n-hero-eyebrow {
+    margin: 0 0 22px;
+    color: #ff671f;
+    font-size: clamp(12px, 1.1vw, 15px);
+    font-weight: 750;
+    letter-spacing: .16em;
+}
+
+.dalkomm-n-hero h1 {
+    color: #191817;
+    font-size: clamp(64px, 8.2vw, 108px);
+    font-weight: 800;
+    line-height: .98;
+    letter-spacing: -.065em;
+}
+
+.dalkomm-n-hero-description {
+    max-width: 620px;
+    margin: 26px 0 0;
+    color: #625d58;
+    font-size: clamp(19px, 2vw, 27px);
+    font-weight: 600;
+    line-height: 1.5;
+    letter-spacing: -.045em;
+}
+
+/* The content below the hero continues the same cream / peach palette. */
+.dalkomm-n-core {
+    padding: clamp(76px, 8vw, 112px) 40px clamp(86px, 9vw, 120px);
+    background: #fffaf6;
+}
+
+.dalkomm-n-core-heading {
+    margin-bottom: 58px;
+}
+
+.dalkomm-n-core h2 {
+    color: #ff671f;
+    font-size: clamp(40px, 4.4vw, 60px);
+    font-weight: 800;
+    letter-spacing: -.05em;
+}
+
+.dalkomm-n-card-list {
+    gap: 58px;
+}
+
+.dalkomm-n-card-route path {
+    stroke: #efb69e;
+    stroke-width: 1.7;
+    stroke-dasharray: 4 10;
+}
+
+.dalkomm-n-card {
+    border: 1px solid #f0dfd5;
+    background: #fff;
+    box-shadow: 0 16px 34px rgba(76, 48, 32, .09);
+}
+
+.dalkomm-n-card h3 {
+    color: #292522;
+}
+
+.dalkomm-n-card p {
+    color: #74665d;
+}
+
+.dalkomm-n-card-pin {
+    border-color: #ffe3d6;
+    background: #ff671f;
+    box-shadow: 0 3px 8px rgba(111, 59, 32, .18);
+}
+
+.dalkomm-n-core-summary {
+    margin-top: 76px;
+    padding: 0 20px;
+    border: 0;
+    border-radius: 0;
+    background: transparent;
+    color: #542d1d;
+    font-size: clamp(20px, 2.2vw, 29px);
+    font-weight: 650;
+}
+
+/* Tablet */
+@media (max-width: 900px) {
+    .dalkomm-n-hero {
+        min-height: 500px;
+        padding: 58px 42px;
+    }
+
+    .dalkomm-n-hero::before {
+        right: -5%;
+        width: 42vw;
+        opacity: .58;
+    }
+
+    .dalkomm-n-hero::after {
+        right: 4%;
+        width: 28vw;
+    }
+
+    .dalkomm-n-breadcrumb {
+        margin-bottom: 72px;
+    }
+
+    .dalkomm-n-core {
+        padding: 78px 28px 88px;
+    }
+
+    .dalkomm-n-core-summary {
+        min-height: 0;
+        padding: 0 20px;
+        border-radius: 0;
+    }
+}
+
+/* Mobile */
+@media (max-width: 600px) {
+    .dalkomm-n-hero {
+        min-height: 440px;
+        align-items: center;
+        padding: 42px 24px 54px;
+    }
+
+    .dalkomm-n-hero::before {
+        top: auto;
+        right: -22%;
+        bottom: -2%;
+        width: 72vw;
+        opacity: .5;
+        transform: none;
+    }
+
+    .dalkomm-n-hero::after {
+        top: auto;
+        right: -7%;
+        bottom: 5%;
+        width: 48vw;
+        transform: none;
+    }
+
+    .dalkomm-n-breadcrumb {
+        justify-content: flex-start;
+        margin-bottom: 72px;
+        font-size: 10px;
+    }
+
+    .dalkomm-n-hero-copy {
+        max-width: 100%;
+    }
+
+    .dalkomm-n-hero-eyebrow {
+        margin-bottom: 17px;
+        font-size: 10px;
+        letter-spacing: .12em;
+    }
+
+    .dalkomm-n-hero h1 {
+        font-size: clamp(54px, 14vw, 76px);
+        line-height: 1.02;
+    }
+
+    .dalkomm-n-hero-description {
+        max-width: 300px;
+        margin-top: 18px;
+        font-size: 18px;
+        line-height: 1.55;
+    }
+
+    .dalkomm-n-core {
+        padding: 66px 20px 76px;
+        background: #fffaf6;
+    }
+
+    .dalkomm-n-core-heading {
+        margin-bottom: 38px;
+    }
+
+    .dalkomm-n-card-list {
+        gap: 36px;
+    }
+
+    .dalkomm-n-card {
+        background: #fff;
+        border-radius: 22px;
+    }
+
+    .dalkomm-n-core-summary {
+        margin-top: 48px;
+        padding: 0 8px;
+        font-size: 17px;
+        line-height: 1.7;
+    }
+}
