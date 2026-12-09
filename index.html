@@ -179,6 +179,67 @@
       .skill-ai{left:41.3%}.skill-ps{left:47.2%}.skill-id{left:53.1%}.skill-figma{left:59%}
       .skill-rhino{left:64.9%}.skill-html{left:70.8%}.skill-css{left:76.7%}.skill-git{left:82.6%}
     }
+
+    /* Responsive layout for phones */
+    @media(max-width:760px){
+      html{scroll-snap-type:y proximity}
+      .cover-screen{height:auto;min-height:0}
+      .cover{height:auto;aspect-ratio:3508/2480}
+      .cover__label{font-size:clamp(7px,1.8vw,11px);letter-spacing:.18em}
+      .cover__wordmark{font-size:clamp(22px,6.2vw,40px);letter-spacing:.28em}
+      .cover__tagline{font-size:clamp(7px,1.8vw,11px);letter-spacing:.12em}
+      .about-screen{height:auto;min-height:0;padding:0 20px;overflow:visible}
+      .about-wrap{height:auto;min-height:0;aspect-ratio:auto;padding:38px 0 52px;display:flex;flex-direction:column;gap:16px;overflow:visible}
+      .about-abs,.about-timeline-dot,.skill-row{position:static;left:auto;top:auto;width:auto;height:auto}
+      .about-eyebrow{font-size:11px;letter-spacing:.04em}
+      .about-top-rule,.about-right-rule{width:100%;height:1px;flex:none}
+      .about-photo{width:132px;height:152px;align-self:flex-start;object-fit:cover;border-radius:50%}
+      .about-heading{font-size:20px}
+      .about-main-heading{margin-top:8px}
+      .about-school{font-size:14px;line-height:1.5;white-space:normal}
+      .about-name{display:flex;gap:10px;align-items:baseline;font-size:15px}
+      .about-name strong{font-size:20px}
+      .about-name span{font-size:12px}
+      .about-underline,.about-cert-accent,.about-skills-accent{width:44px;height:3px;flex:none}
+      .about-contact{width:100%;margin-top:12px}
+      .about-contact .about-heading{font-size:20px}
+      .about-contact-email{font-size:14px;white-space:normal;overflow-wrap:anywhere}
+      .about-experience,.about-certificate,.about-skills{width:100%;font-size:20px}
+      .about-timeline-line,.about-timeline-dot{display:none}
+      .about-timeline-copy{display:flex;flex-direction:column;gap:14px;font-size:14px;line-height:1.5}
+      .certificate-list{display:grid;grid-template-columns:minmax(0,1fr) auto;column-gap:12px;align-items:start}
+      .about-cert-names,.about-cert-dates{display:flex;flex-direction:column;gap:13px;font-size:13px;line-height:1.4;white-space:nowrap}
+      .about-cert-dates{text-align:right}
+      .skills-list{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px 8px;justify-items:start}
+      .skill-row{display:flex;width:54px;height:54px;align-items:center;justify-content:center}
+      .skill-ring,.skill-figma .skill-ring,.skill-rhino .skill-ring{width:54px;height:54px}
+      .skill-label{font-size:14px}
+      .skill-label--html,.skill-label--css{font-size:11px}
+      .skill-logo--figma{width:43%;height:58%}
+      .work-screen{height:auto;min-height:0;padding:44px 20px 52px;overflow:visible}
+      .work-wrap{width:100%;height:auto;aspect-ratio:auto;overflow:visible}
+      .work-title{position:static;margin:0 0 28px;font-size:clamp(28px,7vw,38px);white-space:normal}
+      .project-grid{position:static;display:grid;grid-template-columns:1fr;gap:18px}
+      .project-card,.project-card:nth-child(n){position:relative;left:auto;top:auto;width:100%;height:auto;min-height:190px;border-radius:16px}
+      .project-thumb{left:4%;top:10%;width:43%;height:80%;border-radius:10px}
+      .project-card h3{left:52%;top:22%;width:43%;max-width:43%;font-size:clamp(14px,3.8vw,18px);line-height:1.4;overflow-wrap:anywhere}
+      .project-button{right:5%;bottom:10%;width:38%;height:17%;font-size:12px}
+      .thanks-screen{height:auto;min-height:65svh;padding:40px 20px}
+      .thanks-title{font-size:clamp(42px,12vw,68px);text-align:center}
+    }
+    /* Tablet: keep the two-column portfolio rhythm while making text readable. */
+    @media(min-width:761px) and (max-width:1100px){
+      .work-screen{height:auto;min-height:100svh;padding:56px 4%}
+      .work-wrap{height:auto;min-height:0;aspect-ratio:auto}
+      .work-title{position:static;margin:0 0 34px;font-size:clamp(34px,4.2vw,48px)}
+      .project-grid{position:static;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px}
+      .project-card,.project-card:nth-child(n){position:relative;left:auto;top:auto;width:100%;height:auto;min-height:260px;border-radius:18px}
+      .project-thumb{left:5%;top:12%;width:42%;height:76%;border-radius:12px}
+      .project-card h3{font-size:clamp(15px,1.7vw,19px)}
+      .project-button{font-size:clamp(11px,1vw,13px)}
+      .thanks-screen{min-height:100svh;height:auto}
+    }
+
     @media(prefers-reduced-motion:no-preference){.cover__wordmark{animation:title-in .9s ease-out both}.cover__tagline{animation:tagline-in .9s .2s ease-out both}
       @keyframes title-in{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:translateY(0)}}@keyframes tagline-in{from{opacity:0}to{opacity:1}}}
   </style>
@@ -219,9 +280,10 @@
       <div class="about-abs about-right-rule"></div>
       <h2 class="about-abs about-heading about-certificate">CERTIFICATE</h2>
       <div class="about-abs about-cert-accent"></div>
-      <div class="about-abs about-cert-names"><span>컴퓨터그래픽기능사</span><span>전자출판기능사</span><span>GTQ 일러스트 1급</span><span>GTQi 포토샵 1급</span><span>정보기술자격ITQ</span></div>
-      <div class="about-abs about-cert-dates"><span>2025. 09. 30</span><span>2026. 07. 10</span><span>2024. 07. 12</span><span>2024. 11. 15</span><span>2026. 11. 12</span></div>
+      <div class="certificate-list"><div class="about-abs about-cert-names"><span>컴퓨터그래픽기능사</span><span>전자출판기능사</span><span>GTQ 일러스트 1급</span><span>GTQi 포토샵 1급</span><span>정보기술자격ITQ</span></div>
+      <div class="about-abs about-cert-dates"><span>2025. 09. 30</span><span>2026. 07. 10</span><span>2024. 07. 12</span><span>2024. 11. 15</span><span>2026. 11. 12</span></div></div>
       <h2 class="about-abs about-heading about-skills">SKILLS</h2><div class="about-abs about-skills-accent"></div>
+      <div class="skills-list">
       <div class="skill-row skill-ai"><div class="skill-ring"><span class="skill-label skill-label--ai">Ai</span></div></div>
       <div class="skill-row skill-ps"><div class="skill-ring"><span class="skill-label skill-label--ps">Ps</span></div></div>
       <div class="skill-row skill-id"><div class="skill-ring"><span class="skill-label skill-label--id">Id</span></div></div>
@@ -230,6 +292,7 @@
       <div class="skill-row skill-html"><div class="skill-ring"><span class="skill-label skill-label--html">HTML</span></div></div>
       <div class="skill-row skill-css"><div class="skill-ring"><span class="skill-label skill-label--css">CSS</span></div></div>
       <div class="skill-row skill-git"><div class="skill-ring"><img class="skill-logo skill-logo--github" src="./portfolio/img/image%208.png" alt="GitHub"></div></div>
+      </div>
     </div>
   </section>
   <section class="screen work-screen" aria-label="Work product"><div class="work-wrap"><h2 class="work-title">WORK PRODUCT</h2><div class="project-grid">
