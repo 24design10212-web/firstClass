@@ -401,3 +401,28 @@
     .event-main-title { font-size: 28px; }
     .event-feature-card-heading h3 { font-size: 19px; }
 }
+
+
+.event-notice-thumb {
+    overflow: hidden;
+    width: 100%;
+    margin-bottom: 16px;
+    border-radius: 12px;
+    background: #e4e2dc;
+}
+.event-notice-thumb img {
+    display: block;
+    width: 100%;
+    aspect-ratio: 1.58 / 1;
+    object-fit: cover;
+    transition: transform .35s ease;
+}
+.event-notice-item:hover .event-notice-thumb img {
+    transform: scale(1.035);
+}
+.event-notice-item h4 {
+    min-height: 0;
+}
+@media (max-width: 700px) {
+    .event-notice-thumb { border-radius: 10px; }
+}
