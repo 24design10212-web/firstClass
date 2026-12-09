@@ -255,3 +255,14 @@
     .company-hero h1 { font-size: 31px; }
     .company-hero-copy { font-size: 12px; }
 }
+
+
+/* Business cards: rounded rectangle finish */
+.company-business-card {
+    border-radius: 18px;
+}
+@media (max-width: 760px) {
+    .company-business-card {
+        border-radius: 14px;
+    }
+}
