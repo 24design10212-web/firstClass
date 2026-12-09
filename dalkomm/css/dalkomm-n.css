@@ -1,161 +1,251 @@
-/* DAL.KOMM N — Core Identity typography layout */
+/* ==================================================
+   DAL.KOMM N SUB PAGE
+   Typography-led layout based on supplied reference
+================================================== */
+
 .dalkomm-n-page {
+    width: 100%;
     overflow: hidden;
-    color: #4a2618;
+    color: #542d1d;
     background: #fff;
 }
-.dalkomm-n-heading {
+
+.dalkomm-n-page *,
+.dalkomm-n-page *::before,
+.dalkomm-n-page *::after {
+    box-sizing: border-box;
+}
+
+/* 01. Brand introduction */
+.dalkomm-n-hero {
     display: flex;
-    min-height: 430px;
+    min-height: 176px;
     align-items: center;
-    background: #f7f3ed;
+    justify-content: center;
+    padding: 28px 40px;
+    background: #f5eee7;
 }
-.dalkomm-n-heading-inner {
-    width: calc(100% - 160px);
-    max-width: 1500px;
+
+.dalkomm-n-hero-inner {
+    width: 100%;
+    max-width: 1440px;
     margin: 0 auto;
-    padding: 46px 0 78px;
+    text-align: center;
 }
+
 .dalkomm-n-breadcrumb {
     display: flex;
-    flex-wrap: wrap;
     align-items: center;
-    gap: 12px;
-    margin-bottom: 86px;
-    color: #8b776c;
-    font-size: 13px;
+    justify-content: flex-end;
+    gap: 9px;
+    margin: 0 0 18px;
+    color: #927c70;
+    font-size: 12px;
+    line-height: 1.4;
 }
+
 .dalkomm-n-breadcrumb a {
     color: inherit;
     text-decoration: none;
 }
+
 .dalkomm-n-breadcrumb [aria-current="page"] {
-    color: #4a2618;
+    color: #542d1d;
     font-weight: 600;
 }
-.dalkomm-n-label,
-.dalkomm-n-kicker {
-    margin: 0 0 20px;
-    color: #ff6427;
-    font-size: 13px;
-    font-weight: 750;
-    letter-spacing: .12em;
-}
-.dalkomm-n-heading h1 {
+
+.dalkomm-n-hero h1 {
     margin: 0;
-    color: #4a2618;
-    font-size: clamp(42px, 6.2vw, 86px);
-    font-weight: 700;
-    line-height: 1.28;
-    letter-spacing: -.065em;
+    color: #542d1d;
+    font-size: clamp(27px, 3.2vw, 43px);
+    font-weight: 600;
+    line-height: 1.35;
+    letter-spacing: -.055em;
     word-break: keep-all;
 }
-.dalkomm-n-identity {
-    padding: 112px 0 116px;
+
+/* 02. Core Identity */
+.dalkomm-n-core {
+    padding: 78px 40px 82px;
     background: #fff;
 }
-.dalkomm-n-section-inner {
-    width: calc(100% - 160px);
-    max-width: 1500px;
+
+.dalkomm-n-core-inner {
+    width: 100%;
+    max-width: 1440px;
     margin: 0 auto;
 }
-.dalkomm-n-identity .dalkomm-n-kicker {
-    margin-bottom: 14px;
-    text-align: center;
-}
-.dalkomm-n-identity h2 {
-    margin: 0 0 92px;
+
+.dalkomm-n-core h2 {
+    margin: 0 0 82px;
     color: #ff6427;
-    font-size: clamp(42px, 5.2vw, 66px);
+    font-size: clamp(42px, 4.2vw, 60px);
     font-weight: 750;
     line-height: 1.1;
     letter-spacing: -.045em;
     text-align: center;
 }
-.dalkomm-n-identity-grid {
+
+.dalkomm-n-core-grid {
     display: grid;
     grid-template-columns: repeat(4, minmax(0, 1fr));
-    margin: 0 0 82px;
+    align-items: stretch;
+    margin: 0 0 72px;
 }
-.dalkomm-n-identity-item {
+
+.dalkomm-n-core-item {
     display: flex;
-    min-height: 245px;
+    min-width: 0;
+    min-height: 248px;
     flex-direction: column;
     align-items: center;
     justify-content: center;
-    padding: 24px 18px;
+    padding: 26px 22px;
     text-align: center;
 }
-.dalkomm-n-identity-item + .dalkomm-n-identity-item {
-    border-left: 1px dashed #cfc8c2;
+
+.dalkomm-n-core-item + .dalkomm-n-core-item {
+    border-left: 1px dashed #d2cbc6;
 }
-.dalkomm-n-identity-item h3 {
-    margin: 0 0 34px;
-    color: #4a2618;
-    font-size: clamp(21px, 2.2vw, 32px);
+
+.dalkomm-n-core-item h3 {
+    margin: 0 0 30px;
+    color: #542d1d;
+    font-size: clamp(21px, 2.15vw, 31px);
     font-weight: 550;
-    line-height: 1.3;
+    line-height: 1.32;
     letter-spacing: -.035em;
+    word-break: keep-all;
 }
-.dalkomm-n-identity-item p {
+
+.dalkomm-n-core-item p {
     margin: 0;
-    color: #765344;
-    font-size: clamp(16px, 1.65vw, 24px);
+    color: #765747;
+    font-size: clamp(16px, 1.65vw, 23px);
     font-weight: 400;
     line-height: 1.75;
     letter-spacing: -.045em;
     word-break: keep-all;
 }
-.dalkomm-n-identity-summary {
+
+.dalkomm-n-core-summary {
     display: flex;
-    width: min(100%, 1120px);
-    min-height: 126px;
+    width: min(100%, 1060px);
+    min-height: 124px;
     align-items: center;
     justify-content: center;
     margin: 0 auto;
-    padding: 28px 40px;
+    padding: 28px 48px;
     border-radius: 999px;
     background: #572d1b;
     color: #fff;
-    font-size: clamp(19px, 2.2vw, 32px);
-    font-weight: 450;
-    line-height: 1.5;
+    font-size: clamp(20px, 2.1vw, 31px);
+    font-weight: 400;
+    line-height: 1.55;
     letter-spacing: -.045em;
     text-align: center;
     word-break: keep-all;
 }
+
+/* Tablet */
 @media (max-width: 900px) {
-    .dalkomm-n-heading { min-height: 370px; }
-    .dalkomm-n-heading-inner,
-    .dalkomm-n-section-inner { width: calc(100% - 80px); }
-    .dalkomm-n-breadcrumb { margin-bottom: 68px; }
-    .dalkomm-n-identity { padding: 88px 0 96px; }
-    .dalkomm-n-identity h2 { margin-bottom: 62px; }
-    .dalkomm-n-identity-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); row-gap: 28px; }
-    .dalkomm-n-identity-item { min-height: 210px; }
-    .dalkomm-n-identity-item:nth-child(3) { border-left: 0; }
-    .dalkomm-n-identity-summary { min-height: 108px; border-radius: 28px; }
+    .dalkomm-n-hero {
+        min-height: 160px;
+        padding: 24px 32px;
+    }
+
+    .dalkomm-n-core {
+        padding: 72px 32px 76px;
+    }
+
+    .dalkomm-n-core h2 {
+        margin-bottom: 58px;
+    }
+
+    .dalkomm-n-core-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        row-gap: 0;
+        margin-bottom: 54px;
+    }
+
+    .dalkomm-n-core-item {
+        min-height: 220px;
+        padding: 28px 18px;
+    }
+
+    .dalkomm-n-core-item:nth-child(3) {
+        border-left: 0;
+    }
+
+    .dalkomm-n-core-item:nth-child(n + 3) {
+        border-top: 1px dashed #d2cbc6;
+    }
+
+    .dalkomm-n-core-summary {
+        min-height: 108px;
+        padding: 24px 34px;
+        border-radius: 32px;
+    }
 }
+
+/* Mobile */
 @media (max-width: 600px) {
-    .dalkomm-n-heading { min-height: 330px; }
-    .dalkomm-n-heading-inner,
-    .dalkomm-n-section-inner { width: calc(100% - 40px); }
-    .dalkomm-n-heading-inner { padding: 34px 0 56px; }
-    .dalkomm-n-breadcrumb { gap: 8px; margin-bottom: 58px; font-size: 11px; }
-    .dalkomm-n-label,
-    .dalkomm-n-kicker { margin-bottom: 14px; font-size: 11px; }
-    .dalkomm-n-heading h1 { font-size: clamp(32px, 8.7vw, 48px); line-height: 1.35; }
-    .dalkomm-n-identity { padding: 72px 0 76px; }
-    .dalkomm-n-identity h2 { margin-bottom: 40px; font-size: 42px; }
-    .dalkomm-n-identity-grid { grid-template-columns: 1fr 1fr; margin-bottom: 48px; row-gap: 0; }
-    .dalkomm-n-identity-item { min-height: 190px; padding: 20px 10px; }
-    .dalkomm-n-identity-item:nth-child(odd) { border-left: 0; }
-    .dalkomm-n-identity-item:nth-child(even) { border-left: 1px dashed #cfc8c2; }
-    .dalkomm-n-identity-item h3 { margin-bottom: 22px; font-size: 19px; }
-    .dalkomm-n-identity-item p { font-size: 14px; line-height: 1.65; }
-    .dalkomm-n-identity-summary { min-height: 100px; padding: 24px 22px; border-radius: 24px; font-size: 18px; }
-}
-@media (max-width: 380px) {
-    .dalkomm-n-identity-item h3 { font-size: 17px; }
-    .dalkomm-n-identity-item p { font-size: 13px; }
+    .dalkomm-n-hero {
+        min-height: 150px;
+        padding: 20px;
+    }
+
+    .dalkomm-n-breadcrumb {
+        justify-content: center;
+        gap: 7px;
+        margin-bottom: 15px;
+        font-size: 10px;
+    }
+
+    .dalkomm-n-hero h1 {
+        font-size: clamp(23px, 6.3vw, 34px);
+        line-height: 1.4;
+    }
+
+    .dalkomm-n-core {
+        padding: 62px 20px 68px;
+    }
+
+    .dalkomm-n-core h2 {
+        margin-bottom: 38px;
+        font-size: 39px;
+    }
+
+    .dalkomm-n-core-grid {
+        grid-template-columns: 1fr;
+        margin-bottom: 42px;
+    }
+
+    .dalkomm-n-core-item {
+        min-height: 0;
+        padding: 30px 12px;
+    }
+
+    .dalkomm-n-core-item + .dalkomm-n-core-item {
+        border-top: 1px dashed #d2cbc6;
+        border-left: 0;
+    }
+
+    .dalkomm-n-core-item h3 {
+        margin-bottom: 15px;
+        font-size: 22px;
+    }
+
+    .dalkomm-n-core-item p {
+        font-size: 16px;
+        line-height: 1.65;
+    }
+
+    .dalkomm-n-core-summary {
+        width: 100%;
+        min-height: 104px;
+        padding: 22px 24px;
+        border-radius: 26px;
+        font-size: 18px;
+    }
 }
