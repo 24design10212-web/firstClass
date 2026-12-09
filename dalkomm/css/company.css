@@ -117,13 +117,13 @@
  .company-history-heading { display: block; margin-bottom: 48px; }
  .company-history-heading > p { margin-top: 16px; }
  .history-list { padding-left: 28px; }
- .history-list::before { left: 7px; }
+ .history-list::before { left: 28px; }
  .history-year { display: grid; grid-template-columns: 1fr; gap: 13px; min-height: auto; padding: 0 0 38px; }
  .history-year::before, .history-year--featured::before, .history-year--latest::before, .history-year--founding::before { top: 5px; left: 0; width: 13px; height: 13px; }
- .history-year-label { padding: 0; text-align: left; }
+ .history-year-label { padding: 0 0 0 26px; text-align: left; }
  .history-year-label h3 { font-size: 34px; }
  .history-year-label > span { margin-bottom: 5px; }
- .history-events { gap: 12px; padding-left: 2px; }
+ .history-events { gap: 12px; padding-left: 26px; }
  .history-event { grid-template-columns: 28px minmax(0,1fr); gap: 10px; }
  .history-event p { font-size: 13px; }
  .history-image { width: 130px; height: 130px; margin: 8px 0 0 auto; }
