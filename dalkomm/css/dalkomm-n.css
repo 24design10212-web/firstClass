@@ -1,28 +1,28 @@
-/* DAL.KOMM N — typography-led subpage */
+/* DAL.KOMM N — Core Identity typography layout */
 .dalkomm-n-page {
     overflow: hidden;
-    color: #222;
+    color: #4a2618;
     background: #fff;
 }
 .dalkomm-n-heading {
     display: flex;
-    min-height: 570px;
+    min-height: 430px;
     align-items: center;
-    background: #f5f3ef;
+    background: #f7f3ed;
 }
 .dalkomm-n-heading-inner {
     width: calc(100% - 160px);
     max-width: 1500px;
     margin: 0 auto;
-    padding: 64px 0 80px;
+    padding: 46px 0 78px;
 }
 .dalkomm-n-breadcrumb {
     display: flex;
     flex-wrap: wrap;
     align-items: center;
     gap: 12px;
-    margin-bottom: 100px;
-    color: #777;
+    margin-bottom: 86px;
+    color: #8b776c;
     font-size: 13px;
 }
 .dalkomm-n-breadcrumb a {
@@ -30,70 +30,132 @@
     text-decoration: none;
 }
 .dalkomm-n-breadcrumb [aria-current="page"] {
-    color: #222;
+    color: #4a2618;
     font-weight: 600;
 }
-.dalkomm-n-label {
-    margin: 0 0 22px;
-    color: #ff671f;
-    font-size: 14px;
-    font-weight: 700;
-    letter-spacing: .06em;
+.dalkomm-n-label,
+.dalkomm-n-kicker {
+    margin: 0 0 20px;
+    color: #ff6427;
+    font-size: 13px;
+    font-weight: 750;
+    letter-spacing: .12em;
 }
 .dalkomm-n-heading h1 {
     margin: 0;
-    color: #222;
-    font-size: clamp(64px, 10vw, 144px);
-    font-weight: 750;
-    line-height: .98;
-    letter-spacing: -.075em;
+    color: #4a2618;
+    font-size: clamp(42px, 6.2vw, 86px);
+    font-weight: 700;
+    line-height: 1.28;
+    letter-spacing: -.065em;
+    word-break: keep-all;
 }
-.dalkomm-n-heading h1 span {
-    color: #ff671f;
-}
-.dalkomm-n-content {
-    padding: 140px 0 160px;
+.dalkomm-n-identity {
+    padding: 112px 0 116px;
     background: #fff;
 }
-.dalkomm-n-content-inner {
+.dalkomm-n-section-inner {
     width: calc(100% - 160px);
     max-width: 1500px;
     margin: 0 auto;
-    padding: 48px 0 48px 48px;
-    border-left: 2px solid #ff671f;
 }
-.dalkomm-n-content-label {
-    margin: 0 0 24px;
-    color: #ff671f;
-    font-size: 13px;
-    font-weight: 700;
-    letter-spacing: .08em;
+.dalkomm-n-identity .dalkomm-n-kicker {
+    margin-bottom: 14px;
+    text-align: center;
 }
-.dalkomm-n-content h2 {
+.dalkomm-n-identity h2 {
+    margin: 0 0 92px;
+    color: #ff6427;
+    font-size: clamp(42px, 5.2vw, 66px);
+    font-weight: 750;
+    line-height: 1.1;
+    letter-spacing: -.045em;
+    text-align: center;
+}
+.dalkomm-n-identity-grid {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    margin: 0 0 82px;
+}
+.dalkomm-n-identity-item {
+    display: flex;
+    min-height: 245px;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 24px 18px;
+    text-align: center;
+}
+.dalkomm-n-identity-item + .dalkomm-n-identity-item {
+    border-left: 1px dashed #cfc8c2;
+}
+.dalkomm-n-identity-item h3 {
+    margin: 0 0 34px;
+    color: #4a2618;
+    font-size: clamp(21px, 2.2vw, 32px);
+    font-weight: 550;
+    line-height: 1.3;
+    letter-spacing: -.035em;
+}
+.dalkomm-n-identity-item p {
     margin: 0;
-    color: #222;
-    font-size: clamp(34px, 5vw, 64px);
-    font-weight: 700;
-    line-height: 1.2;
-    letter-spacing: -.055em;
+    color: #765344;
+    font-size: clamp(16px, 1.65vw, 24px);
+    font-weight: 400;
+    line-height: 1.75;
+    letter-spacing: -.045em;
+    word-break: keep-all;
+}
+.dalkomm-n-identity-summary {
+    display: flex;
+    width: min(100%, 1120px);
+    min-height: 126px;
+    align-items: center;
+    justify-content: center;
+    margin: 0 auto;
+    padding: 28px 40px;
+    border-radius: 999px;
+    background: #572d1b;
+    color: #fff;
+    font-size: clamp(19px, 2.2vw, 32px);
+    font-weight: 450;
+    line-height: 1.5;
+    letter-spacing: -.045em;
+    text-align: center;
+    word-break: keep-all;
 }
 @media (max-width: 900px) {
-    .dalkomm-n-heading { min-height: 500px; }
+    .dalkomm-n-heading { min-height: 370px; }
     .dalkomm-n-heading-inner,
-    .dalkomm-n-content-inner { width: calc(100% - 80px); }
-    .dalkomm-n-breadcrumb { margin-bottom: 82px; }
-    .dalkomm-n-content { padding: 100px 0 120px; }
+    .dalkomm-n-section-inner { width: calc(100% - 80px); }
+    .dalkomm-n-breadcrumb { margin-bottom: 68px; }
+    .dalkomm-n-identity { padding: 88px 0 96px; }
+    .dalkomm-n-identity h2 { margin-bottom: 62px; }
+    .dalkomm-n-identity-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); row-gap: 28px; }
+    .dalkomm-n-identity-item { min-height: 210px; }
+    .dalkomm-n-identity-item:nth-child(3) { border-left: 0; }
+    .dalkomm-n-identity-summary { min-height: 108px; border-radius: 28px; }
 }
 @media (max-width: 600px) {
-    .dalkomm-n-heading { min-height: 450px; }
+    .dalkomm-n-heading { min-height: 330px; }
     .dalkomm-n-heading-inner,
-    .dalkomm-n-content-inner { width: calc(100% - 40px); }
-    .dalkomm-n-heading-inner { padding: 42px 0 56px; }
-    .dalkomm-n-breadcrumb { gap: 8px; margin-bottom: 76px; font-size: 11px; }
-    .dalkomm-n-label { margin-bottom: 18px; font-size: 12px; }
-    .dalkomm-n-heading h1 { font-size: clamp(54px, 15vw, 82px); }
-    .dalkomm-n-content { padding: 76px 0 90px; }
-    .dalkomm-n-content-inner { padding: 28px 0 28px 22px; }
-    .dalkomm-n-content-label { margin-bottom: 18px; }
-    .dalkomm-n-content h2 { font-size: 34px; }
+    .dalkomm-n-section-inner { width: calc(100% - 40px); }
+    .dalkomm-n-heading-inner { padding: 34px 0 56px; }
+    .dalkomm-n-breadcrumb { gap: 8px; margin-bottom: 58px; font-size: 11px; }
+    .dalkomm-n-label,
+    .dalkomm-n-kicker { margin-bottom: 14px; font-size: 11px; }
+    .dalkomm-n-heading h1 { font-size: clamp(32px, 8.7vw, 48px); line-height: 1.35; }
+    .dalkomm-n-identity { padding: 72px 0 76px; }
+    .dalkomm-n-identity h2 { margin-bottom: 40px; font-size: 42px; }
+    .dalkomm-n-identity-grid { grid-template-columns: 1fr 1fr; margin-bottom: 48px; row-gap: 0; }
+    .dalkomm-n-identity-item { min-height: 190px; padding: 20px 10px; }
+    .dalkomm-n-identity-item:nth-child(odd) { border-left: 0; }
+    .dalkomm-n-identity-item:nth-child(even) { border-left: 1px dashed #cfc8c2; }
+    .dalkomm-n-identity-item h3 { margin-bottom: 22px; font-size: 19px; }
+    .dalkomm-n-identity-item p { font-size: 14px; line-height: 1.65; }
+    .dalkomm-n-identity-summary { min-height: 100px; padding: 24px 22px; border-radius: 24px; font-size: 18px; }
+}
+@media (max-width: 380px) {
+    .dalkomm-n-identity-item h3 { font-size: 17px; }
+    .dalkomm-n-identity-item p { font-size: 13px; }
 }
