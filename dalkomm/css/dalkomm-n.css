@@ -161,9 +161,9 @@
     left: 50%;
     width: 23px;
     height: 23px;
-    border: 5px solid #dededc;
+    border: 5px solid #ffe0d1;
     border-radius: 50%;
-    background: #575653;
+    background: #ff6427;
     box-shadow: 0 2px 4px rgba(0, 0, 0, .16);
     transform: translateX(-50%);
 }
