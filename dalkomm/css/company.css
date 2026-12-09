@@ -266,3 +266,147 @@
         border-radius: 14px;
     }
 }
+
+
+/* Company history: image-free, single-tone vertical timeline */
+.company-history {
+    padding: 112px 0 124px;
+    background: #f8f8f7;
+}
+.company-history-heading {
+    align-items: flex-end;
+    margin-bottom: 64px;
+}
+.company-history-heading > p {
+    color: #88837d;
+}
+.history-list {
+    width: min(100%, 1040px);
+    max-width: 1040px;
+    margin: 0 auto;
+}
+.history-list::before {
+    left: 204px;
+    width: 1px;
+    background: #deddd9;
+}
+.history-year {
+    grid-template-columns: 150px minmax(0, 1fr);
+    gap: 108px;
+    min-height: 0;
+    padding: 0 0 48px;
+}
+.history-year::before,
+.history-year--featured::before,
+.history-year--latest::before,
+.history-year--founding::before {
+    left: 197px;
+    top: 6px;
+    width: 13px;
+    height: 13px;
+    border: 3px solid #f8f8f7;
+    background: #ff6b2c;
+    box-shadow: 0 0 0 1px #ff6b2c;
+}
+.history-year-label {
+    padding: 0;
+    text-align: right;
+}
+.history-year-label h3 {
+    color: #242321;
+    font-size: clamp(32px, 3.3vw, 42px);
+    font-weight: 750;
+    letter-spacing: -.055em;
+}
+.history-year-label > span {
+    margin-bottom: 7px;
+    color: #ff6b2c;
+    font-size: 10px;
+    letter-spacing: .12em;
+}
+.history-events {
+    gap: 14px;
+    padding: 2px 0 0;
+}
+.history-event {
+    grid-template-columns: 34px minmax(0, 1fr);
+    gap: 16px;
+}
+.history-event time {
+    color: #aaa6a0;
+    font-size: 12px;
+    font-weight: 700;
+}
+.history-event p {
+    color: #393733;
+    font-size: 14px;
+    line-height: 1.75;
+}
+.history-event strong {
+    color: #201e1b;
+}
+.history-year--featured .history-year-label h3,
+.history-year--latest .history-year-label h3,
+.history-year--founding .history-year-label h3 {
+    color: #242321;
+}
+.history-year--danal .history-year-label h3 {
+    color: #8f8982;
+}
+@media (max-width: 1100px) {
+    .history-list { width: min(100%, 900px); }
+    .history-list::before { left: 174px; }
+    .history-year {
+        grid-template-columns: 130px minmax(0,1fr);
+        gap: 90px;
+    }
+    .history-year::before,
+    .history-year--featured::before,
+    .history-year--latest::before,
+    .history-year--founding::before { left: 167px; }
+}
+@media (max-width: 760px) {
+    .company-history {
+        padding: 82px 0 90px;
+    }
+    .company-history-heading {
+        margin-bottom: 42px;
+    }
+    .history-list {
+        width: 100%;
+        padding-left: 28px;
+    }
+    .history-list::before { left: 5px; }
+    .history-year {
+        grid-template-columns: minmax(0,1fr);
+        gap: 12px;
+        padding: 0 0 34px;
+    }
+    .history-year::before,
+    .history-year--featured::before,
+    .history-year--latest::before,
+    .history-year--founding::before {
+        left: -1px;
+        top: 5px;
+        width: 12px;
+        height: 12px;
+    }
+    .history-year-label {
+        padding-left: 25px;
+        text-align: left;
+    }
+    .history-year-label h3 { font-size: 32px; }
+    .history-events {
+        gap: 11px;
+        padding-left: 25px;
+    }
+    .history-event {
+        grid-template-columns: 28px minmax(0,1fr);
+        gap: 10px;
+    }
+    .history-event p { font-size: 13px; }
+}
+@media (max-width: 420px) {
+    .history-year-label h3 { font-size: 29px; }
+    .history-event p { font-size: 12px; }
+}
