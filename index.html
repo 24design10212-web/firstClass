@@ -1,15 +1,244 @@
 <!DOCTYPE html>
 <html lang="ko">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta http-equiv="refresh" content="0; url=./portfolio/">
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#F5F6F8"><meta name="description" content="JOYUNA Portfolio 2026 — Design with purpose.">
   <title>JOYUNA | Portfolio 2026</title>
-  <script>
-    window.location.replace("./portfolio/");
-  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Raleway:wght@300;400;500;600;700&family=Noto+Sans+KR:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" as="style" crossorigin href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable.min.css">
+  <style>
+    :root{--blue:#2F66C5;--navy:#19385F;--paper:#F5F6F8;--line:#DCE8F2}
+    *{box-sizing:border-box}html{scroll-behavior:smooth;scroll-snap-type:y mandatory;scroll-padding-top:0}
+    body{margin:0;background:var(--paper);color:var(--navy);font-family:"Noto Sans KR",sans-serif}
+    .screen{position:relative;width:100%;min-height:980px;scroll-snap-align:start;scroll-snap-stop:always;overflow:visible}
+    .cover-screen{display:block;min-height:0;height:auto;overflow:hidden;background:#F5F5F5}
+    .cover{position:relative;isolation:isolate;display:block;width:100%;height:auto;aspect-ratio:3508/2480;overflow:hidden;background:#F5F5F5;color:var(--blue);font-family:"Raleway",sans-serif}
+    .cover__visual{position:absolute;inset:0;z-index:0;pointer-events:none}
+    .cover__label{position:absolute;z-index:5;top:5.56%;margin:0;color:var(--blue);font-size:1.368vw;font-weight:400;line-height:1.25;letter-spacing:.35em;white-space:nowrap}
+    .cover__label--name{left:3.94%}.cover__label--year{right:2.28%;font-family:'Pretendard Variable',Pretendard,sans-serif;letter-spacing:.12em}
+    .cover__wordmark{position:absolute;z-index:6;left:16.7%;top:47.58%;width:64.77%;margin:0;color:var(--blue);font:300 5.2vw/1 "Raleway",sans-serif;letter-spacing:.47em;text-align:center;white-space:nowrap;transform:scaleX(.96);transform-origin:center}
+    .cover__prism{position:absolute;inset:0;z-index:3}
+    .cover__prism-line{position:absolute;height:1.5px;background:#376fd0;transform-origin:left center}
+    .cover__prism-line--top-left{left:50.31%;top:31.54%;width:17.18%;transform:rotate(129.5deg)}
+    .cover__prism-line--top-right{left:50.31%;top:31.54%;width:17.18%;transform:rotate(50.5deg)}
+    .cover__prism-line--left-bottom{left:39.39%;top:50.29%;width:12.5%;transform:rotate(29.1deg)}
+    .cover__prism-line--bottom-right{left:50.31%;top:58.89%;width:12.5%;transform:rotate(-29.1deg)}
+    .cover__prism-line--vertical{left:50.31%;top:31.54%;width:19.34%;transform:rotate(90deg)}
+    .cover__prism-line--horizontal{left:39.39%;top:50.29%;width:21.77%;transform:rotate(0deg);opacity:.42}
+    .cover__prism-line--inner-left{left:39.39%;top:50.29%;width:11.9%;transform:rotate(-24deg)}
+    .cover__beam-fill{position:absolute;inset:0;z-index:1;background:rgba(111,190,230,.12);clip-path:polygon(50.31% 58.89%,88.5% 0,100% 0,100% 31.8%)}
+    .cover__beam-ray{position:absolute;z-index:2;left:50.31%;top:58.89%;width:70%;height:2px;transform:rotate(-47.5deg);transform-origin:left center;background:linear-gradient(90deg,rgba(101,188,231,.95),rgba(101,188,231,.72) 82%,rgba(101,188,231,0));pointer-events:none}
+    .cover__divider{position:absolute;z-index:6;top:70.08%;width:15.96%;height:1.5px;background:#70bfe8}
+    .cover__divider--left{left:17.67%}.cover__divider--right{left:66.36%}
+    .cover__tagline{position:absolute;z-index:7;top:68.95%;left:31.92%;width:36.16%;margin:0;color:var(--blue);text-align:center;font-size:1.368vw;font-weight:400;line-height:1.4;letter-spacing:.3em;white-space:nowrap}
+    .sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
+    .about-screen{display:block;min-height:0;height:auto;padding:0;overflow:hidden;background:#f5f5f5}
+    .about-wrap{position:relative;width:100%;max-width:none;height:auto;aspect-ratio:3508/2480;margin:0 auto;overflow:hidden;color:#23364d}
+    .about-abs{position:absolute;margin:0}
+    .about-eyebrow{left:5.13%;top:4.23%;width:26%;font:600 .855vw/1.2 "Noto Sans KR",sans-serif;color:#17365d}
+    .about-top-rule{left:5.13%;top:7.863%;width:89.74%;height:.121%;background:#dce8f5}
+    .about-photo{left:5.13%;top:13.306%;width:14.82%;height:24.597%;object-fit:cover;object-position:center 30%;border-radius:50%}
+    .about-heading{margin:0;font:700 1.368vw/1 "Noto Sans KR",sans-serif;color:#3769c8}
+    .about-main-heading{left:5.13%;top:41.935%;width:24.23%}
+    .about-school{left:5.27%;top:46.573%;width:21%;font:500 1.14vw/1 "Noto Sans KR",sans-serif;color:#23364d;white-space:nowrap}
+    .about-name{left:5.3%;top:50.806%;display:flex;gap:.57vw;align-items:center;font:400 1.197vw/1.2 "Noto Sans KR",sans-serif;white-space:nowrap}
+    .about-name strong{font-weight:500}
+    .about-underline{left:5.27%;top:56.048%;width:3.14%;height:.323%;background:#55bdeb;border-radius:999px}
+    .about-contact{left:5.13%;top:72.581%;width:31.36%}
+    .about-contact-email{left:5.27%;top:79.435%;font:400 1.14vw/1.2 "Noto Sans KR",sans-serif;color:#23364d}
+    .about-experience{left:41.33%;top:12.702%;width:24.23%}
+    .about-timeline-line{left:41.36%;top:17.702%;width:.057%;height:19.073%;background:#b8cfe7}
+    .about-timeline-dot{position:absolute;left:41.3885%;width:.56vw;height:.56vw;border-radius:50%;background:#3769c8;transform:translate(-50%,-50%)}
+    .about-timeline-dot.one{top:20.96%}.about-timeline-dot.two{top:27.46%}.about-timeline-dot.three{top:33.96%}
+    .about-timeline-copy{left:43.72%;top:19.96%;display:flex;flex-direction:column;gap:3.19vw;font:400 1.083vw/1.3 "Noto Sans KR",sans-serif;color:#111}
+    .about-right-rule{left:41.33%;top:38.71%;width:53.48%;height:.121%;background:#dce8f5}
+    .about-certificate{left:41.33%;top:41.73%;width:24%}
+    .about-cert-accent{left:41.33%;top:45.766%;width:2.57%;height:.282%;background:#55bdeb;border-radius:999px}
+    .about-cert-names{left:41.33%;top:48.79%;display:flex;flex-direction:column;gap:1.14vw;font:400 1.083vw/1.26 "Noto Sans KR",sans-serif;color:#23364d}
+    .about-cert-dates{left:52.51%;top:48.63%;display:flex;flex-direction:column;gap:1.14vw;font:400 1.14vw/1.2 "Pretendard Variable",Pretendard,sans-serif;color:#818181;white-space:nowrap}
+    .about-skills{left:40.76%;top:72.34%;width:20%}
+    .about-skills-accent{left:40.76%;top:76.25%;width:2.57%;height:.282%;background:#55bdeb;border-radius:999px}
+    .skill-row{position:absolute;top:80.08%;width:4.2vw;height:4.2vw;display:flex;align-items:center;justify-content:center}
+    .skill-ring{--ring-progress:270deg;--ring-start:0deg;position:relative;width:4.2vw;height:4.2vw;max-width:none;max-height:none;border:0;border-radius:50%;display:grid;place-items:center;background:transparent}
+    .skill-ring::before{content:"";position:absolute;inset:0;border-radius:50%;background:conic-gradient(from var(--ring-start),#9bdcf8 0deg var(--ring-progress),transparent var(--ring-progress) 360deg);-webkit-mask:radial-gradient(farthest-side,transparent calc(100% - 5px),#000 calc(100% - 4px));mask:radial-gradient(farthest-side,transparent calc(100% - 4px),#000 calc(100% - 3px))}
+    .skill-label{position:relative;z-index:1;font:500 1.05vw/1 "Pretendard Variable",Pretendard,sans-serif;color:#111}
+    .skill-logo{position:relative;z-index:1;display:block;width:48%;height:48%;object-fit:contain}
+    .skill-logo--figma{width:43%;height:58%}.skill-logo--rhino{width:58%;height:48%}.skill-logo--github{width:52%;height:52%}.skill-label--ai{color:#e88e17}.skill-label--ps{color:#3e9ad5}.skill-label--id{color:#f04470}.skill-label--html,.skill-label--css{font:400 .72vw/1 "Pretendard Variable",Pretendard,sans-serif}
+    .skill-ai{left:40.76%}.skill-ai .skill-ring{--ring-progress:300deg;--ring-start:-42deg}
+    .skill-ps{left:46.89%}.skill-ps .skill-ring{--ring-progress:300deg;--ring-start:-30deg}
+    .skill-id{left:53.02%}.skill-id .skill-ring{--ring-progress:270deg;--ring-start:-6deg}
+    .skill-figma{left:59.15%}.skill-figma .skill-ring{--ring-progress:300deg;--ring-start:-30deg}
+    .skill-rhino{left:65.28%}.skill-rhino .skill-ring{--ring-progress:250deg;--ring-start:-42deg}
+    .skill-html{left:71.41%}.skill-html .skill-ring{--ring-progress:178deg;--ring-start:-42deg}
+    .skill-css{left:77.54%}.skill-css .skill-ring{--ring-progress:178deg;--ring-start:-42deg}
+    .skill-git{left:83.67%}.skill-git .skill-ring{--ring-progress:178deg;--ring-start:-42deg}
+    @media(max-width:760px){
+      .about-screen{padding:0;overflow:visible}
+      .about-wrap{aspect-ratio:auto;min-height:0;padding:34px 22px 48px;display:flex;flex-direction:column;gap:28px}
+      .about-abs,.about-timeline-dot,.skill-row{position:static;width:auto;height:auto;left:auto;top:auto}
+      .about-eyebrow{font-size:12px}.about-top-rule{height:1px;width:100%}
+      .about-photo{width:140px;height:164px;align-self:flex-start}
+      .about-heading{font-size:20px}.about-school,.about-name,.about-contact-email{font-size:15px}
+      .about-underline,.about-cert-accent,.about-skills-accent{width:48px;height:4px}
+      .about-contact{margin-top:8px}.about-experience,.about-certificate,.about-skills{width:100%}
+      .about-timeline-line{display:none}.about-timeline-copy,.about-cert-names,.about-cert-dates{font-size:14px;gap:12px}
+      .about-right-rule{height:1px;width:100%}
+      .skill-row{display:flex;flex-wrap:wrap;justify-content:flex-start;gap:12px}
+      .skill-ring,.skill-figma .skill-ring,.skill-rhino .skill-ring{width:58px;height:58px}
+      .skill-ring span{font-size:14px}.skill-html span,.skill-css span{font-size:13px}
+    }
+    .work-screen{position:relative;display:block;min-height:980px;height:980px;padding:0;background:#f5f5f5;overflow:hidden}
+    .work-wrap{position:relative;left:auto;top:auto;transform:none;width:100%;height:100%;aspect-ratio:auto;overflow:hidden}
+    .work-title{position:absolute;left:6.215%;top:7.097%;margin:0;color:#2f66c5;font:400 3.65vw/1 "Raleway",sans-serif;letter-spacing:0;white-space:nowrap}
+    .project-grid{position:absolute;inset:0}
+    .project-card{position:absolute;display:block;padding:0;border: max(1px,.086vw) solid rgba(255,255,255,.95);border-radius:1.482vw;background:rgba(255,255,255,.58);backdrop-filter:blur(26px);-webkit-backdrop-filter:blur(26px);box-shadow:0 14px 30px rgba(107,145,195,.10),inset 0 1px 8px rgba(255,255,255,.27);overflow:hidden}
+    .project-card{transition:transform .28s ease,border-color .28s ease,background-color .28s ease,box-shadow .28s ease}
+    .project-card:hover{transform:translateY(-8px);border-color:rgba(88,157,226,.72);background:rgba(255,255,255,.82);box-shadow:0 22px 42px rgba(68,111,171,.18),inset 0 1px 10px rgba(255,255,255,.5)}
+    .project-card:hover .project-button{background:#2459b7;box-shadow:0 5px 14px rgba(47,102,197,.22);transform:translateY(-2px)}
+    .project-button{transition:background-color .22s ease,box-shadow .22s ease,transform .22s ease}
+    @media(hover:none){.project-card:hover{transform:none}.project-card:hover .project-button{transform:none;box-shadow:none}}
+    .project-card:nth-child(1){left:6.215%;top:20.927%;width:43.729%;height:30.5%}
+    .project-card:nth-child(2){left:52.223%;top:20.927%;width:43.729%;height:30.5%}
+    .project-card:nth-child(3){left:6.215%;top:56.5%;width:43.729%;height:30.5%}
+    .project-card:nth-child(4){left:52.223%;top:56.5%;width:43.729%;height:30.5%}
+    .project-thumb{position:absolute;left:5.2%;top:12%;width:42%;height:76%;display:block;object-fit:cover;object-position:center;border-radius:1.05vw;border:1px solid rgba(255,255,255,.9);box-shadow:0 8px 22px rgba(44,75,117,.12)}\n    /* Show the full Coupang microwave detail-page artwork, including its embedded copy. */\n    .project-card:nth-child(2) .project-thumb{object-fit:contain;object-position:center;background:#fff}
+    .project-card h3{position:absolute;left:52%;top:25%;width:42%;max-width:42%;margin:0;color:#17365c;font:500 1.55vw/1.35 "Pretendard Variable",Pretendard,sans-serif;letter-spacing:-.04em}
+    .project-button{position:absolute;right:5.2%;bottom:9%;display:flex;align-items:center;justify-content:center;width:30%;height:16%;padding:0 .7em;border: max(1px,.057vw) solid rgba(255,255,255,.95);border-radius:999px;background:#356fd0;color:#fff;font:600 .78vw/1 "Pretendard Variable",Pretendard,sans-serif;letter-spacing:.015em;text-align:center;text-decoration:none;white-space:nowrap;box-shadow:0 4px 12px rgba(47,102,197,.14)}
+    .project-button--static{cursor:default}
+    .thanks-screen{display:grid;place-items:center;min-height:980px;height:980px;background:var(--paper)}.thanks-title{margin:0;color:var(--blue);font:300 clamp(48px,7vw,104px)/1 "Raleway",sans-serif;letter-spacing:.015em}
+    @media(max-width:760px){
+      html{scroll-snap-type:y mandatory}.screen{min-height:0}.cover-screen{height:auto;min-height:0}.cover{width:100%;height:auto;aspect-ratio:3508/2480}
+      .cover__label{font-size:1.368vw}.cover__tagline{font-size:1.368vw}
+      .about-screen{min-height:0;padding:58px 22px}.work-screen{height:auto;min-height:0;padding:0}.work-wrap{width:100%;height:auto;aspect-ratio:1920/980}.about-grid{grid-template-columns:1fr;gap:42px}.profile-column{min-height:0}.profile-photo{width:140px;margin-bottom:28px}
+      .contact{margin-top:42px;padding-top:0}.cert-skills{grid-template-columns:1fr;gap:34px}.right-column{gap:32px}
+      .work-title{font-size:3.65vw}.project-card h3{font-size:1.5vw}.project-button{font-size:.685vw}
+      .thanks-screen{height:auto;min-height:70svh}.thanks-title{font-size:clamp(42px,12vw,70px)}
+    }
+    /* Desktop: fill the viewport without scaling the design down or clipping its content. */
+    @media(min-width:761px){
+      .cover-screen,.about-screen,.work-screen,.thanks-screen{width:100%;height:100svh;min-height:0;overflow:hidden}
+      .cover-screen,.about-screen{display:block;padding:0}
+      .cover{width:100%;height:100%;aspect-ratio:auto}
+      /* Keep the prism at its original 3508:2480 proportions inside the full-screen cover. */
+      .cover__prism{left:0;top:50%;right:auto;bottom:auto;width:100%;height:auto;aspect-ratio:3508/2480;transform:translateY(-50%)}
+      .about-wrap{width:100%;height:100%;aspect-ratio:auto;margin:0}
+      /* Anchor every profile text line below the portrait's actual bottom edge. */
+      .about-photo{left:5.13vw;top:9.408vw;width:14.82vw;height:17.39vw;object-fit:cover;object-position:center 30%;border-radius:50%}
+      .about-main-heading{left:5.13vw;top:calc(26.798vw + 3vh);width:31.36vw;font-size:1.48vw;line-height:1.15;letter-spacing:-.035em}
+      .about-school{left:5.13vw;top:calc(26.798vw + 7.5vh);width:31.36vw;font-size:.86vw;font-weight:400;line-height:1.4;color:#718096;white-space:normal}
+      .about-name{left:5.13vw;top:calc(26.798vw + 12vh);display:flex;gap:.72vw;align-items:baseline;font-size:1.02vw;line-height:1.25;color:#23364d}
+      .about-name strong{font-size:1.38vw;font-weight:600;letter-spacing:-.04em}
+      .about-name span{font-size:.76vw;font-weight:500;letter-spacing:.12em;color:#718096}
+      .about-underline{left:5.13vw;top:calc(26.798vw + 17vh);width:2.65vw;height:.28vh;background:#55bdeb;border-radius:999px}
+      .about-contact{left:5.13vw;top:calc(26.798vw + 22vh);width:31.36vw}
+      .about-contact .about-heading{font-size:.9vw;line-height:1.2;letter-spacing:.08em}
+      .about-contact-email{left:5.13vw;top:calc(26.798vw + 26.5vh);font-size:.8vw;line-height:1.35;color:#718096;letter-spacing:.01em}
+      /* Keep a consistent 40px visual gap between each right-column heading and its content. */
+      /* Keep 40px between the final EXPERIENCE entry and the CERTIFICATE heading below it. */
+      .about-certificate{top:calc(12.702vh + 1.368vw + 40px + 6.38vw + 1.408vw + 40px)}
+      .about-cert-accent{top:calc(12.702vh + 1.368vw + 40px + 6.38vw + 1.408vw + 40px + 4.036vw)}
+      .about-cert-names,.about-cert-dates{top:calc(12.702vh + 1.368vw + 40px + 6.38vw + 1.408vw + 40px + 7.058vw)}
+      .skill-row{top:calc(72.34vh + 1.368vw + 40px)}
+      .work-screen{display:block;padding:0}
+      .work-wrap{width:100%;height:100%;aspect-ratio:auto}
+      .thanks-screen{height:100svh;min-height:0}
+    }
+    /* ABOUT ME — 1920px desktop composition based only on Figma frame 51:3. */
+    @media(min-width:761px){
+      .about-screen{height:100svh;min-height:0;padding:0;overflow:hidden}
+      .about-wrap{position:relative;width:100%;height:100%;max-width:none;aspect-ratio:auto;margin:0;overflow:hidden}
+      .about-eyebrow{left:5%;top:4.4%;width:auto;font-size:12px;line-height:1.3;letter-spacing:.04em}
+      .about-top-rule{left:5%;top:8%;width:90%;height:1px}
+      .about-photo{left:5%;top:13.5%;width:clamp(190px,14.8vw,250px);height:clamp(220px,24vh,265px);object-fit:cover;object-position:center 30%;border-radius:50%}
+      .about-main-heading{left:5%;top:43%;width:30%;font-size:24px;line-height:1.2;letter-spacing:-.025em}
+      .about-school{left:5%;top:48.5%;width:31%;font-size:clamp(14px,.85vw,16px);line-height:1.5;white-space:normal;color:#23364d}
+      .about-name{left:5%;top:54%;display:flex;gap:12px;align-items:baseline;font-size:16px;line-height:1.4;white-space:nowrap}
+      .about-name strong{font-size:clamp(18px,1.05vw,21px);font-weight:600}
+      .about-name span{font-size:13px;letter-spacing:.08em;color:#718096}
+      .about-underline{left:5%;top:60%;width:44px;height:3px}
+      .about-contact{left:5%;top:75%;width:30%}
+      .about-contact .about-heading{font-size:24px;line-height:1.2;letter-spacing:-.025em}
+      .about-contact-email{left:5%;top:81%;font-size:15px;line-height:1.5;white-space:nowrap}
+      .about-experience{left:41.3%;top:13.5%;width:50%;font-size:24px;line-height:1.2;letter-spacing:-.025em}
+      .about-timeline-line{left:41.55%;top:20.1%;width:1px;height:12.2%;background:#b8cfe7}
+      .about-timeline-dot{left:41.55%;width:10px;height:10px}
+      .about-timeline-dot.one{top:20.1%}.about-timeline-dot.two{top:26.2%}.about-timeline-dot.three{top:32.3%}
+      .about-timeline-copy{left:43.7%;top:calc(20.1vh - 12px);gap:calc(6.1vh - 24px);font-size:16px;line-height:1.5}
+      .about-right-rule{left:41.3%;top:38%;width:53.7%;height:1px}
+      .about-certificate{left:41.3%;top:41%;width:50%;font-size:24px;line-height:1.2;letter-spacing:-.025em}
+      .about-cert-accent{left:41.3%;top:44.5%;width:44px;height:3px}
+      .about-cert-names{left:41.3%;top:47.5%;gap:clamp(8px,1.1vh,12px);font-size:16px;line-height:1.4}
+      .about-cert-dates{left:52.5%;top:47.5%;gap:clamp(8px,1.1vh,12px);font-size:16px;line-height:1.4}
+      .about-skills{left:41.3%;top:67%;width:50%;font-size:24px;line-height:1.2;letter-spacing:-.025em}
+      .about-skills-accent{left:41.3%;top:70.5%;width:44px;height:3px}
+      .skill-row{top:calc(78% - 20px);width:clamp(54px,4.2vw,72px);height:clamp(54px,4.2vw,72px)}
+      .skill-ring{width:100%;height:100%}
+      .skill-label{font-size:16px}
+      .skill-label--html,.skill-label--css{font-size:12px}
+      .skill-ai{left:41.3%}.skill-ps{left:47.2%}.skill-id{left:53.1%}.skill-figma{left:59%}
+      .skill-rhino{left:64.9%}.skill-html{left:70.8%}.skill-css{left:76.7%}.skill-git{left:82.6%}
+    }
+    @media(prefers-reduced-motion:no-preference){.cover__wordmark{animation:title-in .9s ease-out both}.cover__tagline{animation:tagline-in .9s .2s ease-out both}
+      @keyframes title-in{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:translateY(0)}}@keyframes tagline-in{from{opacity:0}to{opacity:1}}}
+  </style>
 </head>
 <body>
-  <p><a href="./portfolio/">포트폴리오 바로가기</a></p>
+<main>
+  <section class="screen cover-screen" aria-label="Portfolio cover">
+    <div class="cover"><h1 class="sr-only">JOYUNA Portfolio 2026</h1>
+      <div class="cover__visual" aria-hidden="true">
+        <div class="cover__beam-fill"></div><div class="cover__beam-ray"></div>
+        <div class="cover__prism">
+          <i class="cover__prism-line cover__prism-line--top-left"></i><i class="cover__prism-line cover__prism-line--top-right"></i>
+          <i class="cover__prism-line cover__prism-line--left-bottom"></i><i class="cover__prism-line cover__prism-line--bottom-right"></i>
+          <i class="cover__prism-line cover__prism-line--vertical"></i><i class="cover__prism-line cover__prism-line--horizontal"></i><i class="cover__prism-line cover__prism-line--inner-left"></i>
+        </div>
+      </div>
+      <p class="cover__label cover__label--name">JOYUNA</p><p class="cover__label cover__label--year">2026</p>
+      <h1 class="cover__wordmark">PORTFOLIO</h1>
+      <div class="cover__divider cover__divider--left" aria-hidden="true"></div>
+      <p class="cover__tagline">DESIGN WITH PURPOSE.</p><div class="cover__divider cover__divider--right" aria-hidden="true"></div>
+    </div>
+  </section>
+  <section class="screen about-screen" aria-label="About me">
+    <div class="about-wrap">
+      <p class="about-abs about-eyebrow">PORTFOLIO&nbsp; / &nbsp;ABOUT ME</p><div class="about-abs about-top-rule"></div>
+      <img class="about-abs about-photo" src="./portfolio/img/1.png" alt="증명사진">
+      <h2 class="about-abs about-heading about-main-heading">ABOUT ME</h2>
+      <p class="about-abs about-school">서울인공지능고등학교 하이텍디자인과</p>
+      <p class="about-abs about-name"><strong>조유나</strong><span>JOYUNA</span></p>
+      <div class="about-abs about-underline"></div>
+      <div class="about-abs about-contact"><h2 class="about-heading">CONTACT</h2></div>
+      <p class="about-abs about-contact-email">24design10212@gmail.com</p>
+
+      <h2 class="about-abs about-heading about-experience">EXPERIENCE</h2>
+      <div class="about-abs about-timeline-line"></div>
+      <i class="about-timeline-dot one"></i><i class="about-timeline-dot two"></i><i class="about-timeline-dot three"></i>
+      <div class="about-abs about-timeline-copy"><span>서울인공지능고등학교 입학</span><span>청소년 디자인 전람회</span><span>AI활용 웹 콘텐츠실무 양성과정</span></div>
+      <div class="about-abs about-right-rule"></div>
+      <h2 class="about-abs about-heading about-certificate">CERTIFICATE</h2>
+      <div class="about-abs about-cert-accent"></div>
+      <div class="about-abs about-cert-names"><span>컴퓨터그래픽기능사</span><span>전자출판기능사</span><span>GTQ 일러스트 1급</span><span>GTQi 포토샵 1급</span><span>정보기술자격ITQ</span></div>
+      <div class="about-abs about-cert-dates"><span>2025. 09. 30</span><span>2026. 07. 10</span><span>2024. 07. 12</span><span>2024. 11. 15</span><span>2026. 11. 12</span></div>
+      <h2 class="about-abs about-heading about-skills">SKILLS</h2><div class="about-abs about-skills-accent"></div>
+      <div class="skill-row skill-ai"><div class="skill-ring"><span class="skill-label skill-label--ai">Ai</span></div></div>
+      <div class="skill-row skill-ps"><div class="skill-ring"><span class="skill-label skill-label--ps">Ps</span></div></div>
+      <div class="skill-row skill-id"><div class="skill-ring"><span class="skill-label skill-label--id">Id</span></div></div>
+      <div class="skill-row skill-figma"><div class="skill-ring"><img class="skill-logo skill-logo--figma" src="./portfolio/img/image%202%20(2).png" alt="Figma"></div></div>
+      <div class="skill-row skill-rhino"><div class="skill-ring"><img class="skill-logo skill-logo--rhino" src="./portfolio/img/image%203%20(1).png" alt="Rhino"></div></div>
+      <div class="skill-row skill-html"><div class="skill-ring"><span class="skill-label skill-label--html">HTML</span></div></div>
+      <div class="skill-row skill-css"><div class="skill-ring"><span class="skill-label skill-label--css">CSS</span></div></div>
+      <div class="skill-row skill-git"><div class="skill-ring"><img class="skill-logo skill-logo--github" src="./portfolio/img/image%208.png" alt="GitHub"></div></div>
+    </div>
+  </section>
+  <section class="screen work-screen" aria-label="Work product"><div class="work-wrap"><h2 class="work-title">WORK PRODUCT</h2><div class="project-grid">
+    <article class="project-card"><img class="project-thumb" src="./portfolio/img/image%2081.png" alt="달콤 리뉴얼 사이트 작업 이미지"><h3>DAL.KOMM 리뉴얼 사이트</h3><a class="project-button" href="https://24design10212-web.github.io/firstClass/dalkomm/franchise.html" target="_blank" rel="noopener noreferrer">바로가기&nbsp; ↗</a></article>
+    <article class="project-card"><img class="project-thumb" src="./portfolio/img/01.png" alt="전자레인지 상세페이지 리뉴얼 작업 이미지"><h3>상세페이지 리뉴얼</h3><a class="project-button" href="https://24design10212-web.github.io/firstClass/page/">바로가기&nbsp; ↗</a></article>
+    <article class="project-card"><img class="project-thumb" src="./portfolio/img/5.jpg" alt="얼빛 브랜드 디자인 작업 이미지"><h3>얼빛 브랜드 디자인</h3><a class="project-button" href="./portfolio/img/BI발표자료_압축.pdf" target="_blank" rel="noopener">바로가기&nbsp; ↗</a></article>
+    <article class="project-card"><img class="project-thumb" src="./portfolio/img/1.jpg" alt="휠체어 길 안내 앱 UI 디자인 작업 이미지"><h3>휠체어 길 안내 앱 UI 디자인</h3><a class="project-button" href="./portfolio/img/UI발표자료_압축.pdf" target="_blank" rel="noopener">바로가기&nbsp; ↗</a></article>
+  </div></div></section>
+  <section class="screen thanks-screen" aria-label="Thank you"><h2 class="thanks-title">THANK YOU</h2></section>
+</main>
 </body>
 </html>
