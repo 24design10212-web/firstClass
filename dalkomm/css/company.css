@@ -410,3 +410,38 @@
     .history-year-label h3 { font-size: 29px; }
     .history-event p { font-size: 12px; }
 }
+
+
+/* Company hero: Figma frame 349:465 */
+.company-page .company-hero {
+    position: relative;
+    display: block;
+    width: 100%;
+    max-width: none;
+    height: clamp(420px, 35.4167vw, 680px);
+    min-height: 0;
+    margin: 0;
+    padding: 0;
+    overflow: hidden;
+    border-radius: 0;
+    background: #20252d;
+}
+.company-page .company-hero-image {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center center;
+}
+@media (max-width: 760px) {
+    .company-page .company-hero {
+        width: 100%;
+        height: clamp(390px, 72svh, 560px);
+        min-height: 0;
+        margin: 0;
+        border-radius: 0;
+    }
+    .company-page .company-hero-image {
+        object-position: 57% center;
+    }
+}
