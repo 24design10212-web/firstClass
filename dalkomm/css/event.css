@@ -426,3 +426,9 @@
 @media (max-width: 700px) {
     .event-notice-thumb { border-radius: 10px; }
 }
+
+
+/* 서브페이지 EVENT 타이틀은 공통 이벤트 섹션 제목의 하단 여백을 적용하지 않음 */
+main.event-page > .event-heading {
+    margin-bottom: 0;
+}
