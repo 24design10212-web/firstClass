@@ -428,7 +428,7 @@
 }
 
 
-/* 서브페이지 EVENT 타이틀은 공통 이벤트 섹션 제목의 하단 여백을 적용하지 않음 */
+/* NEWS 서브페이지와 동일하게 EVENT 상단 타이틀의 바깥 여백 제거 */
 main.event-page > .event-heading {
-    margin-bottom: 0;
+    margin: 0;
 }
