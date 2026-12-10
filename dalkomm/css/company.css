@@ -501,3 +501,53 @@
         font-size: clamp(36px, 9vw, 52px);
     }
 }
+
+
+/* WHO WE ARE: Danal affiliate identity logos */
+.company-affiliates {
+    display: flex;
+    align-items: center;
+    gap: 42px;
+    margin-top: 42px;
+    padding: 26px 0;
+    border-top: 1px solid #dedbd7;
+    border-bottom: 1px solid #dedbd7;
+}
+.company-affiliate {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 10px;
+    margin: 0;
+}
+.company-affiliate img {
+    display: block;
+    width: auto;
+    max-width: 190px;
+    height: 66px;
+    object-fit: contain;
+    object-position: left center;
+}
+.company-affiliate figcaption {
+    color: #77716b;
+    font-size: 12px;
+    line-height: 1.4;
+}
+@media (max-width: 760px) {
+    .company-affiliates {
+        gap: 28px;
+        margin-top: 32px;
+        padding: 22px 0;
+    }
+    .company-affiliate img {
+        max-width: 145px;
+        height: 52px;
+    }
+}
+@media (max-width: 420px) {
+    .company-affiliates { gap: 20px; }
+    .company-affiliate img {
+        max-width: 128px;
+        height: 46px;
+    }
+}
