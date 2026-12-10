@@ -690,3 +690,83 @@
         height: 42px;
     }
 }
+
+
+/* WHO WE ARE: move affiliate logos into the left identity column */
+.company-page .company-intro-grid {
+    grid-template-columns: minmax(220px, .62fr) minmax(0, 1.38fr);
+    gap: 6%;
+}
+.company-page .company-section-label {
+    align-items: flex-start;
+    justify-content: flex-start;
+}
+.company-page .company-section-label > span {
+    margin-top: auto;
+    padding-top: 34px;
+}
+.company-page .company-section-label .company-affiliates {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 28px;
+    width: 100%;
+    margin: 26px 0 0;
+    padding: 0;
+    border: 0;
+    border-radius: 0;
+    background: transparent;
+}
+.company-page .company-section-label .company-affiliate {
+    min-width: 0;
+    gap: 6px;
+}
+.company-page .company-section-label .company-affiliate img {
+    max-width: 178px;
+    height: 54px;
+}
+.company-page .company-section-label .company-affiliate figcaption {
+    font-size: 11px;
+}
+.company-page .company-intro-content .company-facts {
+    margin-top: 48px;
+}
+@media (max-width: 1100px) {
+    .company-page .company-intro-grid {
+        grid-template-columns: minmax(190px, .58fr) minmax(0, 1.42fr);
+        gap: 5%;
+    }
+}
+@media (max-width: 760px) {
+    .company-page .company-intro-grid {
+        display: block;
+    }
+    .company-page .company-section-label {
+        display: grid;
+        grid-template-columns: 1fr auto;
+        align-items: center;
+        gap: 16px;
+        margin-bottom: 34px;
+    }
+    .company-page .company-section-label .company-kicker {
+        grid-column: 1 / -1;
+        margin-bottom: 0;
+    }
+    .company-page .company-section-label .company-affiliates {
+        grid-column: 1 / -1;
+        flex-direction: row;
+        flex-wrap: wrap;
+        gap: 22px;
+        margin-top: 4px;
+    }
+    .company-page .company-section-label .company-affiliate img {
+        max-width: 130px;
+        height: 44px;
+    }
+    .company-page .company-section-label > span {
+        padding-top: 0;
+        margin-top: 0;
+    }
+    .company-page .company-intro-content .company-facts {
+        margin-top: 28px;
+    }
+}
