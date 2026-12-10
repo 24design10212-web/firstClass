@@ -770,3 +770,47 @@
         margin-top: 28px;
     }
 }
+
+
+/* WHO WE ARE: enlarge affiliate logos and balance their visual scale */
+.company-page .company-section-label .company-affiliates {
+    align-items: flex-start;
+    gap: 30px;
+}
+.company-page .company-section-label .company-affiliate {
+    width: min(100%, 210px);
+}
+.company-page .company-section-label .company-affiliate img {
+    width: 100%;
+    max-width: 210px;
+    height: auto;
+    object-fit: contain;
+    object-position: left center;
+}
+.company-page .company-section-label .company-affiliate figcaption {
+    margin-top: 1px;
+    font-size: 12px;
+    line-height: 1.4;
+}
+@media (max-width: 760px) {
+    .company-page .company-section-label .company-affiliates {
+        align-items: flex-start;
+        gap: 24px;
+    }
+    .company-page .company-section-label .company-affiliate {
+        width: min(42vw, 170px);
+    }
+    .company-page .company-section-label .company-affiliate img {
+        width: 100%;
+        max-width: none;
+        height: auto;
+    }
+}
+@media (max-width: 420px) {
+    .company-page .company-section-label .company-affiliates {
+        gap: 18px;
+    }
+    .company-page .company-section-label .company-affiliate {
+        width: min(42vw, 145px);
+    }
+}
