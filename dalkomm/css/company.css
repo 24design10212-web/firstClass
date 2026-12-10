@@ -612,3 +612,81 @@
         line-height: 1.16;
     }
 }
+
+
+/* WHO WE ARE: affiliate logos and company facts spacing refinement */
+.company-page .company-affiliates {
+    display: flex;
+    align-items: center;
+    gap: 48px;
+    margin-top: 38px;
+    padding: 22px 28px;
+    border: 1px solid #e9e5e1;
+    border-radius: 3px;
+    background: #faf9f7;
+}
+.company-page .company-affiliate {
+    min-width: 165px;
+    gap: 8px;
+}
+.company-page .company-affiliate img {
+    height: 58px;
+    max-width: 175px;
+}
+.company-page .company-affiliate figcaption {
+    color: #8a837d;
+    font-size: 11px;
+}
+.company-page .company-facts {
+    gap: 18px;
+    margin-top: 28px;
+    padding-top: 25px;
+    border-top: 1px solid #dedbd7;
+}
+.company-page .company-facts article {
+    align-items: center;
+    text-align: center;
+    gap: 10px;
+}
+.company-page .company-facts strong {
+    font-size: clamp(26px, 2.7vw, 36px);
+}
+.company-page .company-facts span {
+    text-align: center;
+    word-break: keep-all;
+}
+@media (max-width: 760px) {
+    .company-page .company-affiliates {
+        gap: 24px;
+        padding: 18px 16px;
+    }
+    .company-page .company-affiliate {
+        min-width: 0;
+    }
+    .company-page .company-affiliate img {
+        height: 48px;
+        max-width: 130px;
+    }
+    .company-page .company-facts {
+        gap: 22px 10px;
+        margin-top: 24px;
+        padding-top: 22px;
+    }
+    .company-page .company-facts article {
+        align-items: flex-start;
+        text-align: left;
+    }
+    .company-page .company-facts span {
+        text-align: left;
+    }
+}
+@media (max-width: 420px) {
+    .company-page .company-affiliates {
+        gap: 18px;
+        padding: 16px 12px;
+    }
+    .company-page .company-affiliate img {
+        max-width: 112px;
+        height: 42px;
+    }
+}
